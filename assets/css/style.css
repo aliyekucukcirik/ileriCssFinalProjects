@@ -311,3 +311,25 @@ h1, h2, h3, h4, .monografi-baslik {
   line-height: 1.85;
   color: var(--komur-metin);
 }
+/* --------------------------------------------------------------------------
+   7. ORTAK ALT BİLGİ (FOOTER)
+   -------------------------------------------------------------------------- */
+.site-footer {
+  background-color: var(--orman-yesili);
+  color: var(--zemin-bej);
+  border-top: 3px solid var(--yaprak-turuncusu);
+  padding: 3.5rem 0 1.75rem;
+  margin-top: 5rem;
+}
+
+.site-footer a {
+  color: var(--zemin-bej);
+  text-decoration: none;
+  opacity: 0.85;
+  transition: opacity 0.25s ease, color 0.25s ease;
+}
+
+.site-footer a:hover {
+  opacity: 1;
+  color: var(--hardal-sarisi);
+}
