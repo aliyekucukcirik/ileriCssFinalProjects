@@ -1,0 +1,28 @@
+/* --------------------------------------------------------------------------
+   1. ÖZEL EKLENEN CSS: Renk Paleti Değişkenleri (:root) ve Temel Tipografi
+   -------------------------------------------------------------------------- */
+:root {
+  --zemin-bej: #F3EFE6;
+  --kart-bej: #FAF7F0;
+  --orman-yesili: #1E392A;
+  --yaprak-turuncusu: #C65830;
+  --hardal-sarisi: #C89236;
+  --komur-metin: #1A1B18;
+  --ikincil-metin: #55534B;
+  --pafta-cizgi: rgba(30, 57, 42, 0.16);
+}
+
+body {
+  background-color: var(--zemin-bej);
+  color: var(--komur-metin);
+  font-family: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, .monografi-baslik {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  color: var(--orman-yesili);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
