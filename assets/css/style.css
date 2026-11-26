@@ -175,3 +175,80 @@ h1, h2, h3, h4, .monografi-baslik {
   background-color: var(--orman-yesili);
   color: var(--zemin-bej);
 }
+/* --------------------------------------------------------------------------
+   4. MYRESUME ŞABLONUNDAN UYARLANAN: Kronolojik Zaman Çizelgesi (Timeline)
+   -------------------------------------------------------------------------- */
+.kronoloji-hatti {
+  position: relative;
+  padding-left: 2.25rem;
+}
+
+.kronoloji-hatti::before {
+  content: "";
+  position: absolute;
+  left: 7px;
+  top: 6px;
+  bottom: 6px;
+  width: 2px;
+  background-color: var(--orman-yesili);
+}
+
+.kronoloji-ogesi {
+  position: relative;
+  background-color: var(--kart-bej);
+  border: 1px solid var(--pafta-cizgi);
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.kronoloji-ogesi:hover {
+  transform: translateX(6px);
+  border-color: var(--yaprak-turuncusu);
+}
+
+/* ÖZEL EKLENEN CSS: Zaman çizelgesi üzerindeki dairesel düğüm noktası */
+.kronoloji-ogesi::before {
+  content: "";
+  position: absolute;
+  left: -2.25rem;
+  top: 1.65rem;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background-color: var(--yaprak-turuncusu);
+  border: 3px solid var(--zemin-bej);
+  box-shadow: 0 0 0 1.5px var(--orman-yesili);
+}
+
+.yil-rozeti {
+  display: inline-block;
+  background-color: var(--orman-yesili);
+  color: var(--zemin-bej);
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.25rem 0.75rem;
+  letter-spacing: 0.05em;
+}
+
+.tur-rozeti-egitim {
+  display: inline-block;
+  background-color: rgba(200, 146, 54, 0.18);
+  color: #7D5614;
+  border: 1px solid var(--hardal-sarisi);
+  font-size: 0.74rem;
+  font-weight: 600;
+  padding: 0.2rem 0.65rem;
+  margin-left: 0.4rem;
+}
+
+.tur-rozeti-gorev {
+  display: inline-block;
+  background-color: rgba(198, 88, 48, 0.14);
+  color: var(--yaprak-turuncusu);
+  border: 1px solid var(--yaprak-turuncusu);
+  font-size: 0.74rem;
+  font-weight: 600;
+  padding: 0.2rem 0.65rem;
+  margin-left: 0.4rem;
+}
