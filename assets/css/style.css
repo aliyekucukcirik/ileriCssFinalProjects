@@ -1,5 +1,5 @@
 /* --------------------------------------------------------------------------
-   1. ÖZEL EKLENEN CSS: Renk Paleti Değişkenleri (:root) ve Temel Tipografi
+   1. ÖZEL EKLENEN CSS: Renk Değişkenleri (:root) ve Temel Tipografi
    -------------------------------------------------------------------------- */
 :root {
   --zemin-bej: #F3EFE6;
@@ -10,6 +10,10 @@
   --komur-metin: #1A1B18;
   --ikincil-metin: #55534B;
   --pafta-cizgi: rgba(30, 57, 42, 0.16);
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
@@ -26,8 +30,9 @@ h1, h2, h3, h4, .monografi-baslik {
   font-weight: 600;
   letter-spacing: -0.01em;
 }
+
 /* --------------------------------------------------------------------------
-   2. ZENBLOG ŞABLONUNDAN UYARLANAN: Üst Menü (Navbar) ve Editoryal Üst Şerit
+   2. ZENBLOG ŞABLONUNDAN UYARLANAN: Üst Bilgi Şeridi ve Ortak Navbar
    -------------------------------------------------------------------------- */
 .ust-bilgi-seridi {
   background-color: var(--orman-yesili);
@@ -72,7 +77,7 @@ h1, h2, h3, h4, .monografi-baslik {
   transition: color 0.3s ease;
 }
 
-/* ÖZEL EKLENEN CSS: Menü linki altında yaprak turuncusu çizgi geçişi */
+/* ÖZEL EKLENEN CSS: Menü linki altı yaprak turuncusu çizgi geçişi */
 .ana-navbar .nav-link::after {
   content: "";
   position: absolute;
@@ -95,8 +100,9 @@ h1, h2, h3, h4, .monografi-baslik {
 .ana-navbar .nav-link.active::after {
   transform: scaleX(1);
 }
+
 /* --------------------------------------------------------------------------
-   3. ÖZEL EKLENEN CSS: Mimari Pafta Çerçevesi, Etiketler ve Buton Sistemi
+   3. ÖZEL EKLENEN CSS: Ortak Mimari Pafta, Etiket, Rozet ve Buton Sistemi
    -------------------------------------------------------------------------- */
 .bolum-ust-etiket {
   display: inline-flex;
@@ -124,7 +130,6 @@ h1, h2, h3, h4, .monografi-baslik {
   padding: 14px;
 }
 
-/* ÖZEL EKLENEN CSS: Mimari pafta arkası kaydırılmış hardal çerçeve efekti */
 .pafta-kaydirilmis-arka {
   position: relative;
   z-index: 1;
@@ -141,16 +146,20 @@ h1, h2, h3, h4, .monografi-baslik {
   z-index: -1;
 }
 
-.btn-orman {
-  background-color: var(--orman-yesili);
-  color: var(--zemin-bej);
-  border: 1px solid var(--orman-yesili);
+.btn-orman,
+.btn-mimari-cerceve {
   border-radius: 0;
   padding: 0.75rem 1.6rem;
   font-size: 0.88rem;
   font-weight: 500;
   letter-spacing: 0.04em;
   transition: all 0.3s ease;
+}
+
+.btn-orman {
+  background-color: var(--orman-yesili);
+  color: var(--zemin-bej);
+  border: 1px solid var(--orman-yesili);
 }
 
 .btn-orman:hover {
@@ -163,21 +172,149 @@ h1, h2, h3, h4, .monografi-baslik {
   background-color: transparent;
   color: var(--orman-yesili);
   border: 1px solid var(--orman-yesili);
-  border-radius: 0;
-  padding: 0.75rem 1.6rem;
-  font-size: 0.88rem;
-  font-weight: 500;
-  letter-spacing: 0.04em;
-  transition: all 0.3s ease;
 }
 
 .btn-mimari-cerceve:hover {
   background-color: var(--orman-yesili);
   color: var(--zemin-bej);
 }
+
+.yazar-rozet-karti {
+  background-color: var(--kart-bej);
+  border: 1px solid var(--pafta-cizgi);
+  border-left: 4px solid var(--yaprak-turuncusu);
+  padding: 1rem 1.25rem;
+}
+
+.yazar-avatar {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  border: 2px solid var(--orman-yesili);
+}
+
+.indeks-kutu {
+  border-top: 2px solid var(--orman-yesili);
+  padding-top: 0.85rem;
+}
+
+.indeks-rakam {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.65rem;
+  font-weight: 700;
+  color: var(--yaprak-turuncusu);
+  line-height: 1.1;
+}
+
+.koyu-manifesto-seridi {
+  background-color: var(--orman-yesili);
+  color: var(--zemin-bej);
+  border-top: 2px solid var(--hardal-sarisi);
+  border-bottom: 2px solid var(--hardal-sarisi);
+}
+
+.yil-rozeti {
+  display: inline-block;
+  background-color: var(--orman-yesili);
+  color: var(--zemin-bej);
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.25rem 0.75rem;
+  letter-spacing: 0.05em;
+}
+
+.tur-rozeti-egitim,
+.tur-rozeti-gorev {
+  display: inline-block;
+  font-size: 0.74rem;
+  font-weight: 600;
+  padding: 0.2rem 0.65rem;
+}
+
+.tur-rozeti-egitim {
+  background-color: rgba(200, 146, 54, 0.18);
+  color: #7D5614;
+  border: 1px solid var(--hardal-sarisi);
+}
+
+.tur-rozeti-gorev {
+  background-color: rgba(198, 88, 48, 0.14);
+  color: var(--yaprak-turuncusu);
+  border: 1px solid var(--yaprak-turuncusu);
+}
+
 /* --------------------------------------------------------------------------
-   4. MYRESUME ŞABLONUNDAN UYARLANAN: Kronolojik Zaman Çizelgesi (Timeline)
+   4. ÖZEL EKLENEN İLERİ CSS: Mimari Blueprint Hero & Dönem Atlama Şeridi
    -------------------------------------------------------------------------- */
+.mimari-blueprint-hero {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--kart-bej);
+  border-bottom: 1px solid var(--pafta-cizgi);
+  background-image:
+    linear-gradient(to right, rgba(30, 57, 42, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(30, 57, 42, 0.06) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+@keyframes mimariOlcekDonus {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.mimari-pusula-halka {
+  position: absolute;
+  right: -70px;
+  top: -70px;
+  width: 280px;
+  height: 280px;
+  border: 1px dashed rgba(198, 88, 48, 0.35);
+  border-radius: 50%;
+  pointer-events: none;
+  animation: mimariOlcekDonus 48s linear infinite;
+}
+
+.mimari-pusula-halka::before {
+  content: "";
+  position: absolute;
+  inset: 24px;
+  border: 1px solid rgba(30, 57, 42, 0.18);
+  border-radius: 50%;
+}
+
+.donem-atlama-seridi {
+  background-color: var(--zemin-bej);
+  border-bottom: 1px solid var(--pafta-cizgi);
+  position: sticky;
+  top: 76px;
+  z-index: 900;
+}
+
+.donem-hap-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0.4rem 0.9rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--orman-yesili);
+  background-color: var(--kart-bej);
+  border: 1px solid var(--pafta-cizgi);
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.donem-hap-link:hover {
+  background-color: var(--yaprak-turuncusu);
+  border-color: var(--yaprak-turuncusu);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* --------------------------------------------------------------------------
+   5. MYRESUME UYARLAMASI + İLERİ CSS: Zaman Çizelgeleri ve Gönye Kartları
+   -------------------------------------------------------------------------- */
+/* Ana sayfa özet kronoloji çizgisi */
 .kronoloji-hatti {
   position: relative;
   padding-left: 2.25rem;
@@ -207,7 +344,6 @@ h1, h2, h3, h4, .monografi-baslik {
   border-color: var(--yaprak-turuncusu);
 }
 
-/* ÖZEL EKLENEN CSS: Zaman çizelgesi üzerindeki dairesel düğüm noktası */
 .kronoloji-ogesi::before {
   content: "";
   position: absolute;
@@ -221,39 +357,174 @@ h1, h2, h3, h4, .monografi-baslik {
   box-shadow: 0 0 0 1.5px var(--orman-yesili);
 }
 
-.yil-rozeti {
-  display: inline-block;
-  background-color: var(--orman-yesili);
-  color: var(--zemin-bej);
-  font-size: 0.78rem;
-  font-weight: 600;
-  padding: 0.25rem 0.75rem;
-  letter-spacing: 0.05em;
+/* Akademik sayfa çift kanatlı alternatif zaman tüneli */
+.cift-kanat-tunel {
+  position: relative;
+  padding: 2rem 0;
 }
 
-.tur-rozeti-egitim {
-  display: inline-block;
-  background-color: rgba(200, 146, 54, 0.18);
-  color: #7D5614;
-  border: 1px solid var(--hardal-sarisi);
-  font-size: 0.74rem;
-  font-weight: 600;
-  padding: 0.2rem 0.65rem;
-  margin-left: 0.4rem;
+.cift-kanat-tunel::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 2px;
+  background: linear-gradient(to bottom, transparent, var(--orman-yesili) 6%, var(--orman-yesili) 94%, transparent);
+  transform: translateX(-50%);
 }
 
-.tur-rozeti-gorev {
-  display: inline-block;
-  background-color: rgba(198, 88, 48, 0.14);
-  color: var(--yaprak-turuncusu);
-  border: 1px solid var(--yaprak-turuncusu);
-  font-size: 0.74rem;
-  font-weight: 600;
-  padding: 0.2rem 0.65rem;
-  margin-left: 0.4rem;
+.tunel-satir {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  margin-bottom: 2.75rem;
+  scroll-margin-top: 150px;
 }
+
+.tunel-satir:last-child {
+  margin-bottom: 0;
+}
+
+.tunel-sutun {
+  width: calc(50% - 2.5rem);
+}
+
+@keyframes dugumNabiz {
+  0% { box-shadow: 0 0 0 0 rgba(198, 88, 48, 0.55); }
+  70% { box-shadow: 0 0 0 12px rgba(198, 88, 48, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(198, 88, 48, 0); }
+}
+
+.tunel-merkez-dugum {
+  position: absolute;
+  left: 50%;
+  top: 1.75rem;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: var(--zemin-bej);
+  border: 3px solid var(--orman-yesili);
+  transform: translateX(-50%);
+  z-index: 2;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.tunel-satir:hover .tunel-merkez-dugum {
+  background-color: var(--yaprak-turuncusu);
+  border-color: var(--yaprak-turuncusu);
+  transform: translateX(-50%) scale(1.2);
+}
+
+.tunel-merkez-dugum.aktif-kadro {
+  background-color: var(--yaprak-turuncusu);
+  border-color: var(--orman-yesili);
+  animation: dugumNabiz 2.4s infinite;
+}
+
+/* Mimari Pafta Kartı + Hover Gönye Köşebentleri + Pafta Filigran Numarası */
+.mimari-tunel-karti {
+  position: relative;
+  background-color: var(--kart-bej);
+  border: 1px solid var(--pafta-cizgi);
+  padding: 1.75rem;
+  overflow: hidden;
+  transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+}
+
+.mimari-tunel-karti:hover {
+  transform: translateY(-6px);
+  border-color: var(--orman-yesili);
+  box-shadow: 0 16px 32px rgba(30, 57, 42, 0.09);
+}
+
+.mimari-tunel-karti::before,
+.mimari-tunel-karti::after {
+  content: "";
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  border-color: var(--yaprak-turuncusu);
+  border-style: solid;
+  opacity: 0;
+  transition: all 0.35s ease;
+  pointer-events: none;
+}
+
+.mimari-tunel-karti::before {
+  top: 8px;
+  left: 8px;
+  border-width: 2px 0 0 2px;
+  transform: translate(-6px, -6px);
+}
+
+.mimari-tunel-karti::after {
+  bottom: 8px;
+  right: 8px;
+  border-width: 0 2px 2px 0;
+  transform: translate(6px, 6px);
+}
+
+.mimari-tunel-karti:hover::before,
+.mimari-tunel-karti:hover::after {
+  opacity: 1;
+  transform: translate(0, 0);
+}
+
+.pafta-filigran-no {
+  position: absolute;
+  right: 1rem;
+  bottom: -0.5rem;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 4.5rem;
+  font-weight: 700;
+  line-height: 1;
+  color: rgba(30, 57, 42, 0.06);
+  pointer-events: none;
+  transition: color 0.35s ease, transform 0.35s ease;
+}
+
+.mimari-tunel-karti:hover .pafta-filigran-no {
+  color: rgba(198, 88, 48, 0.12);
+  transform: translateY(-4px);
+}
+
+/* Işık Geçişli Araştırma Alanı Paftası */
+.arastirma-pafta-karti {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--kart-bej);
+  border: 1px solid var(--pafta-cizgi);
+  border-top: 3px solid var(--orman-yesili);
+  padding: 1.5rem;
+  height: 100%;
+  transition: transform 0.3s ease, border-top-color 0.3s ease;
+}
+
+.arastirma-pafta-karti::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(120deg, transparent, rgba(200, 146, 54, 0.14), transparent);
+  transform: skewX(-20deg);
+  transition: left 0.65s ease;
+}
+
+.arastirma-pafta-karti:hover {
+  transform: translateY(-4px);
+  border-top-color: var(--yaprak-turuncusu);
+}
+
+.arastirma-pafta-karti:hover::after {
+  left: 160%;
+}
+
 /* --------------------------------------------------------------------------
-   5. PHOTOFOLIO ŞABLONUNDAN UYARLANAN: Deri Atölyesi Vitrin Kartları
+   6. PHOTOFOLIO UYARLAMASI: Deri Atölyesi Vitrin Kartları
    -------------------------------------------------------------------------- */
 .vitrin-karti {
   position: relative;
@@ -278,7 +549,6 @@ h1, h2, h3, h4, .monografi-baslik {
   transform: scale(1.06);
 }
 
-/* ÖZEL EKLENEN CSS: Görsel üzerine gelince açılan atölye künye perdesi */
 .vitrin-perde {
   position: absolute;
   inset: 0;
@@ -295,8 +565,9 @@ h1, h2, h3, h4, .monografi-baslik {
 .vitrin-karti:hover .vitrin-perde {
   opacity: 1;
 }
+
 /* --------------------------------------------------------------------------
-   6. ZENBLOG SINGLE-POST UYARLAMASI: Makale & Tez 
+   7. ZENBLOG SINGLE-POST UYARLAMASI: Makale ve Tez 
    -------------------------------------------------------------------------- */
 .makale-okuma-paftasi {
   background-color: var(--kart-bej);
@@ -311,8 +582,9 @@ h1, h2, h3, h4, .monografi-baslik {
   line-height: 1.85;
   color: var(--komur-metin);
 }
+
 /* --------------------------------------------------------------------------
-   7. ORTAK ALT BİLGİ (FOOTER)
+   8. ORTAK ALT BİLGİ (FOOTER)
    -------------------------------------------------------------------------- */
 .site-footer {
   background-color: var(--orman-yesili);
@@ -333,18 +605,16 @@ h1, h2, h3, h4, .monografi-baslik {
   opacity: 1;
   color: var(--hardal-sarisi);
 }
-/* --------------------------------------------------------------------------
-   9. ÖZEL EKLENEN CSS (RESPONSIVE): Tablet ve Mobil Ekran Uyumluluğu
-   -------------------------------------------------------------------------- */
 
-/* Tablet ve Küçük Dizüstü Ekranlar (991.98px ve altı) */
+/* --------------------------------------------------------------------------
+   9. TEK MERKEZLİ ORTAK RESPONSIVE KURALLARI (Tüm Sayfalar İçin Geçerlidir)
+   -------------------------------------------------------------------------- */
 @media (max-width: 991.98px) {
   .marka-unvan {
     font-size: 1.2rem;
     max-width: 80%;
   }
 
-  /* Mobil açılır menüde alt çizgi tüm satıra yayılmasın, sola hizalansın */
   .ana-navbar .nav-link {
     padding-left: 0;
   }
@@ -355,7 +625,35 @@ h1, h2, h3, h4, .monografi-baslik {
     width: 36px;
   }
 
-  /* Dokunmatik ekranlarda hover olmadığı için vitrin açıklamalarını görünür yap */
+  .donem-atlama-seridi {
+    position: static;
+  }
+
+  /* Çift kanatlı tüneli tablet ve mobilde tek eksene indir */
+  .cift-kanat-tunel::before {
+    left: 14px;
+    transform: none;
+  }
+
+  .tunel-satir {
+    flex-direction: column;
+    padding-left: 2.5rem;
+    margin-bottom: 1.75rem;
+  }
+
+  .tunel-sutun {
+    width: 100%;
+  }
+
+  .tunel-sutun.bos-sutun {
+    display: none;
+  }
+
+  .tunel-merkez-dugum {
+    left: 14px;
+  }
+
+  /* Dokunmatik ekranlarda hover yerine vitrin bilgisini görünür yap */
   .vitrin-perde {
     opacity: 1;
     background: linear-gradient(to top, rgba(30, 57, 42, 0.94) 0%, rgba(30, 57, 42, 0.45) 55%, transparent 100%);
@@ -363,7 +661,6 @@ h1, h2, h3, h4, .monografi-baslik {
   }
 }
 
-/* Mobil Telefon Ekranları (575.98px ve altı) */
 @media (max-width: 575.98px) {
   .ust-bilgi-seridi {
     font-size: 0.7rem;
@@ -383,7 +680,10 @@ h1, h2, h3, h4, .monografi-baslik {
     font-size: 0.65rem;
   }
 
-  /* Kaydırılmış mimari çerçeve dar ekranda sağdan taşmasın */
+  .pafta-cerceve {
+    padding: 10px;
+  }
+
   .pafta-kaydirilmis-arka::before {
     top: 10px;
     left: 10px;
@@ -391,11 +691,6 @@ h1, h2, h3, h4, .monografi-baslik {
     bottom: -6px;
   }
 
-  .pafta-cerceve {
-    padding: 10px;
-  }
-
-  /* Kronoloji çizgisi ve kart iç boşlukları mobilde metne yer açsın */
   .kronoloji-hatti {
     padding-left: 1.65rem;
   }
@@ -414,7 +709,14 @@ h1, h2, h3, h4, .monografi-baslik {
     height: 14px;
   }
 
-  /* Makale okuma paftası mobilde kenarlara sıkışmasın */
+  .mimari-tunel-karti {
+    padding: 1.25rem;
+  }
+
+  .pafta-filigran-no {
+    font-size: 3.2rem;
+  }
+
   .makale-okuma-paftasi {
     padding: 1.4rem;
   }
