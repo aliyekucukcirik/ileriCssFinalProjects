@@ -295,3 +295,19 @@ h1, h2, h3, h4, .monografi-baslik {
 .vitrin-karti:hover .vitrin-perde {
   opacity: 1;
 }
+/* --------------------------------------------------------------------------
+   6. ZENBLOG SINGLE-POST UYARLAMASI: Makale & Tez 
+   -------------------------------------------------------------------------- */
+.makale-okuma-paftasi {
+  background-color: var(--kart-bej);
+  border: 1px solid var(--pafta-cizgi);
+  border-top: 4px solid var(--orman-yesili);
+  padding: 2.5rem;
+}
+
+.makale-metin-alani {
+  max-width: 72ch;
+  font-size: 1.02rem;
+  line-height: 1.85;
+  color: var(--komur-metin);
+}
