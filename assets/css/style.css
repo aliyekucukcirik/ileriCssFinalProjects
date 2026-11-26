@@ -26,3 +26,72 @@ h1, h2, h3, h4, .monografi-baslik {
   font-weight: 600;
   letter-spacing: -0.01em;
 }
+/* --------------------------------------------------------------------------
+   2. ZENBLOG ŞABLONUNDAN UYARLANAN: Üst Menü (Navbar) ve Editoryal Üst Şerit
+   -------------------------------------------------------------------------- */
+.ust-bilgi-seridi {
+  background-color: var(--orman-yesili);
+  color: var(--zemin-bej);
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 8px 0;
+}
+
+.ana-navbar {
+  background-color: var(--zemin-bej);
+  border-bottom: 1px solid var(--pafta-cizgi);
+  padding: 1rem 0;
+}
+
+.marka-unvan {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: var(--orman-yesili);
+  text-decoration: none;
+  line-height: 1.15;
+}
+
+.marka-alt-bilgi {
+  display: block;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--yaprak-turuncusu);
+}
+
+.ana-navbar .nav-link {
+  color: var(--komur-metin);
+  font-size: 0.92rem;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+/* ÖZEL EKLENEN CSS: Menü linki altında yaprak turuncusu çizgi geçişi */
+.ana-navbar .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 1rem;
+  right: 1rem;
+  bottom: 2px;
+  height: 2px;
+  background-color: var(--yaprak-turuncusu);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+
+.ana-navbar .nav-link:hover,
+.ana-navbar .nav-link.active {
+  color: var(--yaprak-turuncusu);
+}
+
+.ana-navbar .nav-link:hover::after,
+.ana-navbar .nav-link.active::after {
+  transform: scaleX(1);
+}
