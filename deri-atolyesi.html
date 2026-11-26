@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deri Atölyesi Vitrini | Dr. Öğr. Üyesi Pelin Durmuş Hocaoğlu</title>
+  <meta name="description" content="Dr. Öğr. Üyesi Pelin Durmuş Hocaoğlu'nun doğal deri işçiliği, mimari çizim kılıfları ve el yapımı atölye çalışmalarından oluşan görsel vitrin.">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- Editoryal ve Mimari Tipografi (Google Fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- ========================================================================
+       ZENBLOG ŞABLONUNDAN UYARLANAN: Üst Kurumsal Bilgi Şeridi
+       ======================================================================== -->
+  <div class="ust-bilgi-seridi">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <span>Samsun Üniversitesi &bull; Mimarlık ve Tasarım Fakültesi</span>
+      <span>Doğal Malzeme, El Dikişi ve Mimari Form Vitrini</span>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       ZENBLOG ŞABLONUNDAN UYARLANAN: Ortak Çok Sayfalı Üst Menü (Navbar)
+       ======================================================================== -->
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg ana-navbar" aria-label="Ana Gezinme Menüsü">
+      <div class="container">
+        <a class="marka-unvan" href="index.html">
+          Dr. Öğr. Üyesi Pelin Durmuş Hocaoğlu
+          <span class="marka-alt-bilgi">Mimarlık Bölümü &bull; Akademi &amp; Zanaat</span>
+        </a>
+
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#anaMenu" aria-controls="anaMenu" aria-expanded="false" aria-label="Menüyü Aç">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="anaMenu">
+          <ul class="navbar-nav align-items-lg-center mt-3 mt-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Ana Sayfa</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="akademik.html">Kronolojik Geçmiş</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="yayinlar.html">Yayınlar &amp; Makaleler</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="deri-atolyesi.html">Deri Atölyesi</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="iletisim.html">İletişim</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ======================================================================
+         ORTAK BLUEPRINT HERO BÖLÜMÜ
+         ====================================================================== -->
+    <section class="mimari-blueprint-hero py-5">
+      <div class="mimari-pusula-halka" aria-hidden="true"></div>
+      <div class="container py-lg-3 position-relative">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-8">
+            <span class="bolum-ust-etiket">Pafta 04 &bull; Deri Atölyesi Görsel Vitrini</span>
+            <h1 class="display-4 mb-3">Mimari Oran ve Doğal Deri İşçiliği</h1>
+            <p class="lead mb-0" style="color: var(--ikincil-metin);">
+              Mimarlık disiplinindeki kesit, oran ve malzeme duyarlılığının el dikişi deri tasarımlarına yansıdığı atölye seçkisi. Her parçaya tıklayarak künye detayını büyütebilirsiniz.
+            </p>
+          </div>
+          <div class="col-lg-4">
+            <div class="yazar-rozet-karti">
+              <span class="small text-uppercase fw-semibold d-block mb-1" style="color: var(--yaprak-turuncusu); letter-spacing: 0.08em;">Atölye Yaklaşımı</span>
+              <strong class="d-block mb-1" style="color: var(--orman-yesili);">Yalın Form &bull; Özgün Doku</strong>
+              <span class="small" style="color: var(--ikincil-metin);">Sıcak bej, yaprak turuncusu, hardal ve koyu yeşil uyumunda çalışmalar</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         PHOTOFOLIO UYARLAMASI + SAF CSS FİLTRELEME: Vitrin Galerisi
+         ====================================================================== -->
+    <section class="py-5">
+      <div class="container">
+
+        <!-- ÖZEL EKLENEN İLERİ CSS: Saf CSS Radyo Butonları (:checked) -->
+        <input type="radio" name="atolyeFiltre" id="filtre-tumu" class="filtre-radyo" checked>
+        <input type="radio" name="atolyeFiltre" id="filtre-cizim" class="filtre-radyo">
+        <input type="radio" name="atolyeFiltre" id="filtre-masa" class="filtre-radyo">
+        <input type="radio" name="atolyeFiltre" id="filtre-atolye" class="filtre-radyo">
+
+        <div class="filtre-cubugu d-flex flex-wrap align-items-center justify-content-between gap-3 mb-4 pb-3 border-bottom" style="border-color: var(--pafta-cizgi) !important;">
+          <div>
+            <span class="bolum-ust-etiket mb-1">Sergi Seçkisi (06 Parça)</span>
+            <h2 class="h2 mb-0">Atölye Çalışmaları</h2>
+          </div>
+
+          <div class="d-flex flex-wrap gap-2" role="group" aria-label="Atölye Kategorileri">
+            <label for="filtre-tumu" class="filtre-etiket"><i class="bi bi-grid-3x3-gap"></i>Tümü (6)</label>
+            <label for="filtre-cizim" class="filtre-etiket"><i class="bi bi-rulers"></i>Çizim &amp; Pafta (2)</label>
+            <label for="filtre-masa" class="filtre-etiket"><i class="bi bi-easel2"></i>Masa &amp; Çalışma Objeleri (2)</label>
+            <label for="filtre-atolye" class="filtre-etiket"><i class="bi bi-tools"></i>Atölye &amp; Üretim (2)</label>
+          </div>
+        </div>
+
+        <!-- Vitrin Izgara Alanı -->
+        <div class="vitrin-izgara-alani row g-4">
+
+          <!-- ESER 01: Eskiz Defteri ve Portfolyo Kılıfı -->
+          <div class="vitrin-oge col-12 col-md-6 col-lg-4" data-kategori="cizim">
+            <article class="vitrin-karti h-100 d-flex flex-column justify-content-between">
+              <div class="vitrin-incele-tetik position-relative" data-bs-toggle="modal" data-bs-target="#eserModal1">
+                <div class="vitrin-gorsel-kapsayici">
+                  <img src="assets/img/deri-atolyesi/deri-defter-portfolyo.jpg" alt="El yapımı yaprak turuncusu ve bej deri mimari eskiz defteri ve kılıfı">
+                </div>
+                <div class="vitrin-perde">
+                  <span class="small text-uppercase" style="color: var(--hardal-sarisi); letter-spacing: 0.1em;">Eser 01 &bull; Çizim &amp; Pafta</span>
+                  <h3 class="h4 text-white mb-1">Eskiz Defteri ve Portfolyo Kılıfı</h3>
+                  <p class="small mb-0 opacity-75">Detay ve künyeyi görmek için tıklayın</p>
+                </div>
+              </div>
+              <div class="vitrin-alt-bilgi d-flex justify-content-between align-items-center">
+                <div>
+                  <span class="tur-rozeti-gorev d-inline-block mb-1">Çizim &amp; Pafta</span>
+                  <h3 class="h5 mb-0">Eskiz Defteri &amp; Kılıf</h3>
+                </div>
+                <button type="button" class="btn btn-sm btn-mimari-cerceve py-1 px-2" data-bs-toggle="modal" data-bs-target="#eserModal1">
+                  İncele <i class="bi bi-arrows-angle-expand ms-1"></i>
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- ESER 02: Mimari Çizim ve Pafta Rulosu -->
+          <div class="vitrin-oge col-12 col-md-6 col-lg-4" data-kategori="cizim">
+            <article class="vitrin-karti h-100 d-flex flex-column justify-content-between">
+              <div class="vitrin-incele-tetik position-relative" data-bs-toggle="modal" data-bs-target="#eserModal2">
+                <div class="vitrin-gorsel-kapsayici">
+                  <img src="assets/img/deri-atolyesi/deri-mimari-rulo.jpg" alt="El yapımı yaprak turuncusu deri mimari çizim ve pafta rulosu">
+                </div>
+                <div class="vitrin-perde">
+                  <span class="small text-uppercase" style="color: var(--hardal-sarisi); letter-spacing: 0.1em;">Eser 02 &bull; Çizim &amp; Pafta</span>
+                  <h3 class="h4 text-white mb-1">Mimari Pafta &amp; Çizim Rulosu</h3>
+                  <p class="small mb-0 opacity-75">Detay ve künyeyi görmek için tıklayın</p>
+                </div>
+              </div>
+              <div class="vitrin-alt-bilgi d-flex justify-content-between align-items-center">
+                <div>
+                  <span class="tur-rozeti-gorev d-inline-block mb-1">Çizim &amp; Pafta</span>
+                  <h3 class="h5 mb-0">Mimari Pafta Rulosu</h3>
+                </div>
+                <button type="button" class="btn btn-sm btn-mimari-cerceve py-1 px-2" data-bs-toggle="modal" data-bs-target="#eserModal2">
+                  İncele <i class="bi bi-arrows-angle-expand ms-1"></i>
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- ESER 03: Modüler Masa Düzenleyici ve Kartlık -->
+          <div class="vitrin-oge col-12 col-md-6 col-lg-4" data-kategori="masa">
+            <article class="vitrin-karti h-100 d-flex flex-column justify-content-between">
+              <div class="vitrin-incele-tetik position-relative" data-bs-toggle="modal" data-bs-target="#eserModal3">
+                <div class="vitrin-gorsel-kapsayici">
+                  <img src="assets/img/deri-atolyesi/deri-aksesuar-detay.jpg" alt="Hardal sarısı ve orman yeşili el yapımı deri masa düzenleyici ve kartlık">
+                </div>
+                <div class="vitrin-perde">
+                  <span class="small text-uppercase" style="color: var(--hardal-sarisi); letter-spacing: 0.1em;">Eser 03 &bull; Masa Objeleri</span>
+                  <h3 class="h4 text-white mb-1">Masa Düzenleyici &amp; Kartlık</h3>
+                  <p class="small mb-0 opacity-75">Detay ve künyeyi görmek için tıklayın</p>
+                </div>
+              </div>
+              <div class="vitrin-alt-bilgi d-flex justify-content-between align-items-center">
+                <div>
+                  <span class="tur-rozeti-egitim d-inline-block mb-1">Masa Objeleri</span>
+                  <h3 class="h5 mb-0">Masa Düzenleyici Seti</h3>
+                </div>
+                <button type="button" class="btn btn-sm btn-mimari-cerceve py-1 px-2" data-bs-toggle="modal" data-bs-target="#eserModal3">
+                  İncele <i class="bi bi-arrows-angle-expand ms-1"></i>
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- ESER 04: Çizim Kalemliği ve Ayraç Seçkisi -->
+          <div class="vitrin-oge col-12 col-md-6 col-lg-4" data-kategori="masa">
+            <article class="vitrin-karti h-100 d-flex flex-column justify-content-between">
+              <div class="vitrin-incele-tetik position-relative" data-bs-toggle="modal" data-bs-target="#eserModal4">
+                <div class="vitrin-gorsel-kapsayici">
+                  <img src="assets/img/deri-atolyesi/deri-kalemlik-ayrac.jpg" alt="Orman yeşili ve hardal sarısı el yapımı deri kalemlik ve kitap ayraçları">
+                </div>
+                <div class="vitrin-perde">
+                  <span class="small text-uppercase" style="color: var(--hardal-sarisi); letter-spacing: 0.1em;">Eser 04 &bull; Masa Objeleri</span>
+                  <h3 class="h4 text-white mb-1">Çizim Kalemliği &amp; Ayraçlar</h3>
+                  <p class="small mb-0 opacity-75">Detay ve künyeyi görmek için tıklayın</p>
+                </div>
+              </div>
+              <div class="vitrin-alt-bilgi d-flex justify-content-between align-items-center">
+                <div>
+                  <span class="tur-rozeti-egitim d-inline-block mb-1">Masa Objeleri</span>
+                  <h3 class="h5 mb-0">Kalemlik &amp; Ayraç Seçkisi</h3>
+                </div>
+                <button type="button" class="btn btn-sm btn-mimari-cerceve py-1 px-2" data-bs-toggle="modal" data-bs-target="#eserModal4">
+                  İncele <i class="bi bi-arrows-angle-expand ms-1"></i>
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- ESER 05: Mimari Evrak ve Portfolyo Çantası -->
+          <div class="vitrin-oge col-12 col-md-6 col-lg-4" data-kategori="atolye">
+            <article class="vitrin-karti h-100 d-flex flex-column justify-content-between">
+              <div class="vitrin-incele-tetik position-relative" data-bs-toggle="modal" data-bs-target="#eserModal5">
+                <div class="vitrin-gorsel-kapsayici">
+                  <img src="assets/img/deri-atolyesi/deri-mimari-canta.jpg" alt="Yaprak turuncusu ve ham bej el yapımı deri mimari evrak çantası">
+                </div>
+                <div class="vitrin-perde">
+                  <span class="small text-uppercase" style="color: var(--hardal-sarisi); letter-spacing: 0.1em;">Eser 05 &bull; Atölye &amp; Üretim</span>
+                  <h3 class="h4 text-white mb-1">Mimari Evrak &amp; Dosya Çantası</h3>
+                  <p class="small mb-0 opacity-75">Detay ve künyeyi görmek için tıklayın</p>
+                </div>
+              </div>
+              <div class="vitrin-alt-bilgi d-flex justify-content-between align-items-center">
+                <div>
+                  <span class="yil-rozeti d-inline-block mb-1" style="font-size: 0.72rem; padding: 0.2rem 0.65rem;">Atölye &amp; Üretim</span>
+                  <h3 class="h5 mb-0">Mimari Dosya Çantası</h3>
+                </div>
+                <button type="button" class="btn btn-sm btn-mimari-cerceve py-1 px-2" data-bs-toggle="modal" data-bs-target="#eserModal5">
+                  İncele <i class="bi bi-arrows-angle-expand ms-1"></i>
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- ESER 06: Atölye Tezgahı ve Üretim Süreci -->
+          <div class="vitrin-oge col-12 col-md-6 col-lg-4" data-kategori="atolye">
+            <article class="vitrin-karti h-100 d-flex flex-column justify-content-between">
+              <div class="vitrin-incele-tetik position-relative" data-bs-toggle="modal" data-bs-target="#eserModal6">
+                <div class="vitrin-gorsel-kapsayici">
+                  <img src="assets/img/deri-atolyesi/deri-atolye-tezgah.jpg" alt="Deri atölyesi el işçiliği tezgahı ve üretim araçları">
+                </div>
+                <div class="vitrin-perde">
+                  <span class="small text-uppercase" style="color: var(--hardal-sarisi); letter-spacing: 0.1em;">Eser 06 &bull; Atölye &amp; Üretim</span>
+                  <h3 class="h4 text-white mb-1">Atölye Tezgâhı ve Kalıp Düzeni</h3>
+                  <p class="small mb-0 opacity-75">Detay ve künyeyi görmek için tıklayın</p>
+                </div>
+              </div>
+              <div class="vitrin-alt-bilgi d-flex justify-content-between align-items-center">
+                <div>
+                  <span class="yil-rozeti d-inline-block mb-1" style="font-size: 0.72rem; padding: 0.2rem 0.65rem;">Atölye &amp; Üretim</span>
+                  <h3 class="h5 mb-0">Atölye Tezgâhı &amp; İplik</h3>
+                </div>
+                <button type="button" class="btn btn-sm btn-mimari-cerceve py-1 px-2" data-bs-toggle="modal" data-bs-target="#eserModal6">
+                  İncele <i class="bi bi-arrows-angle-expand ms-1"></i>
+                </button>
+              </div>
+            </article>
+          </div>
+
+        </div>
+
+        <!-- Sonraki Sayfaya Geçiş Çağrısı -->
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mt-5 pt-4 border-top" style="border-color: var(--pafta-cizgi) !important;">
+          <p class="mb-0" style="color: var(--ikincil-metin);">
+            Akademik iletişim bilgileri ve resmi üniversite/AVESIS bağlantıları için iletişim sayfasına geçebilirsiniz.
+          </p>
+          <a href="iletisim.html" class="btn btn-orman">
+            İletişim Sayfası <i class="bi bi-arrow-right ms-2"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================================================
+       PHOTOFOLIO GALLERY-SINGLE UYARLAMASI: Eser Detay İnceleme Modalları
+       ======================================================================== -->
+  <!-- Modal 1 -->
+  <div class="modal fade" id="eserModal1" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content rounded-0" style="background-color: var(--kart-bej); border-color: var(--orman-yesili);">
+        <div class="modal-header border-bottom" style="border-color: var(--pafta-cizgi) !important;">
+          <h3 class="modal-title h4 mb-0">Eskiz Defteri ve Portfolyo Kılıfı</h3>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Kapat"></button>
+        </div>
+        <div class="modal-body p-4">
+          <img src="assets/img/deri-atolyesi/deri-defter-portfolyo.jpg" alt="Eskiz Defteri ve Portfolyo Kılıfı" class="img-fluid w-100 mb-3">
+          <p class="mb-2" style="color: var(--ikincil-metin);">Mimari eskiz defterleri ve sunum notları için tasarlanan iki tonlu doğal deri kılıf ve defter seti.</p>
+          <p class="small mb-0" style="color: var(--orman-yesili);"><strong>Malzeme &amp; Teknik:</strong> Bitkisel tabaklanmış deri, el dikişi, traverten sunum zemini.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 2 -->
+  <div class="modal fade" id="eserModal2" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content rounded-0" style="background-color: var(--kart-bej); border-color: var(--orman-yesili);">
+        <div class="modal-header border-bottom" style="border-color: var(--pafta-cizgi) !important;">
+          <h3 class="modal-title h4 mb-0">Mimari Pafta &amp; Çizim Rulosu</h3>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Kapat"></button>
+        </div>
+        <div class="modal-body p-4">
+          <img src="assets/img/deri-atolyesi/deri-mimari-rulo.jpg" alt="Mimari Pafta ve Çizim Rulosu" class="img-fluid w-100 mb-3">
+          <p class="mb-2" style="color: var(--ikincil-metin);">Mimari paftaların ve rulo çizimlerin formunu koruyarak taşınmasını sağlayan silindirik deri kılıf.</p>
+          <p class="small mb-0" style="color: var(--orman-yesili);"><strong>Malzeme &amp; Teknik:</strong> Yaprak turuncusu doğal deri, pirinç tokalar, el dikişli askı.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 3 -->
+  <div class="modal fade" id="eserModal3" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content rounded-0" style="background-color: var(--kart-bej); border-color: var(--orman-yesili);">
+        <div class="modal-header border-bottom" style="border-color: var(--pafta-cizgi) !important;">
+          <h3 class="modal-title h4 mb-0">Masa Düzenleyici &amp; Kartlık</h3>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Kapat"></button>
+        </div>
+        <div class="modal-body p-4">
+          <img src="assets/img/deri-atolyesi/deri-aksesuar-detay.jpg" alt="Masa Düzenleyici ve Kartlık" class="img-fluid w-100 mb-3">
+          <p class="mb-2" style="color: var(--ikincil-metin);">Çalışma masasında küçük objeleri ve kartvizitleri düzenli tutan katlanabilir deri tabla ve kartlıklar.</p>
+          <p class="small mb-0" style="color: var(--orman-yesili);"><strong>Malzeme &amp; Teknik:</strong> Orman yeşili ve hardal sarısı deri yüzeyler, kontrast el dikişi.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 4 -->
+  <div class="modal fade" id="eserModal4" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content rounded-0" style="background-color: var(--kart-bej); border-color: var(--orman-yesili);">
+        <div class="modal-header border-bottom" style="border-color: var(--pafta-cizgi) !important;">
+          <h3 class="modal-title h4 mb-0">Çizim Kalemliği &amp; Ayraçlar</h3>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Kapat"></button>
+        </div>
+        <div class="modal-body p-4">
+          <img src="assets/img/deri-atolyesi/deri-kalemlik-ayrac.jpg" alt="Çizim Kalemliği ve Ayraçlar" class="img-fluid w-100 mb-3">
+          <p class="mb-2" style="color: var(--ikincil-metin);">Pergel, cetvel ve kalemler için rulo formunda tasarlanmış deri kalemlik ile geometrik kitap ayraçları.</p>
+          <p class="small mb-0" style="color: var(--orman-yesili);"><strong>Malzeme &amp; Teknik:</strong> Derin orman yeşili ve hardal deri kombinasyonu, geometrik kesim.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 5 -->
+  <div class="modal fade" id="eserModal5" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content rounded-0" style="background-color: var(--kart-bej); border-color: var(--orman-yesili);">
+        <div class="modal-header border-bottom" style="border-color: var(--pafta-cizgi) !important;">
+          <h3 class="modal-title h4 mb-0">Mimari Evrak &amp; Dosya Çantası</h3>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Kapat"></button>
+        </div>
+        <div class="modal-body p-4">
+          <img src="assets/img/deri-atolyesi/deri-mimari-canta.jpg" alt="Mimari Evrak ve Dosya Çantası" class="img-fluid w-100 mb-3">
+          <p class="mb-2" style="color: var(--ikincil-metin);">Akademik dosyalar ve mimari raporlar için dik kenarlı, dengeli oranlara sahip deri çanta tasarımı.</p>
+          <p class="small mb-0" style="color: var(--orman-yesili);"><strong>Malzeme &amp; Teknik:</strong> Yaprak turuncusu gövde, ham bej askı ve ön panel detayı.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 6 -->
+  <div class="modal fade" id="eserModal6" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content rounded-0" style="background-color: var(--kart-bej); border-color: var(--orman-yesili);">
+        <div class="modal-header border-bottom" style="border-color: var(--pafta-cizgi) !important;">
+          <h3 class="modal-title h4 mb-0">Atölye Tezgâhı ve Kalıp Düzeni</h3>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Kapat"></button>
+        </div>
+        <div class="modal-body p-4">
+          <img src="assets/img/deri-atolyesi/deri-atolye-tezgah.jpg" alt="Atölye Tezgâhı ve Kalıp Düzeni" class="img-fluid w-100 mb-3">
+          <p class="mb-2" style="color: var(--ikincil-metin);">Deri kesim, delme, mumlama ve el dikişi aşamalarının gerçekleştiği çalışma tezgâhı ve el aletleri.</p>
+          <p class="small mb-0" style="color: var(--orman-yesili);"><strong>Malzeme &amp; Teknik:</strong> Ahşap çalışma masası, deri ruloları, el dikiş aletleri ve keten ipler.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       ORTAK ALT BİLGİ (FOOTER)
+       ======================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4 pb-4 border-bottom border-secondary border-opacity-25">
+        <div class="col-lg-5">
+          <h3 class="h4 text-white mb-2">Dr. Öğr. Üyesi Pelin Durmuş Hocaoğlu</h3>
+          <p class="small mb-2 opacity-75">
+            Samsun Üniversitesi, Mimarlık ve Tasarım Fakültesi, Mimarlık Bölümü
+          </p>
+          <p class="small mb-0 opacity-75">
+            Mimari tasarım eğitimi, sürdürülebilir mimarlık araştırmaları ve özgün deri atölyesi üretimleri.
+          </p>
+        </div>
+
+        <div class="col-sm-6 col-lg-3">
+          <h4 class="h6 text-uppercase mb-3" style="color: var(--hardal-sarisi); letter-spacing: 0.1em;">Sayfalar</h4>
+          <ul class="list-unstyled small d-grid gap-2">
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="akademik.html">Kronolojik Akademik Geçmiş</a></li>
+            <li><a href="yayinlar.html">Yayınlar &amp; Makaleler</a></li>
+            <li><a href="deri-atolyesi.html">Deri Atölyesi Vitrini</a></li>
+            <li><a href="iletisim.html">İletişim</a></li>
+          </ul>
+        </div>
+
+        <div class="col-sm-6 col-lg-4">
+          <h4 class="h6 text-uppercase mb-3" style="color: var(--hardal-sarisi); letter-spacing: 0.1em;">Akademik Kaynaklar</h4>
+          <ul class="list-unstyled small d-grid gap-2">
+            <li>
+              <a href="https://avesis.samsun.edu.tr" target="_blank" rel="noopener noreferrer">
+                <i class="bi bi-box-arrow-up-right me-1"></i>Samsun Üniversitesi AVESIS Profili
+              </a>
+            </li>
+            <li>
+              <a href="https://mimarlik.samsun.edu.tr" target="_blank" rel="noopener noreferrer">
+                <i class="bi bi-building me-1"></i>SAMÜ Mimarlık ve Tasarım Fakültesi
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 pt-3 small opacity-75">
+        <span>&copy; 2026 Dr. Öğr. Üyesi Pelin Durmuş Hocaoğlu &bull; Tüm Hakları Saklıdır.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
