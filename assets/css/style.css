@@ -725,3 +725,56 @@ h1, h2, h3, h4, .monografi-baslik {
     font-size: 1.4rem;
   }
 }
+/* --------------------------------------------------------------------------
+   10. ÖZEL EKLENEN İLERİ CSS (deri-atolyesi.html): Saf CSS (:checked)
+       Kategori Filtreleme Sistemi ve Vitrin Alt Künye Bandı
+   -------------------------------------------------------------------------- */
+.filtre-radyo {
+  display: none;
+}
+
+.filtre-etiket {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0.45rem 1rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--orman-yesili);
+  background-color: var(--kart-bej);
+  border: 1px solid var(--pafta-cizgi);
+  cursor: pointer;
+  user-select: none;
+  transition: all 0.25s ease;
+}
+
+.filtre-etiket:hover {
+  border-color: var(--yaprak-turuncusu);
+  color: var(--yaprak-turuncusu);
+}
+
+#filtre-tumu:checked ~ .filtre-cubugu label[for="filtre-tumu"],
+#filtre-cizim:checked ~ .filtre-cubugu label[for="filtre-cizim"],
+#filtre-masa:checked ~ .filtre-cubugu label[for="filtre-masa"],
+#filtre-atolye:checked ~ .filtre-cubugu label[for="filtre-atolye"] {
+  background-color: var(--orman-yesili);
+  border-color: var(--orman-yesili);
+  color: var(--zemin-bej);
+}
+
+/* Seçili kategoriye uymayan vitrin öğelerini gizle */
+#filtre-cizim:checked ~ .vitrin-izgara-alani .vitrin-oge:not([data-kategori="cizim"]),
+#filtre-masa:checked ~ .vitrin-izgara-alani .vitrin-oge:not([data-kategori="masa"]),
+#filtre-atolye:checked ~ .vitrin-izgara-alani .vitrin-oge:not([data-kategori="atolye"]) {
+  display: none;
+}
+
+.vitrin-alt-bilgi {
+  background-color: var(--kart-bej);
+  border-top: 1px solid var(--pafta-cizgi);
+  padding: 1rem 1.25rem;
+}
+
+.vitrin-incele-tetik {
+  cursor: pointer;
+}
