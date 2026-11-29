@@ -170,7 +170,7 @@
 })();
 
 /* ==========================================================================
-   MİMARİ İMLEÇ TAKİBİ VE KRONOLOJİ GİRİŞ ANİMASYONU
+   MİMARİ İMLEÇ TAKİBİ, AKILLI AÇIKLAMA ETİKETİ VE KRONOLOJİ GİRİŞ ANİMASYONU
    ========================================================================== */
 (function () {
   /* 1. Kronolojik Kartların Kaydıkça Canlanması */
@@ -204,7 +204,7 @@
     }
   }
 
-  /* 2. Masaüstü Mimari İmleç Sahnesi (Gerçek Mouse İmleciyle Birlikte Çalışır) */
+  /* 2. Masaüstü Mimari İmleç Sahnesi + Bağlamsal Bilgi Etiketi */
   var inceIsaretci = window.matchMedia && window.matchMedia("(pointer: fine)").matches;
   if (!inceIsaretci) return;
 
@@ -214,9 +214,45 @@
   sahne.innerHTML =
     '<span class="mimari-imlec-eksen-x"></span>' +
     '<span class="mimari-imlec-eksen-y"></span>' +
-    '<span class="mimari-imlec-cerceve"></span>';
+    '<span class="mimari-imlec-cerceve"></span>' +
+    '<span class="mimari-imlec-etiket"></span>';
 
   document.body.appendChild(sahne);
+  var etiketKutusu = sahne.querySelector(".mimari-imlec-etiket");
+
+  function imlecAciklamasiBul(hedef) {
+    if (!hedef) return "";
+
+    var ozelEtiket = hedef.getAttribute("data-imlec-etiket");
+    if (ozelEtiket) return ozelEtiket;
+
+    if (hedef.classList.contains("mimari-antet-marka")) return "ANA PAFTA";
+    if (hedef.classList.contains("yukari-cik-btn")) return "EN ÜSTE ÇIK";
+    if (hedef.classList.contains("donem-hap-link")) return "DÖNEME ATLA";
+    if (hedef.classList.contains("tunel-filtre-btn")) return "EKSENİ FİLTRELE";
+    if (hedef.classList.contains("filtre-etiket")) return "KATEGORİ SEÇ";
+    if (hedef.classList.contains("vitrin-karti") || hedef.classList.contains("vitrin-incele-tetik")) {
+      return "ATÖLYE ESERİ";
+    }
+    if (hedef.classList.contains("mimari-tunel-karti") || hedef.classList.contains("kronoloji-ogesi")) {
+      return "AKADEMİK KAYIT";
+    }
+    if (hedef.classList.contains("arastirma-pafta-karti")) return "ARAŞTIRMA ALANI";
+    if (hedef.classList.contains("nav-link")) return "PAFTAYA GİT";
+
+    if (hedef.tagName === "A") {
+      var href = (hedef.getAttribute("href") || "").toLowerCase();
+      if (hedef.getAttribute("target") === "_blank") return "DIŞ KAYNAĞA GİT";
+      if (href.indexOf("akademik") !== -1) return "KRONOLOJİYİ AÇ";
+      if (href.indexOf("yayinlar") !== -1) return "YAYINLARI AÇ";
+      if (href.indexOf("deri-atolyesi") !== -1) return "ATÖLYEYİ AÇ";
+      if (href.indexOf("iletisim") !== -1) return "İLETİŞİME GEÇ";
+      return "BAĞLANTIYI AÇ";
+    }
+
+    if (hedef.tagName === "BUTTON") return "SEÇ";
+    return "İNCELE";
+  }
 
   var hedefX = window.innerWidth / 2;
   var hedefY = window.innerHeight / 2;
@@ -235,16 +271,28 @@
       hareketBasladi = true;
     }
     sahne.style.opacity = "1";
+
+    if (window.innerWidth - hedefX < 185) {
+      sahne.classList.add("mimari-imlec-sola");
+    } else {
+      sahne.classList.remove("mimari-imlec-sola");
+    }
   });
 
   document.addEventListener("mouseover", function (e) {
     var hedef = e.target.closest(
-      "a, button, label, .vitrin-karti, .mimari-tunel-karti, .kronoloji-ogesi, .arastirma-pafta-karti"
+      "[data-imlec-etiket], a, button, label, .vitrin-karti, .mimari-tunel-karti, .kronoloji-ogesi, .arastirma-pafta-karti"
     );
     if (hedef) {
       document.body.classList.add("mimari-imlec-etkilesim");
+      var metin = imlecAciklamasiBul(hedef);
+      if (metin && etiketKutusu) {
+        etiketKutusu.textContent = metin;
+        document.body.classList.add("mimari-imlec-etiket-aktif");
+      }
     } else {
       document.body.classList.remove("mimari-imlec-etkilesim");
+      document.body.classList.remove("mimari-imlec-etiket-aktif");
     }
   });
 
@@ -258,6 +306,7 @@
 
   document.addEventListener("mouseleave", function () {
     sahne.style.opacity = "0";
+    document.body.classList.remove("mimari-imlec-etiket-aktif");
   });
 
   document.addEventListener("mouseenter", function () {

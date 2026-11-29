@@ -1497,3 +1497,54 @@ h1, h2, h3, h4, .monografi-baslik {
     height: 26px;
   }
 }
+/* --------------------------------------------------------------------------
+   14.  ÜZERİNE GELİNDİĞİNDE NE OLDUĞUNU SÖYLEYEN MİMARİ İMLEÇ ETİKETİ
+   -------------------------------------------------------------------------- */
+@media (pointer: fine) {
+  .mimari-imlec-etiket {
+    position: absolute;
+    left: calc(100% + 14px);
+    top: 50%;
+    transform: translate(-6px, -50%);
+    background-color: var(--orman-yesili);
+    color: var(--zemin-bej);
+    border: 1px solid rgba(200, 146, 54, 0.45);
+    border-left: 3px solid var(--yaprak-turuncusu);
+    font-size: 0.64rem;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    line-height: 1;
+    padding: 0.34rem 0.62rem;
+    white-space: nowrap;
+    box-shadow: 0 6px 16px rgba(30, 57, 42, 0.22);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.2s ease, transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.2s ease;
+  }
+
+  body.mimari-imlec-etiket-aktif .mimari-imlec-etiket {
+    opacity: 1;
+    visibility: visible;
+    transform: translate(0, -50%);
+  }
+
+  /* Sağ kenara yaklaşınca etiket ekran dışına taşmasın diye sola geçer */
+  .mimari-imlec-sahne.mimari-imlec-sola .mimari-imlec-etiket {
+    left: auto;
+    right: calc(100% + 14px);
+    border-left: 1px solid rgba(200, 146, 54, 0.45);
+    border-right: 3px solid var(--yaprak-turuncusu);
+    transform: translate(6px, -50%);
+  }
+
+  body.mimari-imlec-etiket-aktif .mimari-imlec-sahne.mimari-imlec-sola .mimari-imlec-etiket {
+    transform: translate(0, -50%);
+  }
+}
+
+@media (pointer: coarse) {
+  .mimari-imlec-etiket {
+    display: none !important;
+  }
+}
