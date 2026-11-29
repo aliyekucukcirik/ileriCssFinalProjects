@@ -210,74 +210,134 @@
     <!-- ======================================================================
          ÖZEL EKLENEN BÖLÜM + ZENBLOG IZGARASI: Mimari Monografi Karşılama Alanı
          ====================================================================== -->
-    <section class="py-5">
-      <div class="container py-lg-4">
+    <section class="hero-mimari-sahne py-5">
+      <!-- Arka Plan Mimari Pusula ve Teknik Cephe Çizimi -->
+      <div class="hero-pusula-sus" aria-hidden="true"></div>
+      <svg class="hero-arka-eskiz d-none d-lg-block" viewBox="0 0 420 260" aria-hidden="true">
+        <line x1="20" y1="230" x2="400" y2="230" />
+        <line x1="60" y1="30" x2="60" y2="245" stroke-dasharray="4 4" />
+        <line x1="340" y1="30" x2="340" y2="245" stroke-dasharray="4 4" />
+        <rect x="90" y="95" width="130" height="135" />
+        <polygon points="82,95 155,45 228,95" />
+        <rect x="220" y="130" width="105" height="100" />
+        <line x1="90" y1="145" x2="220" y2="145" />
+        <circle cx="155" cy="76" r="10" />
+      </svg>
+
+      <div class="container py-lg-4 position-relative">
         <div class="row g-5 align-items-center">
           <!-- Sol Editoryal Tanıtım Sütunu -->
           <div class="col-lg-7">
-            <span class="bolum-ust-etiket">Mimarlık Eğitimi &bull; Stüdyo Pedagojisi &bull; Deri Atölyesi</span>
-            <h1 class="display-4 mb-4">
-              Mekân Kurgusundan Malzeme Hafızasına: Akademik ve Atölye Seçkisi
+            <div class="hero-giris hero-giris-1">
+              <span class="bolum-ust-etiket">Mimarlık Eğitimi &bull; Stüdyo Pedagojisi &bull; Deri Atölyesi</span>
+            </div>
+
+            <h1 class="display-4 mb-4 hero-giris hero-giris-2">
+              Mekân Kurgusundan Malzeme Hafızasına: <span class="hero-vurgu-kelime">Akademik</span> ve Atölye Seçkisi
             </h1>
-            <p class="lead mb-4" style="color: var(--ikincil-metin);">
+
+            <p class="lead mb-4 hero-aciklama hero-giris hero-giris-3">
               Karadeniz Teknik Üniversitesi Mimarlık Bölümü'nde tamamlanan lisans, yüksek lisans ve doktora eğitiminin ardından akademik çalışmalarını <strong>Samsun Üniversitesi Mimarlık ve Tasarım Fakültesi</strong> bünyesinde sürdüren Dr. Öğr. Üyesi Pelin Durmuş Hocaoğlu; mimari tasarım stüdyosu eğitimi, yaratıcı düşünme yöntemleri ve doğal deri işçiliği üretimlerini tek bir bütünlükte bir araya getirmektedir.
             </p>
 
-            <!-- AVESIS Kayıtlı Akademik Profil Özeti Rozeti (Mobil Uyumlu Esnek Düzen) -->
-            <div class="yazar-rozet-karti d-flex flex-column flex-sm-row align-items-start align-items-sm-center gap-3 mb-4">
+            <!-- AVESIS Kayıtlı Akademik Profil Özeti Rozeti -->
+            <div class="yazar-rozet-karti hero-rozet-kart d-flex flex-column flex-sm-row align-items-start align-items-sm-center gap-3 mb-4 hero-giris hero-giris-4">
               <img src="assets/img/profil/pelin-hocaoglu.jpg" alt="Dr. Öğr. Üyesi Pelin Durmuş Hocaoğlu" class="yazar-avatar rounded-circle flex-shrink-0">
               <div>
-                <strong class="d-block" style="color: var(--orman-yesili);">Dr. Öğr. Üyesi Pelin Durmuş Hocaoğlu</strong>
-                <span class="small d-block" style="color: var(--ikincil-metin);">Samsun Üniversitesi, Mimarlık ve Tasarım Fakültesi, Mimarlık Bölümü</span>
-                <span class="small" style="color: var(--yaprak-turuncusu);"><i class="bi bi-patch-check-fill me-1"></i>AVESIS &amp; ORCID Kayıtlı Akademik Özgeçmiş</span>
+                <strong class="d-block hero-yazar-isim">Dr. Öğr. Üyesi Pelin Durmuş Hocaoğlu</strong>
+                <span class="small d-block hero-yazar-kurum">Samsun Üniversitesi, Mimarlık ve Tasarım Fakültesi, Mimarlık Bölümü</span>
+                <span class="small hero-yazar-rozet-not"><i class="bi bi-patch-check-fill me-1"></i>AVESIS &amp; ORCID Kayıtlı Akademik Özgeçmiş</span>
               </div>
             </div>
 
             <!-- Sayfa Yönlendirme Butonları -->
-            <div class="d-flex flex-wrap gap-3 mb-5">
-              <a href="akademik.html" class="btn btn-orman">
+            <div class="d-flex flex-wrap gap-3 mb-5 hero-giris hero-giris-4">
+              <a href="akademik.html" class="btn btn-orman" data-imlec-etiket="KRONOLOJİYİ AÇ">
                 Kronolojik Akademik Geçmiş <i class="bi bi-arrow-right ms-2"></i>
               </a>
-              <a href="deri-atolyesi.html" class="btn btn-mimari-cerceve">
-                Deri Atölyesi Vitrini
+              <a href="deri-atolyesi.html" class="btn btn-mimari-cerceve" data-imlec-etiket="ATÖLYEYİ GEZ">
+                Deri Atölyesi Vitrini <i class="bi bi-grid ms-2"></i>
               </a>
             </div>
 
-            <!-- ÖZEL EKLENEN BÖLÜM: Mimari Pafta İndeks Özeti (Responsive Sütunlar) -->
-            <div class="row g-4">
+            <!-- Etkileşimli Mimari Pafta İndeks Özeti -->
+            <div class="row g-3 g-md-4 hero-giris hero-giris-5">
               <div class="col-12 col-sm-4">
-                <div class="indeks-kutu">
+                <a href="akademik.html" class="indeks-kutu hero-indeks-kart d-block text-decoration-none" data-imlec-etiket="2006–2026 AKIŞI">
+                  <span class="hero-indeks-kod">01 // AKADEMİ</span>
                   <div class="indeks-rakam">2006–2026</div>
-                  <div class="small fw-semibold mt-1">Kesintisiz Kronoloji</div>
-                  <div class="small" style="color: var(--ikincil-metin);">Lisans'tan Dr. Öğr. Üyeliğine</div>
-                </div>
+                  <div class="small fw-semibold mt-1 hero-indeks-baslik">Kesintisiz Kronoloji</div>
+                  <div class="small hero-indeks-alt">Lisans'tan Dr. Öğr. Üyeliğine</div>
+                </a>
               </div>
               <div class="col-12 col-sm-4">
-                <div class="indeks-kutu">
+                <a href="yayinlar.html" class="indeks-kutu hero-indeks-kart d-block text-decoration-none" data-imlec-etiket="ESERLERİ İNCELE">
+                  <span class="hero-indeks-kod">02 // LİTERATÜR</span>
                   <div class="indeks-rakam">5 Yayın</div>
-                  <div class="small fw-semibold mt-1">Bilimsel Eserler</div>
-                  <div class="small" style="color: var(--ikincil-metin);">Hakemli Makale &amp; Bildiriler</div>
-                </div>
+                  <div class="small fw-semibold mt-1 hero-indeks-baslik">Bilimsel Eserler</div>
+                  <div class="small hero-indeks-alt">Hakemli Makale &amp; Bildiriler</div>
+                </a>
               </div>
               <div class="col-12 col-sm-4">
-                <div class="indeks-kutu">
+                <a href="deri-atolyesi.html" class="indeks-kutu hero-indeks-kart d-block text-decoration-none" data-imlec-etiket="ZANAAT SEÇKİSİ">
+                  <span class="hero-indeks-kod">03 // ZANAAT</span>
                   <div class="indeks-rakam">Atölye</div>
-                  <div class="small fw-semibold mt-1">Deri Tasarımı</div>
-                  <div class="small" style="color: var(--ikincil-metin);">El İşçiliği &amp; Form Seçkisi</div>
-                </div>
+                  <div class="small fw-semibold mt-1 hero-indeks-baslik">Deri Tasarımı</div>
+                  <div class="small hero-indeks-alt">El İşçiliği &amp; Form Seçkisi</div>
+                </a>
               </div>
             </div>
           </div>
 
-          <!-- Sağ Kaydırılmış Çerçeveli Mimari Pafta Görseli -->
-          <div class="col-lg-5">
-            <figure class="pafta-cerceve pafta-kaydirilmis-arka mb-0">
-              <img src="assets/img/mimari/hero-monografi.jpg" alt="Mimari kütle etüdü ve doğal malzeme kompozisyonu" class="img-fluid w-100">
-              <figcaption class="d-flex flex-wrap justify-content-between align-items-center gap-1 pt-3 px-1 small" style="color: var(--ikincil-metin);">
-                <span><strong style="color: var(--orman-yesili);">PAFTA 01</strong> &bull; Mimari Kütle ve Malzeme Dengesi</span>
-                <span>SAMÜ Mimarlık</span>
-              </figcaption>
-            </figure>
+          <!-- Sağ 3B Etkileşimli Mimari Pafta Vitrini -->
+          <div class="col-lg-5 hero-giris hero-giris-3">
+            <div class="hero-pafta-kapsayici">
+              <!-- Üst Mimari Kot Rozeti -->
+              <div class="hero-kot-etiketi" aria-hidden="true">
+                <span>KOT +0.00</span>
+                <span>&bull;</span>
+                <span>ÖLÇEK 1:50</span>
+              </div>
+
+              <figure id="heroPaftaKarti" class="pafta-cerceve pafta-kaydirilmis-arka hero-pafta-vitrini mb-0" data-tilt-kart>
+                <!-- Pafta Üst Teknik Kontrol Şeridi -->
+                <div class="pafta-ust-kontrol d-flex flex-wrap justify-content-between align-items-center gap-2 pb-2 mb-2">
+                  <span class="pafta-seri-no">PAFTA 01 // MONOGRAFİ</span>
+                  <div class="pafta-mod-anahtari" role="group" aria-label="Pafta Görünüm Katmanı">
+                    <button type="button" class="pafta-mod-btn aktif" data-pafta-mod="monografi" data-imlec-etiket="DOĞAL GÖRÜNÜM">
+                      Monografi
+                    </button>
+                    <button type="button" class="pafta-mod-btn" data-pafta-mod="teknik" data-imlec-etiket="TEKNİK IZGARAYI AÇ">
+                      Teknik Aks
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Görsel + Teknik Aks & Ölçü Katmanı -->
+                <div class="hero-gorsel-sahne">
+                  <img src="assets/img/mimari/hero-monografi.jpg" alt="Mimari kütle etüdü ve doğal malzeme kompozisyonu" class="img-fluid w-100 hero-ana-gorsel">
+
+                  <!-- Teknik Aks Modunda Açılan Mimari Çizim Katmanı -->
+                  <div class="pafta-teknik-katman" aria-hidden="true">
+                    <span class="teknik-nisangah tekn-sol-ust"></span>
+                    <span class="teknik-nisangah tekn-sag-ust"></span>
+                    <span class="teknik-nisangah tekn-sol-alt"></span>
+                    <span class="teknik-nisangah tekn-sag-alt"></span>
+                    <div class="teknik-eksen-yatay"><span>AKS X // 00.00</span></div>
+                    <div class="teknik-eksen-dikey"><span>AKS Y // +12.40</span></div>
+                    <div class="teknik-alt-olcek">
+                      <span>MODÜL: ALTIN ORAN 1:1.618</span>
+                      <span>SAMÜ MİMARLIK</span>
+                    </div>
+                  </div>
+                </div>
+
+                <figcaption class="d-flex flex-wrap justify-content-between align-items-center gap-1 pt-3 px-1 small hero-pafta-figcap">
+                  <span><strong class="hero-figcap-vurgu">PAFTA 01</strong> &bull; Mimari Kütle ve Malzeme Dengesi</span>
+                  <span class="hero-figcap-kurum">SAMÜ Mimarlık</span>
+                </figcaption>
+              </figure>
+            </div>
           </div>
         </div>
       </div>

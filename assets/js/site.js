@@ -436,3 +436,30 @@
     });
   }
 })();
+
+/* ==========================================================================
+   HERO PAFTA VİTRİNİ: MONOGRAFİ / TEKNİK AKS KATMANI DEĞİŞTİRİCİ
+   ========================================================================== */
+(function () {
+  var paftaKarti = document.getElementById("heroPaftaKarti");
+  var modButonlari = document.querySelectorAll(".pafta-mod-btn");
+
+  if (!paftaKarti || modButonlari.length === 0) return;
+
+  modButonlari.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var mod = btn.getAttribute("data-pafta-mod");
+
+      modButonlari.forEach(function (b) {
+        b.classList.remove("aktif");
+      });
+      btn.classList.add("aktif");
+
+      if (mod === "teknik") {
+        paftaKarti.classList.add("teknik-aks-aktif");
+      } else {
+        paftaKarti.classList.remove("teknik-aks-aktif");
+      }
+    });
+  });
+})();
