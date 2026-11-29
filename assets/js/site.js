@@ -463,3 +463,175 @@
     });
   });
 })();
+/* ==========================================================================
+   YAYINLAR SAYFASI: TÜR FİLTRESİ, ÖZET ÇEKMECESİ VE APA 7 KAYNAKÇA KOPYALAMA
+   ========================================================================== */
+(function () {
+  var yayinFiltreButonlari = document.querySelectorAll(".yayin-filtre-btn");
+  var yayinKartlari = document.querySelectorAll(".yayin-pafta-karti");
+
+  if (yayinFiltreButonlari.length > 0 && yayinKartlari.length > 0) {
+    yayinFiltreButonlari.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var secim = btn.getAttribute("data-yayin-filtre");
+
+        yayinFiltreButonlari.forEach(function (b) {
+          b.classList.remove("aktif");
+        });
+        btn.classList.add("aktif");
+
+        yayinKartlari.forEach(function (kart) {
+          var tur = kart.getAttribute("data-yayin-tur");
+          if (secim === "tumu" || tur === secim) {
+            kart.classList.remove("yayin-gizli");
+          } else {
+            kart.classList.add("yayin-gizli");
+          }
+        });
+      });
+    });
+  }
+
+  /* Özet & Kavramlar Çekmecesi Aç/Kapat */
+  var ozetButonlari = document.querySelectorAll("[data-ozet-hedef]");
+  ozetButonlari.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var hedefId = btn.getAttribute("data-ozet-hedef");
+      var kutu = document.getElementById(hedefId);
+      if (!kutu) return;
+
+      var acikMi = kutu.classList.toggle("acik");
+      if (acikMi) {
+        btn.innerHTML = '<i class="bi bi-chevron-up me-1"></i>Özeti Gizle';
+      } else {
+        btn.innerHTML = '<i class="bi bi-text-paragraph me-1"></i>Özet &amp; Kavramlar';
+      }
+    });
+  });
+
+  /* Tek Tıkla APA 7 Kaynakça Kopyalama */
+  var apaButonlari = document.querySelectorAll("[data-apa-metin]");
+  apaButonlari.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var metin = btn.getAttribute("data-apa-metin");
+      if (!metin) return;
+
+      function kopyalandiGoster() {
+        var eskiHtml = btn.innerHTML;
+        btn.classList.add("kopyalandi");
+        btn.innerHTML = '<i class="bi bi-check2-circle me-1"></i>Kaynakça Kopyalandı';
+        window.setTimeout(function () {
+          btn.classList.remove("kopyalandi");
+          btn.innerHTML = eskiHtml;
+        }, 1800);
+      }
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(metin).then(kopyalandiGoster);
+      } else {
+        var gecici = document.createElement("textarea");
+        gecici.value = metin;
+        document.body.appendChild(gecici);
+        gecici.select();
+        document.execCommand("copy");
+        document.body.removeChild(gecici);
+        kopyalandiGoster();
+      }
+    });
+  });
+})();
+/* ==========================================================================
+   İLETİŞİM SAYFASI: HARİTA / UYDU GEÇİŞİ, E-POSTA KOPYALAMA VE FORM KONTROLÜ
+   ========================================================================== */
+(function () {
+  /* 1. Kurumsal E-Posta Adresi Kopyalama */
+  var mailKopyalaBtn = document.getElementById("mailKopyalaBtn");
+  if (mailKopyalaBtn) {
+    mailKopyalaBtn.addEventListener("click", function () {
+      var adres = mailKopyalaBtn.getAttribute("data-kopyala-metin") || "pelin.hocaoglu@samsun.edu.tr";
+      var eskiHtml = mailKopyalaBtn.innerHTML;
+
+      function kopyalandiBildir() {
+        mailKopyalaBtn.classList.add("kopyalandi");
+        mailKopyalaBtn.innerHTML = '<i class="bi bi-check2 me-1"></i>Kopyalandı';
+        window.setTimeout(function () {
+          mailKopyalaBtn.classList.remove("kopyalandi");
+          mailKopyalaBtn.innerHTML = eskiHtml;
+        }, 1800);
+      }
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(adres).then(kopyalandiBildir);
+      } else {
+        var gecici = document.createElement("textarea");
+        gecici.value = adres;
+        document.body.appendChild(gecici);
+        gecici.select();
+        document.execCommand("copy");
+        document.body.removeChild(gecici);
+        kopyalandiBildir();
+      }
+    });
+  }
+
+  /* 2. Harita / Uydu Görünümü Değiştirici */
+  var haritaFrame = document.getElementById("kampusHaritaFrame");
+  var haritaModButonlari = document.querySelectorAll(".harita-mod-btn");
+
+  if (haritaFrame && haritaModButonlari.length > 0) {
+    var temelSorgu =
+      "https://maps.google.com/maps?q=Samsun%20%C3%9Cniversitesi%20Ball%C4%B1ca%20Kamp%C3%BCs%C3%BC%20Mimarlik%20ve%20Tasarim%20Fakultesi&z=15&output=embed&iwloc=near&t=";
+
+    haritaModButonlari.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var mod = btn.getAttribute("data-harita-mod");
+        haritaModButonlari.forEach(function (b) {
+          b.classList.remove("aktif");
+        });
+        btn.classList.add("aktif");
+
+        haritaFrame.src = temelSorgu + (mod === "uydu" ? "k" : "m");
+      });
+    });
+  }
+
+  /* 3. İletişim Formu Doğrulama ve Doğrudan E-Posta Aktarımı */
+  var iletisimForm = document.getElementById("iletisimPaftaFormu");
+  var sonucKutusu = document.getElementById("iletisimFormSonuc");
+
+  if (iletisimForm && sonucKutusu) {
+    iletisimForm.addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      var ad = document.getElementById("gonderenAd").value.trim();
+      var mail = document.getElementById("gonderenMail").value.trim();
+      var konu = document.getElementById("mesajKonusu").value;
+      var mesaj = document.getElementById("mesajIcerik").value.trim();
+
+      if (!ad || !mail || !mesaj) {
+        sonucKutusu.classList.remove("d-none");
+        sonucKutusu.innerHTML =
+          '<strong>Eksik Bilgi:</strong> Lütfen adınız, e-posta adresiniz ve mesaj alanlarını eksiksiz doldurunuz.';
+        return;
+      }
+
+      var mailGovde =
+        "Gönderen: " + ad + " (" + mail + ")\n" +
+        "Konu: " + konu + "\n\n" +
+        mesaj;
+
+      var mailtoBaglanti =
+        "mailto:pelin.hocaoglu@samsun.edu.tr?subject=" +
+        encodeURIComponent("[" + konu + "] " + ad) +
+        "&body=" +
+        encodeURIComponent(mailGovde);
+
+      sonucKutusu.classList.remove("d-none");
+      sonucKutusu.innerHTML =
+        '<strong>Mesajınız Hazırlandı:</strong> E-posta uygulamanız üzerinden doğrudan iletmek için ' +
+        '<a href="' + mailtoBaglanti + '" class="fw-bold text-decoration-underline">buraya tıklayabilirsiniz</a>.';
+
+      window.location.href = mailtoBaglanti;
+    });
+  }
+})();

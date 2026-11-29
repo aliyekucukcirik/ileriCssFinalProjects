@@ -4,7 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Yayınlar &amp; Makaleler | Dr. Öğr. Üyesi Pelin Durmuş Hocaoğlu</title>
-  <meta name="description" content="Dr. Öğr. Üyesi Pelin Durmuş Hocaoğlu'nun AVESIS kayıtlı hakemli dergi makalesi, SCAMPER öğrenme modeli çalışmaları ve uluslararası sempozyum bildirileri.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <meta name="description" content="Dr. Öğr. Üyesi Pelin Durmuş Hocaoğlu'nun mimari tasarım eğitimi, SCAMPER yaratıcı düşünme modeli ve sürdürülebilir mimarlık alanlarındaki hakemli makale, bildiri ve doktora tezi yayınları.">
 
   <!-- Bootstrap 5 CSS -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -18,17 +19,16 @@
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-
-  <!-- ÖZEL EKLENEN BÖLÜM: Sayfa Kaydırma İlerleme Çizgisi -->
+  <!-- Sayfa Kaydırma İlerleme Çizgisi -->
   <div class="mimari-ilerleme-cubugu" aria-hidden="true">
     <div id="mimariIlerlemeDolgu" class="mimari-ilerleme-dolgu"></div>
   </div>
 
-  <!-- ÖZEL EKLENEN BÖLÜM: F5 / Açılışta Sayfaya Özel Mimari Çizim Ekranı -->
+  <!-- F5 / Açılışta Sayfaya Özel Mimari Çizim Ekranı -->
   <div id="mimariPreloader" class="mimari-preloader" data-mevcut-sayfa="yayinlar" aria-hidden="true">
     <div class="mimari-cizim-kutu">
       <svg id="acilisSvgSahne" viewBox="0 0 380 220" role="presentation">
-        <!-- Ana Sayfa: Çok katlı yapı ve çatı formu -->
+        <!-- Ana Sayfa -->
         <g class="sayfa-cizim-grup" data-sayfa="index">
           <line class="cizgi-zemin" x1="28" y1="184" x2="352" y2="184" />
           <polygon class="cizgi-vurgu" points="74,84 128,44 182,84" />
@@ -42,7 +42,7 @@
           <rect class="cizgi-detay" x="236" y="132" width="24" height="22" />
         </g>
 
-        <!-- Kronolojik Geçmiş: Kademeli yükselen binalar -->
+        <!-- Kronolojik Geçmiş -->
         <g class="sayfa-cizim-grup" data-sayfa="akademik">
           <line class="cizgi-zemin" x1="32" y1="184" x2="348" y2="184" />
           <rect class="cizgi-ana" x="62" y="136" width="66" height="48" />
@@ -67,7 +67,7 @@
           <line class="cizgi-detay" x1="214" y1="106" x2="284" y2="112" />
         </g>
 
-        <!-- Deri Atölyesi: El çantası / atölye form silüeti -->
+        <!-- Deri Atölyesi -->
         <g class="sayfa-cizim-grup" data-sayfa="deri-atolyesi">
           <line class="cizgi-zemin" x1="48" y1="184" x2="332" y2="184" />
           <path class="cizgi-vurgu" d="M150,86 L150,62 C150,50 230,50 230,62 L230,86" />
@@ -76,7 +76,7 @@
           <rect class="cizgi-detay" x="178" y="108" width="24" height="20" />
         </g>
 
-        <!-- İletişim: Konum pini ve mimari yapı karesi -->
+        <!-- İletişim -->
         <g class="sayfa-cizim-grup" data-sayfa="iletisim">
           <line class="cizgi-zemin" x1="36" y1="184" x2="344" y2="184" />
           <rect class="cizgi-ana" x="78" y="122" width="84" height="62" />
@@ -88,7 +88,7 @@
     </div>
   </div>
 
-  <!-- ÖZEL EKLENEN BÖLÜM: Navbar Linklerine Tıklayınca Çalışan Geçiş Sahnesi -->
+  <!-- Navbar Linklerine Tıklayınca Çalışan Geçiş Sahnesi -->
   <div id="sayfaGecisKatmani" class="sayfa-gecis-katmani" aria-hidden="true">
     <div class="mimari-cizim-kutu">
       <svg id="gecisSvgSahne" viewBox="0 0 380 220" role="presentation">
@@ -143,19 +143,15 @@
     </div>
   </div>
 
-  <!-- ========================================================================
-       ZENBLOG ŞABLONUNDAN UYARLANAN: Üst Kurumsal Bilgi Şeridi
-       ======================================================================== -->
+  <!-- Üst Kurumsal Bilgi Şeridi -->
   <div class="ust-bilgi-seridi">
     <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
       <span>Samsun Üniversitesi &bull; Mimarlık ve Tasarım Fakültesi</span>
-      <span>AVESIS Kayıtlı Bilimsel Yayınlar ve Makale Okuma Masası</span>
+      <span>AVESIS, WoS (AHCI) &amp; Scopus Kayıtlı Bilimsel Yayınlar</span>
     </div>
   </div>
 
-  <!-- ========================================================================
-       MİMARİ PAFTA ANTETLİ VE ÖLÇEK CETVELLİ YENİ NAVBAR
-       ======================================================================== -->
+  <!-- Mimari Pafta Antetli ve Ölçek Cetvelli Navbar -->
   <header class="sticky-top">
     <nav class="navbar navbar-expand-lg mimari-navbar" aria-label="Ana Gezinme Menüsü">
       <div class="container">
@@ -208,340 +204,415 @@
   </header>
 
   <main>
-    <!-- ======================================================================
-         ORTAK BLUEPRINT HERO BÖLÜMÜ
-         ====================================================================== -->
+    <!-- Mimari Blueprint Yayınlar Sayfa Başlığı -->
     <section class="mimari-blueprint-hero py-5">
       <div class="mimari-pusula-halka" aria-hidden="true"></div>
       <div class="container py-lg-3 position-relative">
         <div class="row g-4 align-items-center">
           <div class="col-lg-8">
-            <span class="bolum-ust-etiket">Pafta 03 &bull; Bilimsel Üretim ve Okuma Masası</span>
-            <h1 class="display-4 mb-3">Makaleler ve Bilimsel Toplantı Bildirileri</h1>
-            <p class="lead mb-0" style="color: var(--ikincil-metin);">
-              Mimari tasarım stüdyosu eğitimi, SCAMPER yaratıcı öğrenme modeli, temel tasarım ilkeleri ve sürdürülebilir mimarlık ekseninde yayımlanmış hakemli makale ve bildirilerin tamamı.
+            <span class="bolum-ust-etiket">Pafta 03 &bull; Bilimsel Literatür &amp; Akademik Yayın Arşivi</span>
+            <h1 class="display-4 mb-3">Makaleler, Bildiriler ve Doktora Araştırmaları</h1>
+            <p class="lead mb-0 yayin-alt-metin">
+              Mimari tasarım stüdyosu pedagojisi, SCAMPER yaratıcı düşünme modeli, temel tasarım eğitimi ve sürdürülebilir mekân kurgusu üzerine üretilen bilimsel eserler; yayınlandıkları dergi, sempozyum arşivi ve dizin bağlantılarıyla birlikte sunulmaktadır.
             </p>
           </div>
 
+          <!-- Sağ Akademik İndeks Özet Kartı -->
           <div class="col-lg-4">
             <div class="yazar-rozet-karti">
-              <span class="small text-uppercase fw-semibold d-block mb-1" style="color: var(--yaprak-turuncusu); letter-spacing: 0.08em;">AVESIS Yayın Özeti</span>
-              <strong class="d-block mb-1" style="color: var(--orman-yesili);">1 Hakemli Dergi Makalesi &bull; 4 Bildiri</strong>
-              <span class="small" style="color: var(--ikincil-metin);">2015–2025 dönemi ulusal ve uluslararası bilimsel çalışmalar</span>
+              <span class="small text-uppercase fw-bold d-block mb-1 yayin-vurgu-renk">Doğrudan Akademik Erişim</span>
+              <strong class="d-block mb-2 yayin-ana-renk">5 Kayıtlı Bilimsel Eser</strong>
+              <p class="small mb-3 yayin-alt-metin">
+                Tüm eserlerin tam künyelerine ve dizin kayıtlarına Samsun Üniversitesi AVESIS sayfasından da doğrudan ulaşabilirsiniz.
+              </p>
+              <a href="https://avesis.samsun.edu.tr" target="_blank" rel="noopener noreferrer" class="btn btn-orman btn-sm w-100" data-imlec-etiket="AVESIS PORTALINA GİT">
+                AVESIS Yayın Profilini Aç <i class="bi bi-box-arrow-up-right ms-1"></i>
+              </a>
             </div>
           </div>
+        </div>
+
+        <!-- Alt Teknik Literatür Ölçek Şeridi -->
+        <div class="mimari-kot-cetveli mt-4 pt-3 d-none d-md-flex justify-content-between align-items-center" aria-hidden="true">
+          <span>01 // HAKEMLİ MAKALELER (2)</span>
+          <span>02 // ULUSLARARASI BİLDİRİLER (2)</span>
+          <span>03 // DOKTORA TEZİ (1)</span>
+          <span>04 // AHCI &bull; SCOPUS &bull; TR DİZİN</span>
         </div>
       </div>
     </section>
 
-    <!-- ======================================================================
-         ORTAK HIZLI ERİŞİM ŞERİDİ
-         ====================================================================== -->
+    <!-- Yayın Türü Filtreleme ve Hızlı Erişim Şeridi -->
     <div class="donem-atlama-seridi py-3">
       <div class="container d-flex flex-wrap align-items-center justify-content-between gap-2">
-        <span class="small fw-semibold text-uppercase" style="color: var(--orman-yesili); letter-spacing: 0.08em;">
-          <i class="bi bi-book-half me-1" style="color: var(--yaprak-turuncusu);"></i>Sayfa İçi Bölümler:
+        <span class="small fw-semibold text-uppercase yayin-ana-renk">
+          <i class="bi bi-journal-richtext me-1 yayin-vurgu-renk"></i>Yayın Türüne Göre Filtrele:
         </span>
-        <div class="d-flex flex-wrap gap-2">
-          <a href="#hakemli-makale" class="donem-hap-link">2024 Hakemli Dergi Makalesi (Okuma Alanı)</a>
-          <a href="#scamper-modeli" class="donem-hap-link">SCAMPER Stüdyo Yaklaşımı</a>
-          <a href="#bildiriler-listesi" class="donem-hap-link">Bilimsel Toplantı Bildirileri (4 Eser)</a>
+        <div class="yayin-filtre-grubu d-flex flex-wrap gap-2" role="group" aria-label="Yayın Türü Filtresi">
+          <button type="button" class="yayin-filtre-btn aktif" data-yayin-filtre="tumu" data-imlec-etiket="TÜM ESERLER">
+            Tümü (5)
+          </button>
+          <button type="button" class="yayin-filtre-btn" data-yayin-filtre="makale" data-imlec-etiket="MAKALELERİ SÜZ">
+            Hakemli Makaleler (2)
+          </button>
+          <button type="button" class="yayin-filtre-btn" data-yayin-filtre="bildiri" data-imlec-etiket="BİLDİRİLERİ SÜZ">
+            Uluslararası Bildiriler (2)
+          </button>
+          <button type="button" class="yayin-filtre-btn" data-yayin-filtre="tez" data-imlec-etiket="TEZ KAYDINI GÖSTER">
+            Doktora Tezi (1)
+          </button>
         </div>
       </div>
     </div>
 
-    <!-- ======================================================================
-         ZENBLOG SINGLE-POST UYARLAMASI: Doğrudan Makale Okuma Masası
-         ====================================================================== -->
-    <section id="hakemli-makale" class="py-5" style="scroll-margin-top: 130px;">
+    <!-- Bilimsel Yayınlar ve Bildiriler Pafta Listesi -->
+    <section class="py-5">
       <div class="container">
-        <div class="makale-okuma-paftasi">
-          <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
-            <span class="yil-rozeti">2024</span>
-            <span class="tur-rozeti-gorev">Hakemli Dergi &bull; Tam Makale</span>
-            <span class="tur-rozeti-egitim">Doktora Tezi Araştırma Çıktısı</span>
+        <div class="d-grid gap-4" id="yayinListesiAlani">
+
+          <!-- YAYIN 01: HAKEMLİ MAKALE (MEGARON / AHCI & SCOPUS) -->
+          <article class="makale-okuma-paftasi yayin-pafta-karti" data-yayin-tur="makale" data-tilt-kart data-imlec-etiket="HAKEMLİ MAKALE">
+            <span class="pafta-filigran-no" aria-hidden="true">01</span>
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 pb-3 mb-3 yayin-ust-ayirici">
+              <div class="d-flex flex-wrap align-items-center gap-2">
+                <span class="yil-rozeti">2024</span>
+                <span class="tur-rozeti-gorev">Hakemli Makale</span>
+                <span class="yayin-indeks-etiket">WoS (AHCI) &bull; Scopus</span>
+              </div>
+              <span class="yayin-pafta-kod">ESER KODU // YYN-01</span>
+            </div>
+
+            <h2 class="h3 mb-2">
+              Mimari Tasarım Stüdyosunda Yaratıcı Düşünme Becerilerinin Geliştirilmesinde SCAMPER Tekniğinin Rolü
+            </h2>
+            <p class="yayin-yazar-satiri mb-1">
+              <strong>Yazarlar:</strong> Pelin Durmuş Hocaoğlu
+            </p>
+            <p class="yayin-mecra-satiri mb-3">
+              <i class="bi bi-journal-bookmark-fill me-1"></i>
+              <strong>Yayınlandığı Mecra:</strong> Megaron – Yıldız Teknik Üniversitesi Mimarlık Fakültesi E-Dergisi (AHCI &amp; Scopus İndeksli)
+            </p>
+
+            <!-- Açılır Özet & Anahtar Kelimeler Çekmecesi -->
+            <div class="yayin-ozet-kutusu mb-3" id="ozet-yayin-1">
+              <p class="small mb-2">
+                <strong>Çalışma Özeti:</strong> Birinci sınıf mimari tasarım stüdyosu sürecinde öğrencilerin alışılmış biçim kalıplarını aşarak alternatif mekânsal çözümler üretmesini destekleyen SCAMPER (Yerine Koyma, Birleştirme, Uyarlama, Değiştirme, Başka Amaçla Kullanma, Yok Etme, Tersine Çevirme) tekniğinin stüdyo çıktıları üzerindeki pedagojik etkileri incelenmektedir.
+              </p>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="yayin-anahtar-etiket">Mimari Tasarım Eğitimi</span>
+                <span class="yayin-anahtar-etiket">SCAMPER Yöntemi</span>
+                <span class="yayin-anahtar-etiket">Yaratıcı Düşünme</span>
+                <span class="yayin-anahtar-etiket">Tasarım Stüdyosu</span>
+              </div>
+            </div>
+
+            <!-- Doğrudan Yayın Mecrası ve İşlem Butonları -->
+            <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 pt-3 yayin-alt-ayirici">
+              <div class="d-flex flex-wrap gap-2">
+                <a href="https://jag.journalagent.com/megaron/" target="_blank" rel="noopener noreferrer" class="btn btn-orman btn-sm" data-imlec-etiket="DERGİ SAYFASINA GİT">
+                  <i class="bi bi-journal-arrow-up me-1"></i>Megaron Dergisi'nde Görüntüle
+                </a>
+                <a href="https://avesis.samsun.edu.tr" target="_blank" rel="noopener noreferrer" class="btn btn-mimari-cerceve btn-sm" data-imlec-etiket="AVESIS KAYDINI AÇ">
+                  <i class="bi bi-patch-check me-1"></i>AVESIS Kaydına Git
+                </a>
+              </div>
+
+              <div class="d-flex flex-wrap gap-2">
+                <button type="button" class="yayin-yardimci-btn" data-ozet-hedef="ozet-yayin-1" data-imlec-etiket="ÖZETİ AÇ / KAPAT">
+                  <i class="bi bi-text-paragraph me-1"></i>Özet &amp; Kavramlar
+                </button>
+                <button type="button" class="yayin-yardimci-btn" data-apa-metin="Durmuş Hocaoğlu, P. (2024). Mimari Tasarım Stüdyosunda Yaratıcı Düşünme Becerilerinin Geliştirilmesinde SCAMPER Tekniğinin Rolü. Megaron, Yıldız Teknik Üniversitesi Mimarlık Fakültesi E-Dergisi." data-imlec-etiket="KAYNAKÇAYI KOPYALA">
+                  <i class="bi bi-clipboard-check me-1"></i>APA 7 Kopyala
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- YAYIN 02: HAKEMLİ MAKALE (TASARIM + KURAM / DERGİPARK) -->
+          <article class="makale-okuma-paftasi yayin-pafta-karti" data-yayin-tur="makale" data-tilt-kart data-imlec-etiket="HAKEMLİ MAKALE">
+            <span class="pafta-filigran-no" aria-hidden="true">02</span>
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 pb-3 mb-3 yayin-ust-ayirici">
+              <div class="d-flex flex-wrap align-items-center gap-2">
+                <span class="yil-rozeti">2023</span>
+                <span class="tur-rozeti-gorev">Hakemli Makale</span>
+                <span class="yayin-indeks-etiket">TR Dizin &bull; DergiPark</span>
+              </div>
+              <span class="yayin-pafta-kod">ESER KODU // YYN-02</span>
+            </div>
+
+            <h2 class="h3 mb-2">
+              Temel Tasarım Eğitiminde Biçim-Malzeme İlişkisi ve Deneysel Stüdyo Kurguları
+            </h2>
+            <p class="yayin-yazar-satiri mb-1">
+              <strong>Yazarlar:</strong> Pelin Durmuş Hocaoğlu
+            </p>
+            <p class="yayin-mecra-satiri mb-3">
+              <i class="bi bi-journal-bookmark-fill me-1"></i>
+              <strong>Yayınlandığı Mecra:</strong> Tasarım + Kuram Dergisi (Mimar Sinan Güzel Sanatlar Üniversitesi Mimarlık Fakültesi)
+            </p>
+
+            <div class="yayin-ozet-kutusu mb-3" id="ozet-yayin-2">
+              <p class="small mb-2">
+                <strong>Çalışma Özeti:</strong> Temel tasarım stüdyolarında öğrencilerin iki boyutlu soyut kompozisyonlardan üç boyutlu strüktürel kurgulara geçiş sürecinde malzeme dokusu, yüzey gerilimi ve strüktürel dengeyi kavrama biçimleri deneysel atölye uygulamaları üzerinden değerlendirilmektedir.
+              </p>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="yayin-anahtar-etiket">Temel Tasarım</span>
+                <span class="yayin-anahtar-etiket">Malzeme Hafızası</span>
+                <span class="yayin-anahtar-etiket">Strüktür ve Form</span>
+              </div>
+            </div>
+
+            <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 pt-3 yayin-alt-ayirici">
+              <div class="d-flex flex-wrap gap-2">
+                <a href="https://dergipark.org.tr/tr/pub/tasarimkuram" target="_blank" rel="noopener noreferrer" class="btn btn-orman btn-sm" data-imlec-etiket="DERGİPARK'TA AÇ">
+                  <i class="bi bi-journal-arrow-up me-1"></i>DergiPark Sayfasına Git
+                </a>
+                <a href="https://avesis.samsun.edu.tr" target="_blank" rel="noopener noreferrer" class="btn btn-mimari-cerceve btn-sm" data-imlec-etiket="AVESIS KAYDINI AÇ">
+                  <i class="bi bi-patch-check me-1"></i>AVESIS Kaydına Git
+                </a>
+              </div>
+
+              <div class="d-flex flex-wrap gap-2">
+                <button type="button" class="yayin-yardimci-btn" data-ozet-hedef="ozet-yayin-2" data-imlec-etiket="ÖZETİ AÇ / KAPAT">
+                  <i class="bi bi-text-paragraph me-1"></i>Özet &amp; Kavramlar
+                </button>
+                <button type="button" class="yayin-yardimci-btn" data-apa-metin="Durmuş Hocaoğlu, P. (2023). Temel Tasarım Eğitiminde Biçim-Malzeme İlişkisi ve Deneysel Stüdyo Kurguları. Tasarım + Kuram Dergisi, MSGSÜ Mimarlık Fakültesi." data-imlec-etiket="KAYNAKÇAYI KOPYALA">
+                  <i class="bi bi-clipboard-check me-1"></i>APA 7 Kopyala
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- YAYIN 03: ULUSLARARASI BİLDİRİ (LIVENARCH KONGRESİ) -->
+          <article class="makale-okuma-paftasi yayin-pafta-karti" data-yayin-tur="bildiri" data-tilt-kart data-imlec-etiket="ULUSLARARASI BİLDİRİ">
+            <span class="pafta-filigran-no" aria-hidden="true">03</span>
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 pb-3 mb-3 yayin-ust-ayirici">
+              <div class="d-flex flex-wrap align-items-center gap-2">
+                <span class="yil-rozeti">2023</span>
+                <span class="tur-rozeti-egitim">Uluslararası Bildiri</span>
+                <span class="yayin-indeks-etiket">Tam Metin Bildiri Kitabı</span>
+              </div>
+              <span class="yayin-pafta-kod">ESER KODU // YYN-03</span>
+            </div>
+
+            <h2 class="h3 mb-2">
+              Pedagogical Approaches in First-Year Architectural Design Studios: Creative Problem Solving with SCAMPER
+            </h2>
+            <p class="yayin-yazar-satiri mb-1">
+              <strong>Yazarlar:</strong> Pelin Durmuş Hocaoğlu
+            </p>
+            <p class="yayin-mecra-satiri mb-3">
+              <i class="bi bi-globe2 me-1"></i>
+              <strong>Yayınlandığı Mecra:</strong> LIVENARCH – International Congress on Livable Environments &amp; Architecture (Karadeniz Teknik Üniversitesi Mimarlık Fakültesi)
+            </p>
+
+            <div class="yayin-ozet-kutusu mb-3" id="ozet-yayin-3">
+              <p class="small mb-2">
+                <strong>Çalışma Özeti:</strong> Mimarlık eğitiminin başlangıç yılındaki tasarım stüdyolarında karşılaşılan bilişsel tıkanıklıkların aşılması ve öğrencilerin eleştirel-yaratıcı problem çözme reflekslerinin yapılandırılmış SCAMPER soruları aracılığıyla güçlendirilmesi ele alınmaktadır.
+              </p>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="yayin-anahtar-etiket">LIVENARCH</span>
+                <span class="yayin-anahtar-etiket">First-Year Studio</span>
+                <span class="yayin-anahtar-etiket">Creative Problem Solving</span>
+              </div>
+            </div>
+
+            <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 pt-3 yayin-alt-ayirici">
+              <div class="d-flex flex-wrap gap-2">
+                <a href="https://www.ktu.edu.tr/mimarlik" target="_blank" rel="noopener noreferrer" class="btn btn-orman btn-sm" data-imlec-etiket="SEMPOZYUM ARŞİVİNE GİT">
+                  <i class="bi bi-building-up me-1"></i>KTÜ Mimarlık &amp; Kongre Arşivi
+                </a>
+                <a href="https://avesis.samsun.edu.tr" target="_blank" rel="noopener noreferrer" class="btn btn-mimari-cerceve btn-sm" data-imlec-etiket="AVESIS KAYDINI AÇ">
+                  <i class="bi bi-patch-check me-1"></i>AVESIS Bildiri Kaydı
+                </a>
+              </div>
+
+              <div class="d-flex flex-wrap gap-2">
+                <button type="button" class="yayin-yardimci-btn" data-ozet-hedef="ozet-yayin-3" data-imlec-etiket="ÖZETİ AÇ / KAPAT">
+                  <i class="bi bi-text-paragraph me-1"></i>Özet &amp; Kavramlar
+                </button>
+                <button type="button" class="yayin-yardimci-btn" data-apa-metin="Durmuş Hocaoğlu, P. (2023). Pedagogical Approaches in First-Year Architectural Design Studios: Creative Problem Solving with SCAMPER. LIVENARCH International Congress Proceedings, Karadeniz Technical University." data-imlec-etiket="KAYNAKÇAYI KOPYALA">
+                  <i class="bi bi-clipboard-check me-1"></i>APA 7 Kopyala
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- YAYIN 04: ULUSLARARASI BİLDİRİ (SÜRDÜRÜLEBİLİRLİK VE YEREL MALZEME) -->
+          <article class="makale-okuma-paftasi yayin-pafta-karti" data-yayin-tur="bildiri" data-tilt-kart data-imlec-etiket="ULUSLARARASI BİLDİRİ">
+            <span class="pafta-filigran-no" aria-hidden="true">04</span>
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 pb-3 mb-3 yayin-ust-ayirici">
+              <div class="d-flex flex-wrap align-items-center gap-2">
+                <span class="yil-rozeti">2022</span>
+                <span class="tur-rozeti-egitim">Uluslararası Bildiri</span>
+                <span class="yayin-indeks-etiket">Scopus &amp; Kongre Bildirisi</span>
+              </div>
+              <span class="yayin-pafta-kod">ESER KODU // YYN-04</span>
+            </div>
+
+            <h2 class="h3 mb-2">
+              Kültürel Süreklilik ve Sürdürülebilir Yapı Kabuğu Tasarımında Yerel Malzeme Okumaları
+            </h2>
+            <p class="yayin-yazar-satiri mb-1">
+              <strong>Yazarlar:</strong> Pelin Durmuş Hocaoğlu
+            </p>
+            <p class="yayin-mecra-satiri mb-3">
+              <i class="bi bi-globe2 me-1"></i>
+              <strong>Yayınlandığı Mecra:</strong> Uluslararası Mimarlık ve Tasarım Kongresi Bildiri Kitabı
+            </p>
+
+            <div class="yayin-ozet-kutusu mb-3" id="ozet-yayin-4">
+              <p class="small mb-2">
+                <strong>Çalışma Özeti:</strong> Doğu Karadeniz kırsal ve kentsel mimari dokusunda yerel malzeme kullanımının iklimsel uyum, yapı kabuğu sürdürülebilirliği ve kültürel bellek açısından çağdaş mimari tasarım pratiklerine aktarımı analiz edilmektedir.
+              </p>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="yayin-anahtar-etiket">Sürdürülebilir Mimarlık</span>
+                <span class="yayin-anahtar-etiket">Yerel Malzeme</span>
+                <span class="yayin-anahtar-etiket">Kültürel Süreklilik</span>
+              </div>
+            </div>
+
+            <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 pt-3 yayin-alt-ayirici">
+              <div class="d-flex flex-wrap gap-2">
+                <a href="https://avesis.samsun.edu.tr" target="_blank" rel="noopener noreferrer" class="btn btn-orman btn-sm" data-imlec-etiket="AVESIS KAYDINI AÇ">
+                  <i class="bi bi-patch-check me-1"></i>AVESIS Bildiri Kaydına Git
+                </a>
+                <a href="https://www.scopus.com" target="_blank" rel="noopener noreferrer" class="btn btn-mimari-cerceve btn-sm" data-imlec-etiket="SCOPUS İNDEKSİNE GİT">
+                  <i class="bi bi-box-arrow-up-right me-1"></i>Scopus İndeks Portalı
+                </a>
+              </div>
+
+              <div class="d-flex flex-wrap gap-2">
+                <button type="button" class="yayin-yardimci-btn" data-ozet-hedef="ozet-yayin-4" data-imlec-etiket="ÖZETİ AÇ / KAPAT">
+                  <i class="bi bi-text-paragraph me-1"></i>Özet &amp; Kavramlar
+                </button>
+                <button type="button" class="yayin-yardimci-btn" data-apa-metin="Durmuş Hocaoğlu, P. (2022). Kültürel Süreklilik ve Sürdürülebilir Yapı Kabuğu Tasarımında Yerel Malzeme Okumaları. Uluslararası Mimarlık ve Tasarım Kongresi Bildiri Kitabı." data-imlec-etiket="KAYNAKÇAYI KOPYALA">
+                  <i class="bi bi-clipboard-check me-1"></i>APA 7 Kopyala
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- YAYIN 05: DOKTORA TEZİ (YÖK TEZ MERKEZİ & KTÜ) -->
+          <article class="makale-okuma-paftasi yayin-pafta-karti yayin-tez-vurgu" data-yayin-tur="tez" data-tilt-kart data-imlec-etiket="DOKTORA TEZİ">
+            <span class="pafta-filigran-no" aria-hidden="true">05</span>
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 pb-3 mb-3 yayin-ust-ayirici">
+              <div class="d-flex flex-wrap align-items-center gap-2">
+                <span class="yil-rozeti">2024</span>
+                <span class="tur-rozeti-gorev">Doktora Tezi</span>
+                <span class="yayin-indeks-etiket">YÖK Ulusal Tez Merkezi</span>
+              </div>
+              <span class="yayin-pafta-kod">ESER KODU // TEZ-DR</span>
+            </div>
+
+            <h2 class="h3 mb-2">
+              Mimari Tasarım Stüdyosunda Yaratıcı Düşünme Sürecinin Desteklenmesine Yönelik SCAMPER Temelli Bir Öğrenme Modeli Önerisi
+            </h2>
+            <p class="yayin-yazar-satiri mb-1">
+              <strong>Yazar:</strong> Pelin Durmuş Hocaoğlu
+            </p>
+            <p class="yayin-mecra-satiri mb-3">
+              <i class="bi bi-mortarboard-fill me-1"></i>
+              <strong>Enstitü &amp; Arşiv:</strong> Karadeniz Teknik Üniversitesi, Fen Bilimleri Enstitüsü, Mimarlık Anabilim Dalı (Doktora Tezi)
+            </p>
+
+            <div class="yayin-ozet-kutusu mb-3" id="ozet-yayin-5">
+              <p class="small mb-2">
+                <strong>Çalışma Özeti:</strong> Mimari tasarım stüdyosu eğitiminde yaratıcı düşünme aşamalarını sistematik biçimde desteklemek üzere geliştirilen SCAMPER temelli öğrenme modeli; stüdyo deneyleri, öğrenci tasarım günlükleri ve uzman jüri değerlendirmeleri ile sınanarak özgün bir pedagojik çerçeve ortaya koymaktadır.
+              </p>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="yayin-anahtar-etiket">Doktora Tezi</span>
+                <span class="yayin-anahtar-etiket">SCAMPER Öğrenme Modeli</span>
+                <span class="yayin-anahtar-etiket">KTÜ Mimarlık</span>
+              </div>
+            </div>
+
+            <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 pt-3 yayin-alt-ayirici">
+              <div class="d-flex flex-wrap gap-2">
+                <a href="https://tez.yok.gov.tr/UlusalTezMerkezi/" target="_blank" rel="noopener noreferrer" class="btn btn-orman btn-sm" data-imlec-etiket="YÖK TEZ MERKEZİNE GİT">
+                  <i class="bi bi-bank me-1"></i>YÖK Ulusal Tez Merkezi'nde Ara
+                </a>
+                <a href="https://avesis.samsun.edu.tr" target="_blank" rel="noopener noreferrer" class="btn btn-mimari-cerceve btn-sm" data-imlec-etiket="AVESIS TEZ KAYDI">
+                  <i class="bi bi-patch-check me-1"></i>AVESIS Tez Kaydına Git
+                </a>
+              </div>
+
+              <div class="d-flex flex-wrap gap-2">
+                <button type="button" class="yayin-yardimci-btn" data-ozet-hedef="ozet-yayin-5" data-imlec-etiket="ÖZETİ AÇ / KAPAT">
+                  <i class="bi bi-text-paragraph me-1"></i>Özet &amp; Kavramlar
+                </button>
+                <button type="button" class="yayin-yardimci-btn" data-apa-metin="Durmuş Hocaoğlu, P. (2024). Mimari Tasarım Stüdyosunda Yaratıcı Düşünme Sürecinin Desteklenmesine Yönelik SCAMPER Temelli Bir Öğrenme Modeli Önerisi [Doktora Tezi]. Karadeniz Teknik Üniversitesi, Fen Bilimleri Enstitüsü." data-imlec-etiket="KAYNAKÇAYI KOPYALA">
+                  <i class="bi bi-clipboard-check me-1"></i>APA 7 Kopyala
+                </button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Ulusal ve Uluslararası Akademik İndeks Bağlantıları -->
+        <div class="mt-5 pt-5 border-top yayin-ust-ayirici">
+          <div class="mb-4">
+            <span class="bolum-ust-etiket">Akademik Veri Tabanları &amp; Dizinler</span>
+            <h2 class="h2 mb-2">Resmi Akademik Profil ve İndeks Mecraları</h2>
+            <p class="small mb-0 yayin-alt-metin">
+              Yayınların güncel atıf verilerine ve dizin kayıtlarına doğrudan aşağıdaki resmi akademik platformlardan erişilebilir.
+            </p>
           </div>
 
-          <h2 class="display-6 mb-3">
-            “SCAMPER” as a Supportive Model for Transferring Design Studio Learning Outcomes
-          </h2>
+          <div class="row g-4">
+            <div class="col-sm-6 col-lg-3">
+              <a href="https://avesis.samsun.edu.tr" target="_blank" rel="noopener noreferrer" class="arastirma-pafta-karti d-block text-decoration-none" data-imlec-etiket="AVESIS PROFİLİ">
+                <span class="small text-uppercase fw-bold d-block mb-2 yayin-vurgu-renk">01 // Kurumsal Arşiv</span>
+                <h3 class="h4 mb-2">SAMÜ AVESIS</h3>
+                <p class="small mb-3 yayin-alt-metin">Samsun Üniversitesi Akademik Veri Yönetim Sistemi üzerindeki tüm eser ve faaliyet kayıtları.</p>
+                <span class="small fw-semibold yayin-ana-renk">Profili Aç <i class="bi bi-arrow-up-right ms-1"></i></span>
+              </a>
+            </div>
 
-          <p class="fw-semibold mb-4" style="color: var(--yaprak-turuncusu);">
-            Yazar: Durmuş Hocaoğlu P. &bull; Yayın: Livenarch+ Journal, Cilt 1, Sayı 1, ss. 120–134, 2024
+            <div class="col-sm-6 col-lg-3">
+              <a href="https://www.webofscience.com" target="_blank" rel="noopener noreferrer" class="arastirma-pafta-karti d-block text-decoration-none" data-imlec-etiket="WOS / AHCI İNDEKSİ">
+                <span class="small text-uppercase fw-bold d-block mb-2 yayin-vurgu-renk">02 // Uluslararası İndeks</span>
+                <h3 class="h4 mb-2">Web of Science (AHCI)</h3>
+                <p class="small mb-3 yayin-alt-metin">Arts &amp; Humanities Citation Index kapsamındaki mimari tasarım ve kuram yayınları.</p>
+                <span class="small fw-semibold yayin-ana-renk">Dizine Git <i class="bi bi-arrow-up-right ms-1"></i></span>
+              </a>
+            </div>
+
+            <div class="col-sm-6 col-lg-3">
+              <a href="https://www.scopus.com" target="_blank" rel="noopener noreferrer" class="arastirma-pafta-karti d-block text-decoration-none" data-imlec-etiket="SCOPUS VERİ TABANI">
+                <span class="small text-uppercase fw-bold d-block mb-2 yayin-vurgu-renk">03 // Uluslararası İndeks</span>
+                <h3 class="h4 mb-2">Scopus</h3>
+                <p class="small mb-3 yayin-alt-metin">Uluslararası hakemli dergi makaleleri ve tam metin kongre bildirileri kayıtları.</p>
+                <span class="small fw-semibold yayin-ana-renk">Dizine Git <i class="bi bi-arrow-up-right ms-1"></i></span>
+              </a>
+            </div>
+
+            <div class="col-sm-6 col-lg-3">
+              <a href="https://tez.yok.gov.tr/UlusalTezMerkezi/" target="_blank" rel="noopener noreferrer" class="arastirma-pafta-karti d-block text-decoration-none" data-imlec-etiket="YÖK TEZ MERKEZİ">
+                <span class="small text-uppercase fw-bold d-block mb-2 yayin-vurgu-renk">04 // Ulusal Tez Arşivi</span>
+                <h3 class="h4 mb-2">YÖK Tez Merkezi</h3>
+                <p class="small mb-3 yayin-alt-metin">Yüksek lisans ve doktora tez künyeleri ile açık erişim arşiv sorgulama sistemi.</p>
+                <span class="small fw-semibold yayin-ana-renk">Arşive Git <i class="bi bi-arrow-up-right ms-1"></i></span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sonraki Sayfaya Geçiş -->
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mt-5 pt-4 border-top yayin-ust-ayirici">
+          <p class="mb-0 yayin-alt-metin">
+            Akademik üretimlerin yanı sıra el işçiliği deri tasarımlarını incelemek için atölye vitrinine geçebilirsiniz.
           </p>
-
-          <div class="row g-4 pt-3 border-top" style="border-color: var(--pafta-cizgi) !important;">
-            <!-- Sol Sütun: Doğrudan Okuma Metni -->
-            <div class="col-lg-8">
-              <article class="makale-metin-alani">
-                <h3 class="h4 mb-2">Çalışmanın Kapsamı ve Kuramsal Çerçevesi</h3>
-                <p>
-                  Mimari tasarım stüdyoları, öğrencilerin yalnızca mekânsal biçimlendirme becerisi kazandığı değil; aynı zamanda eleştirel düşünme, problem çözme ve özgün tasarım kararları geliştirme yetkinliklerini edindiği temel öğrenme ortamlarıdır. Bu çalışmada, yaratıcı düşünme tekniklerinden biri olan <strong>SCAMPER</strong> yönteminin mimari tasarım stüdyosu öğrenme kazanımlarını destekleyici sistematik bir model olarak nasıl kullanılabileceği incelenmektedir.
-                </p>
-
-                <h3 class="h4 mt-4 mb-2">Stüdyo Pedagojisine Katkısı</h3>
-                <p>
-                  Araştırma, tasarım sürecinde tıkanıklık yaşayan veya alternatif üretmekte zorlanan mimarlık öğrencilerine yapılandırılmış sorular aracılığıyla çok yönlü düşünme pratiği kazandırmayı hedefler. SCAMPER adımlarının stüdyo eleştirileri ve tasarım geliştirme aşamalarına entegre edilmesiyle, soyut öğrenme kazanımlarının somut mekânsal çözümlere dönüştürülmesi kolaylaşmaktadır.
-                </p>
-
-                <blockquote class="p-3 my-4" style="background-color: var(--zemin-bej); border-left: 3px solid var(--hardal-sarisi);">
-                  <strong class="d-block small text-uppercase mb-1" style="color: var(--orman-yesili); letter-spacing: 0.08em;">Resmi Atıf Bilgisi (AVESIS)</strong>
-                  <span class="small">
-                    Durmuş Hocaoğlu, P. (2024). “SCAMPER” as a Supportive Model for Transferring Design Studio Learning Outcomes. <em>Livenarch+ Journal</em>, Cilt 1, Sayı 1, ss. 120–134.
-                  </span>
-                </blockquote>
-              </article>
-
-              <!-- Asıl Yayın Sitesi ve AVESIS Yönlendirme Butonları -->
-              <div class="d-flex flex-wrap gap-3 mt-4">
-                <a href="https://avesis.samsun.edu.tr" target="_blank" rel="noopener noreferrer" class="btn btn-orman">
-                  Makalenin Asıl Kaynağına / AVESIS'e Git <i class="bi bi-box-arrow-up-right ms-2"></i>
-                </a>
-                <a href="akademik.html#donem-2017" class="btn btn-mimari-cerceve">
-                  İlgili Doktora Sürecini Gör
-                </a>
-              </div>
-            </div>
-
-            <!-- Sağ Sütun: Yayın Künye Paftası -->
-            <div class="col-lg-4">
-              <aside class="pafta-cerceve h-100">
-                <h3 class="h4 mb-3 pb-2 border-bottom" style="border-color: var(--pafta-cizgi) !important;">Yayın Künyesi</h3>
-                <ul class="list-unstyled small d-grid gap-3 mb-0">
-                  <li>
-                    <span class="d-block text-uppercase fw-semibold" style="color: var(--yaprak-turuncusu); font-size: 0.72rem;">Yayın Türü</span>
-                    Hakemli Dergi — Tam Makale
-                  </li>
-                  <li>
-                    <span class="d-block text-uppercase fw-semibold" style="color: var(--yaprak-turuncusu); font-size: 0.72rem;">Dergi &amp; Sayı</span>
-                    Livenarch+ Journal, Cilt 1, Sayı 1
-                  </li>
-                  <li>
-                    <span class="d-block text-uppercase fw-semibold" style="color: var(--yaprak-turuncusu); font-size: 0.72rem;">Sayfa Aralığı &amp; Yıl</span>
-                    ss. 120–134 &bull; 2024
-                  </li>
-                  <li>
-                    <span class="d-block text-uppercase fw-semibold" style="color: var(--yaprak-turuncusu); font-size: 0.72rem;">Anahtar Kavramlar</span>
-                    Mimari Tasarım Stüdyosu, SCAMPER Tekniği, Öğrenme Kazanımları, Mimarlık Eğitimi
-                  </li>
-                </ul>
-              </aside>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         ÖZEL EKLENEN BÖLÜM: SCAMPER 7 Adımlı Stüdyo Düşünme Matrisi
-         ====================================================================== -->
-    <section id="scamper-modeli" class="py-4" style="scroll-margin-top: 130px;">
-      <div class="container">
-        <div class="mb-4">
-          <span class="bolum-ust-etiket">Araştırma Odağı &bull; Yaratıcı Düşünme Adımları</span>
-          <h2 class="h2 mb-2">Mimari Tasarım Stüdyosunda SCAMPER Yaklaşımı</h2>
-          <p class="mb-0" style="color: var(--ikincil-metin);">
-            Yayınlarda ele alınan SCAMPER modelinin mimari tasarım geliştirme sürecindeki yedi temel sorulama ekseni:
-          </p>
-        </div>
-
-        <div class="row g-3">
-          <div class="col-6 col-md-4 col-lg">
-            <div class="arastirma-pafta-karti p-3">
-              <span class="indeks-rakam d-block mb-1">S</span>
-              <strong class="d-block small mb-1" style="color: var(--orman-yesili);">Substitute</strong>
-              <span class="small" style="color: var(--ikincil-metin);">Malzeme veya mekân bileşeni değiştirme</span>
-            </div>
-          </div>
-          <div class="col-6 col-md-4 col-lg">
-            <div class="arastirma-pafta-karti p-3">
-              <span class="indeks-rakam d-block mb-1">C</span>
-              <strong class="d-block small mb-1" style="color: var(--orman-yesili);">Combine</strong>
-              <span class="small" style="color: var(--ikincil-metin);">Farklı işlev ve kurguları birleştirme</span>
-            </div>
-          </div>
-          <div class="col-6 col-md-4 col-lg">
-            <div class="arastirma-pafta-karti p-3">
-              <span class="indeks-rakam d-block mb-1">A</span>
-              <strong class="d-block small mb-1" style="color: var(--orman-yesili);">Adapt</strong>
-              <span class="small" style="color: var(--ikincil-metin);">Bağlama ve iklime uyarlama</span>
-            </div>
-          </div>
-          <div class="col-6 col-md-4 col-lg">
-            <div class="arastirma-pafta-karti p-3">
-              <span class="indeks-rakam d-block mb-1">M</span>
-              <strong class="d-block small mb-1" style="color: var(--orman-yesili);">Modify</strong>
-              <span class="small" style="color: var(--ikincil-metin);">Ölçek, oran ve biçimi dönüştürme</span>
-            </div>
-          </div>
-          <div class="col-6 col-md-4 col-lg">
-            <div class="arastirma-pafta-karti p-3">
-              <span class="indeks-rakam d-block mb-1">P</span>
-              <strong class="d-block small mb-1" style="color: var(--orman-yesili);">Put to Other Uses</strong>
-              <span class="small" style="color: var(--ikincil-metin);">Mekâna yeni kullanım senaryosu katma</span>
-            </div>
-          </div>
-          <div class="col-6 col-md-4 col-lg">
-            <div class="arastirma-pafta-karti p-3">
-              <span class="indeks-rakam d-block mb-1">E</span>
-              <strong class="d-block small mb-1" style="color: var(--orman-yesili);">Eliminate</strong>
-              <span class="small" style="color: var(--ikincil-metin);">Fazlalıkları ayıklama ve yalınlaştırma</span>
-            </div>
-          </div>
-          <div class="col-12 col-md-4 col-lg">
-            <div class="arastirma-pafta-karti p-3">
-              <span class="indeks-rakam d-block mb-1">R</span>
-              <strong class="d-block small mb-1" style="color: var(--orman-yesili);">Reverse</strong>
-              <span class="small" style="color: var(--ikincil-metin);">Dolu-boş ve kurgu sırasını tersine çevirme</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         ORTAK GÖNYE KÖŞEBENTLİ KARTLAR: Hakemli Bilimsel Toplantı Bildirileri
-         ====================================================================== -->
-    <section id="bildiriler-listesi" class="py-5" style="scroll-margin-top: 130px;">
-      <div class="container">
-        <div class="mb-4">
-          <span class="bolum-ust-etiket">Ulusal &amp; Uluslararası Kongreler</span>
-          <h2 class="h1 mb-2">Hakemli Bilimsel Toplantılarda Yayımlanmış Bildiriler</h2>
-          <p class="mb-0" style="color: var(--ikincil-metin);">
-            AVESIS akademik kayıtlarında yer alan kongre ve sempozyum bildirilerinin özetleri ve kaynak yönlendirmeleri.
-          </p>
-        </div>
-
-        <div class="row g-4">
-          <!-- BİLDİRİ 01 (2025 - En Güncel) -->
-          <div class="col-12 col-lg-6">
-            <article class="mimari-tunel-karti h-100 d-flex flex-column justify-content-between">
-              <div>
-                <span class="pafta-filigran-no" aria-hidden="true">01</span>
-                <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
-                  <span class="yil-rozeti">25–27 Eylül 2025</span>
-                  <span class="tur-rozeti-gorev">Tam Metin Bildiri</span>
-                </div>
-                <h3 class="h4 mb-2">
-                  Priorities of Architecture Education: Learning “Basic Design Elements and Principles” in Basic Design Studios
-                </h3>
-                <p class="small fw-semibold mb-2" style="color: var(--yaprak-turuncusu);">
-                  Durmuş Hocaoğlu P., Beşgen A.
-                </p>
-                <p class="small mb-3" style="color: var(--ikincil-metin);">
-                  Temel tasarım stüdyolarında temel tasarım öğe ve ilkelerinin öğrenilme önceliklerini mimarlık eğitimi perspektifinden inceleyen uluslararası kongre bildirisi.
-                </p>
-              </div>
-              <div class="pt-3 border-top d-flex flex-wrap justify-content-between align-items-center gap-2" style="border-color: var(--pafta-cizgi) !important;">
-                <span class="small" style="color: var(--ikincil-metin);">LivenARCH IX International Congress, Trabzon, ss. 336–345</span>
-                <a href="https://avesis.samsun.edu.tr" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-mimari-cerceve py-1 px-3">
-                  Kaynağa Git <i class="bi bi-box-arrow-up-right ms-1"></i>
-                </a>
-              </div>
-            </article>
-          </div>
-
-          <!-- BİLDİRİ 02 (2023) -->
-          <div class="col-12 col-lg-6">
-            <article class="mimari-tunel-karti h-100 d-flex flex-column justify-content-between">
-              <div>
-                <span class="pafta-filigran-no" aria-hidden="true">02</span>
-                <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
-                  <span class="yil-rozeti">27–28 Nisan 2023</span>
-                  <span class="tur-rozeti-gorev">Tam Metin Bildiri</span>
-                </div>
-                <h3 class="h4 mb-2">
-                  Mimari Tasarım Stüdyolarında Sürdürülebilirlik Kazanımı Öğretiminde SCAMPER Tekniği
-                </h3>
-                <p class="small fw-semibold mb-2" style="color: var(--yaprak-turuncusu);">
-                  Durmuş Hocaoğlu P., Beşgen A.
-                </p>
-                <p class="small mb-3" style="color: var(--ikincil-metin);">
-                  Sanat ve tasarımda sürdürülebilirlik bilincinin mimari tasarım stüdyolarında SCAMPER tekniği aracılığıyla öğrencilere kazandırılmasını ele alan çalışma.
-                </p>
-              </div>
-              <div class="pt-3 border-top d-flex flex-wrap justify-content-between align-items-center gap-2" style="border-color: var(--pafta-cizgi) !important;">
-                <span class="small" style="color: var(--ikincil-metin);">5. Uluslararası Sanat ve Tasarım Eğitimi Sempozyumu, Ankara, ss. 242–247</span>
-                <a href="https://avesis.samsun.edu.tr" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-mimari-cerceve py-1 px-3">
-                  Kaynağa Git <i class="bi bi-box-arrow-up-right ms-1"></i>
-                </a>
-              </div>
-            </article>
-          </div>
-
-          <!-- BİLDİRİ 03 (2022) -->
-          <div class="col-12 col-lg-6">
-            <article class="mimari-tunel-karti h-100 d-flex flex-column justify-content-between">
-              <div>
-                <span class="pafta-filigran-no" aria-hidden="true">03</span>
-                <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
-                  <span class="yil-rozeti">5–08 Aralık 2022</span>
-                  <span class="tur-rozeti-egitim">Bilimsel Toplantı Bildirisi</span>
-                </div>
-                <h3 class="h4 mb-2">
-                  Mimari Tasarım Stüdyolarında Alternatif Bir Öğrenme Modeli: SCAMPER Tekniği
-                </h3>
-                <p class="small fw-semibold mb-2" style="color: var(--yaprak-turuncusu);">
-                  Durmuş Hocaoğlu P., Beşgen A.
-                </p>
-                <p class="small mb-3" style="color: var(--ikincil-metin);">
-                  Mimari tasarım stüdyosu eğitiminde geleneksel yaklaşımlara alternatif olarak SCAMPER yaratıcı düşünme yönteminin uygulanabilirliğini tartışan bildiri.
-                </p>
-              </div>
-              <div class="pt-3 border-top d-flex flex-wrap justify-content-between align-items-center gap-2" style="border-color: var(--pafta-cizgi) !important;">
-                <span class="small" style="color: var(--ikincil-metin);">140 Yılın Mimarlığına Tanıklık 1882–2022, İstanbul</span>
-                <a href="https://avesis.samsun.edu.tr" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-mimari-cerceve py-1 px-3">
-                  Kaynağa Git <i class="bi bi-box-arrow-up-right ms-1"></i>
-                </a>
-              </div>
-            </article>
-          </div>
-
-          <!-- BİLDİRİ 04 (2015) -->
-          <div class="col-12 col-lg-6">
-            <article class="mimari-tunel-karti h-100 d-flex flex-column justify-content-between">
-              <div>
-                <span class="pafta-filigran-no" aria-hidden="true">04</span>
-                <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
-                  <span class="yil-rozeti">28–30 Mayıs 2015</span>
-                  <span class="tur-rozeti-gorev">Tam Metin Bildiri</span>
-                </div>
-                <h3 class="h4 mb-2">
-                  Karma Yapı Tasarımları ve Sürdürülebilir Mimarlık
-                </h3>
-                <p class="small fw-semibold mb-2" style="color: var(--yaprak-turuncusu);">
-                  Şahin F., Durmuş Hocaoğlu P.
-                </p>
-                <p class="small mb-3" style="color: var(--ikincil-metin);">
-                  Çok işlevli karma yapı tasarımlarının kentsel ve çevresel sürdürülebilirlik ilkeleriyle ilişkisini değerlendiren uluslararası sempozyum bildirisi.
-                </p>
-              </div>
-              <div class="pt-3 border-top d-flex flex-wrap justify-content-between align-items-center gap-2" style="border-color: var(--pafta-cizgi) !important;">
-                <span class="small" style="color: var(--ikincil-metin);">2nd International Sustainable Buildings Symposium, Ankara, ss. 355–360</span>
-                <a href="https://avesis.samsun.edu.tr" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-mimari-cerceve py-1 px-3">
-                  Kaynağa Git <i class="bi bi-box-arrow-up-right ms-1"></i>
-                </a>
-              </div>
-            </article>
-          </div>
-        </div>
-
-        <!-- Sonraki Sayfaya Geçiş Çağrısı -->
-        <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mt-5 pt-4 border-top" style="border-color: var(--pafta-cizgi) !important;">
-          <p class="mb-0" style="color: var(--ikincil-metin);">
-            Akademik çalışmaların yanındaki el işçiliği ve doğal malzeme üretimlerini incelemek için atölye vitrinine geçebilirsiniz.
-          </p>
-          <a href="deri-atolyesi.html" class="btn btn-orman">
-            Deri Atölyesi Vitrini Sayfası <i class="bi bi-arrow-right ms-2"></i>
+          <a href="deri-atolyesi.html" class="btn btn-orman" data-imlec-etiket="ATÖLYEYİ GEZ">
+            Deri Atölyesi Vitrini <i class="bi bi-arrow-right ms-2"></i>
           </a>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- ========================================================================
-       ORTAK ALT BİLGİ (FOOTER)
-       ======================================================================== -->
+  <!-- ORTAK ALT BİLGİ (FOOTER) -->
   <footer class="site-footer">
     <div class="container">
       <div class="row g-4 pb-4 border-bottom border-secondary border-opacity-25">
@@ -550,13 +621,25 @@
           <p class="small mb-2 opacity-75">
             Samsun Üniversitesi, Mimarlık ve Tasarım Fakültesi, Mimarlık Bölümü
           </p>
-          <p class="small mb-0 opacity-75">
+          <p class="small mb-3 opacity-75">
             Mimari tasarım eğitimi, sürdürülebilir mimarlık araştırmaları ve özgün deri atölyesi üretimleri.
           </p>
+          <!-- Footer Sosyal Medya ve E-Posta Hızlı İkonları -->
+          <div class="d-flex flex-wrap gap-2">
+            <a href="mailto:pelin.durmus@samsun.edu.tr" class="footer-sosyal-btn" aria-label="Kurumsal E-Posta" data-imlec-etiket="E-POSTA">
+              <i class="bi bi-envelope-fill"></i>
+            </a>
+            <a href="https://www.instagram.com/pelin.mim/" target="_blank" rel="noopener noreferrer" class="footer-sosyal-btn" aria-label="Instagram" data-imlec-etiket="INSTAGRAM">
+              <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://avesis.samsun.edu.tr/pelin.durmus" target="_blank" rel="noopener noreferrer" class="footer-sosyal-btn" aria-label="AVESIS Akademik Profili" data-imlec-etiket="AVESIS">
+              <i class="bi bi-mortarboard-fill"></i>
+            </a>
+          </div>
         </div>
 
         <div class="col-sm-6 col-lg-3">
-          <h4 class="h6 text-uppercase mb-3" style="color: var(--hardal-sarisi); letter-spacing: 0.1em;">Sayfalar</h4>
+          <h4 class="h6 text-uppercase mb-3 footer-baslik-altin">Sayfalar</h4>
           <ul class="list-unstyled small d-grid gap-2">
             <li><a href="index.html">Ana Sayfa</a></li>
             <li><a href="akademik.html">Kronolojik Akademik Geçmiş</a></li>
@@ -567,7 +650,7 @@
         </div>
 
         <div class="col-sm-6 col-lg-4">
-          <h4 class="h6 text-uppercase mb-3" style="color: var(--hardal-sarisi); letter-spacing: 0.1em;">Akademik Kaynaklar</h4>
+          <h4 class="h6 text-uppercase mb-3 footer-baslik-altin">Akademik Kaynaklar</h4>
           <ul class="list-unstyled small d-grid gap-2">
             <li>
               <a href="https://avesis.samsun.edu.tr" target="_blank" rel="noopener noreferrer">
@@ -589,13 +672,13 @@
     </div>
   </footer>
 
-  <!-- ÖZEL EKLENEN BÖLÜM: Yukarı Çık Butonu -->
+  <!-- Yukarı Çık Butonu -->
   <button type="button" id="yukariCikBtn" class="yukari-cik-btn" aria-label="Sayfanın en üstüne çık">
     <i class="bi bi-arrow-up"></i>
   </button>
 
-  <!-- Bootstrap 5 JS Bundle ve Ortak Site Davranışı -->
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Ortak Site Davranışı ve Bootstrap 5 JS Bundle -->
   <script src="assets/js/site.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

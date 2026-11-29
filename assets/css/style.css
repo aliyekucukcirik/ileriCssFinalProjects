@@ -1910,3 +1910,335 @@ h1, h2, h3, h4, .monografi-baslik {
     stroke-dashoffset: 0 !important;
   }
 }
+/* --------------------------------------------------------------------------
+   16. MADDE 13: YAYINLAR & MAKALELER PAFTASI (yayinlar.html)
+   -------------------------------------------------------------------------- */
+.yayin-ana-renk {
+  color: var(--orman-yesili);
+}
+
+.yayin-vurgu-renk {
+  color: var(--yaprak-turuncusu);
+}
+
+.yayin-alt-metin {
+  color: var(--ikincil-metin);
+}
+
+.footer-baslik-altin {
+  color: var(--hardal-sarisi);
+  letter-spacing: 0.1em;
+}
+
+.yayin-ust-ayirici {
+  border-bottom: 1px dashed rgba(30, 57, 42, 0.24);
+  border-color: rgba(30, 57, 42, 0.24) !important;
+}
+
+.yayin-alt-ayirici {
+  border-top: 1px solid var(--pafta-cizgi);
+}
+
+.yayin-filtre-btn {
+  border: 1px solid rgba(30, 57, 42, 0.26);
+  background-color: var(--kart-bej);
+  color: var(--orman-yesili);
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.42rem 0.9rem;
+  transition: all 0.25s ease;
+}
+
+.yayin-filtre-btn:hover {
+  border-color: var(--yaprak-turuncusu);
+  color: var(--yaprak-turuncusu);
+  transform: translateY(-2px);
+}
+
+.yayin-filtre-btn.aktif {
+  background-color: var(--orman-yesili);
+  border-color: var(--orman-yesili);
+  color: var(--zemin-bej);
+  box-shadow: 3px 3px 0 var(--yaprak-turuncusu);
+}
+
+.yayin-pafta-karti {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.yayin-pafta-karti:hover {
+  border-color: var(--yaprak-turuncusu);
+  box-shadow: 0 16px 32px rgba(30, 57, 42, 0.1);
+}
+
+.yayin-pafta-karti.yayin-gizli {
+  display: none !important;
+}
+
+.yayin-tez-vurgu {
+  border-left: 4px solid var(--yaprak-turuncusu);
+}
+
+.yayin-indeks-etiket {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--orman-yesili);
+  background-color: var(--zemin-bej);
+  border: 1px solid rgba(30, 57, 42, 0.25);
+  padding: 0.2rem 0.6rem;
+}
+
+.yayin-pafta-kod {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--ikincil-metin);
+}
+
+.yayin-yazar-satiri {
+  font-size: 0.92rem;
+  color: var(--komur-metin);
+}
+
+.yayin-mecra-satiri {
+  font-size: 0.92rem;
+  color: var(--yaprak-turuncusu);
+}
+
+/* Açılır Özet ve Anahtar Kelimeler Çekmecesi */
+.yayin-ozet-kutusu {
+  display: none;
+  background-color: var(--zemin-bej);
+  border: 1px solid var(--pafta-cizgi);
+  border-left: 3px solid var(--hardal-sarisi);
+  padding: 1rem 1.2rem;
+}
+
+.yayin-ozet-kutusu.acik {
+  display: block;
+}
+
+.yayin-anahtar-etiket {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--orman-yesili);
+  background-color: var(--kart-bej);
+  border: 1px solid rgba(30, 57, 42, 0.22);
+  padding: 0.18rem 0.55rem;
+}
+
+.yayin-yardimci-btn {
+  border: 1px solid rgba(30, 57, 42, 0.28);
+  background-color: var(--zemin-bej);
+  color: var(--orman-yesili);
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.34rem 0.75rem;
+  transition: all 0.22s ease;
+}
+
+.yayin-yardimci-btn:hover {
+  border-color: var(--yaprak-turuncusu);
+  color: var(--yaprak-turuncusu);
+}
+
+.yayin-yardimci-btn.kopyalandi {
+  background-color: var(--orman-yesili);
+  border-color: var(--orman-yesili);
+  color: var(--zemin-bej);
+}
+
+@media (max-width: 767.98px) {
+  .makale-okuma-paftasi {
+    padding: 1.5rem;
+  }
+}
+/* --------------------------------------------------------------------------
+   17. RESMİ AKADEMİK PROFİL & İNDEKS KARTLARI (yayinlar.html Renk & Hiza Düzeltmesi)
+   -------------------------------------------------------------------------- */
+a.arastirma-pafta-karti {
+  display: flex !important;
+  flex-direction: column;
+  color: var(--komur-metin);
+  text-decoration: none;
+}
+
+a.arastirma-pafta-karti h3 {
+  color: var(--orman-yesili);
+  transition: color 0.25s ease;
+}
+
+a.arastirma-pafta-karti:hover h3 {
+  color: var(--yaprak-turuncusu);
+}
+
+a.arastirma-pafta-karti .yayin-ana-renk {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  margin-top: auto;
+  padding-top: 0.7rem;
+  border-top: 1px dashed rgba(30, 57, 42, 0.22);
+  color: var(--orman-yesili);
+  transition: color 0.25s ease, border-color 0.25s ease;
+}
+
+a.arastirma-pafta-karti .yayin-ana-renk i {
+  transition: transform 0.25s ease;
+}
+
+a.arastirma-pafta-karti:hover .yayin-ana-renk {
+  color: var(--yaprak-turuncusu);
+  border-top-color: var(--yaprak-turuncusu);
+}
+
+a.arastirma-pafta-karti:hover .yayin-ana-renk i {
+  transform: translate(3px, -3px);
+}
+/* --------------------------------------------------------------------------
+   18. MADDE 8 & 9: İLETİŞİM PAFTASI, SOSYAL MEDYA KARTLARI VE KAMPÜS HARİTASI
+   -------------------------------------------------------------------------- */
+.iletisim-kanal-karti {
+  color: var(--komur-metin);
+  text-decoration: none;
+}
+
+.iletisim-kanal-karti h3 {
+  color: var(--orman-yesili);
+  transition: color 0.25s ease;
+}
+
+.iletisim-kanal-karti:hover h3 {
+  color: var(--yaprak-turuncusu);
+}
+
+.kanal-ikon-kutu {
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--zemin-bej);
+  border: 1px solid rgba(30, 57, 42, 0.25);
+  color: var(--orman-yesili);
+  font-size: 1.1rem;
+  transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+
+.iletisim-kanal-karti:hover .kanal-ikon-kutu {
+  background-color: var(--yaprak-turuncusu);
+  border-color: var(--yaprak-turuncusu);
+  color: #ffffff;
+}
+
+.kanal-kod {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--ikincil-metin);
+}
+
+.kanal-alt-link {
+  border-top: 1px dashed rgba(30, 57, 42, 0.22);
+  color: var(--orman-yesili);
+  transition: color 0.25s ease, border-color 0.25s ease;
+}
+
+.iletisim-kanal-karti:hover .kanal-alt-link {
+  color: var(--yaprak-turuncusu);
+  border-top-color: var(--yaprak-turuncusu);
+}
+
+/* Harita Paftası ve Görünüm Anahtarı */
+.harita-mod-btn {
+  border: 0;
+  background: transparent;
+  color: var(--orman-yesili);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.24rem 0.6rem;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.harita-mod-btn.aktif {
+  background-color: var(--orman-yesili);
+  color: var(--zemin-bej);
+}
+
+.harita-cerceve-kutu {
+  position: relative;
+  min-height: 360px;
+  border: 1px solid var(--pafta-cizgi);
+  background-color: var(--zemin-bej);
+  overflow: hidden;
+}
+
+.harita-cerceve-kutu iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  filter: contrast(1.03) saturate(0.92);
+}
+
+/* İletişim Formu Paftası */
+.iletisim-form-pafta {
+  padding: 1.75rem;
+}
+
+.iletisim-kurum-ozet {
+  background-color: var(--zemin-bej);
+  border: 1px solid var(--pafta-cizgi);
+  border-left: 3px solid var(--hardal-sarisi);
+}
+
+.mimari-input {
+  border-radius: 0;
+  border: 1px solid rgba(30, 57, 42, 0.28);
+  background-color: var(--zemin-bej);
+  color: var(--komur-metin);
+  font-size: 0.9rem;
+  padding: 0.6rem 0.85rem;
+}
+
+.mimari-input:focus {
+  background-color: #ffffff;
+  border-color: var(--yaprak-turuncusu);
+  box-shadow: 0 0 0 3px rgba(198, 88, 48, 0.16);
+}
+
+.iletisim-sonuc-kutusu {
+  background-color: var(--zemin-bej);
+  border: 1px solid var(--orman-yesili);
+  border-left: 4px solid var(--yaprak-turuncusu);
+  padding: 0.9rem 1rem;
+  font-size: 0.86rem;
+  color: var(--orman-yesili);
+}
+
+/* Footer Sosyal Medya ve E-Posta Butonları */
+.footer-sosyal-btn {
+  width: 36px;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(243, 239, 230, 0.35);
+  color: var(--zemin-bej);
+  opacity: 1 !important;
+  transition: background-color 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+}
+
+.footer-sosyal-btn:hover {
+  background-color: var(--yaprak-turuncusu);
+  border-color: var(--yaprak-turuncusu);
+  color: #ffffff !important;
+  transform: translateY(-2px);
+}
