@@ -18,12 +18,12 @@
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-<!-- ÖZEL EKLENEN BÖLÜM: Sayfa Kaydırma İlerleme Çizgisi -->
+  <!-- ÖZEL EKLENEN BÖLÜM: Sayfa Kaydırma İlerleme Çizgisi -->
   <div class="mimari-ilerleme-cubugu" aria-hidden="true">
     <div id="mimariIlerlemeDolgu" class="mimari-ilerleme-dolgu"></div>
   </div>
 
-<!-- ÖZEL EKLENEN BÖLÜM: F5 / Açılışta Sayfaya Özel Mimari Çizim Ekranı -->
+  <!-- ÖZEL EKLENEN BÖLÜM: F5 / Açılışta Sayfaya Özel Mimari Çizim Ekranı -->
   <div id="mimariPreloader" class="mimari-preloader" data-mevcut-sayfa="deri-atolyesi" aria-hidden="true">
     <div class="mimari-cizim-kutu">
       <svg id="acilisSvgSahne" viewBox="0 0 380 220" role="presentation">
@@ -153,36 +153,52 @@
   </div>
 
   <!-- ========================================================================
-       ZENBLOG ŞABLONUNDAN UYARLANAN: Ortak Çok Sayfalı Üst Menü (Navbar)
+       MİMARİ PAFTA ANTETLİ VE ÖLÇEK CETVELLİ YENİ NAVBAR
        ======================================================================== -->
   <header class="sticky-top">
-    <nav class="navbar navbar-expand-lg ana-navbar" aria-label="Ana Gezinme Menüsü">
+    <nav class="navbar navbar-expand-lg mimari-navbar" aria-label="Ana Gezinme Menüsü">
       <div class="container">
-        <a class="marka-unvan" href="index.html">
-          Dr. Öğr. Üyesi Pelin Durmuş Hocaoğlu
-          <span class="marka-alt-bilgi">Mimarlık Bölümü &bull; Akademi &amp; Zanaat</span>
+        <a class="mimari-antet-marka" href="index.html">
+          <span class="antet-kod">PAFTA // SAMÜ-MİM</span>
+          <span class="antet-isim">Dr. Öğr. Üyesi Pelin Durmuş Hocaoğlu</span>
+          <span class="antet-alt">Mimarlık Bölümü &bull; Akademi &amp; Zanaat</span>
         </a>
 
-        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#anaMenu" aria-controls="anaMenu" aria-expanded="false" aria-label="Menüyü Aç">
+        <button class="navbar-toggler mimari-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#anaMenu" aria-controls="anaMenu" aria-expanded="false" aria-label="Menüyü Aç">
           <span class="navbar-toggler-icon"></span>
         </button>
 
         <div class="collapse navbar-collapse justify-content-end" id="anaMenu">
-          <ul class="navbar-nav align-items-lg-center mt-3 mt-lg-0">
+          <ul class="navbar-nav mimari-nav-listesi align-items-lg-center mt-3 mt-lg-0">
             <li class="nav-item">
-              <a class="nav-link" href="index.html">Ana Sayfa</a>
+              <a class="nav-link" href="index.html">
+                <span class="nav-pafta-no">01</span>
+                <span class="nav-etiket">Ana Sayfa</span>
+              </a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="akademik.html">Kronolojik Geçmiş</a>
+              <a class="nav-link" href="akademik.html">
+                <span class="nav-pafta-no">02</span>
+                <span class="nav-etiket">Kronolojik Geçmiş</span>
+              </a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="yayinlar.html">Yayınlar &amp; Makaleler</a>
+              <a class="nav-link" href="yayinlar.html">
+                <span class="nav-pafta-no">03</span>
+                <span class="nav-etiket">Yayınlar &amp; Makaleler</span>
+              </a>
             </li>
             <li class="nav-item">
-              <a class="nav-link active" aria-current="page" href="deri-atolyesi.html">Deri Atölyesi</a>
+              <a class="nav-link active" aria-current="page" href="deri-atolyesi.html">
+                <span class="nav-pafta-no">04</span>
+                <span class="nav-etiket">Deri Atölyesi</span>
+              </a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="iletisim.html">İletişim</a>
+              <a class="nav-link" href="iletisim.html">
+                <span class="nav-pafta-no">05</span>
+                <span class="nav-etiket">İletişim</span>
+              </a>
             </li>
           </ul>
         </div>
@@ -571,9 +587,7 @@
   </button>
 
   <!-- Bootstrap 5 JS Bundle ve Ortak Site Davranışı -->
-  <script src="assets/js/site.js"></script>
-
-  <!-- Bootstrap 5 JS Bundle -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/site.js"></script>
 </body>
 </html>

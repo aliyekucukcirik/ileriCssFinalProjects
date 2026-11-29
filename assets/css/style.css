@@ -1,5 +1,5 @@
 /* --------------------------------------------------------------------------
-   1. ÖZEL EKLENEN CSS: Renk Değişkenleri (:root) ve Temel Tipografi
+1. ÖZEL EKLENEN CSS: Renk Değişkenleri (:root) ve Temel Tipografi
    -------------------------------------------------------------------------- */
 :root {
   --zemin-bej: #F3EFE6;
@@ -32,77 +32,182 @@ h1, h2, h3, h4, .monografi-baslik {
 }
 
 /* --------------------------------------------------------------------------
-   2. ZENBLOG ŞABLONUNDAN UYARLANAN: Üst Bilgi Şeridi ve Ortak Navbar
+2. ÖZEL EKLENEN İLERİ CSS: Mimarlık Paftası Antetli & Ölçek Cetvelli Navbar
    -------------------------------------------------------------------------- */
 .ust-bilgi-seridi {
   background-color: var(--orman-yesili);
-  color: var(--zemin-bej);
-  font-size: 0.8rem;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  padding: 8px 0;
-}
-
-.ana-navbar {
-  background-color: var(--zemin-bej);
-  border-bottom: 1px solid var(--pafta-cizgi);
-  padding: 1rem 0;
-}
-
-.marka-unvan {
-  font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: 1.45rem;
-  font-weight: 700;
-  color: var(--orman-yesili);
-  text-decoration: none;
-  line-height: 1.15;
-}
-
-.marka-alt-bilgi {
-  display: block;
-  font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: 0.72rem;
-  font-weight: 500;
+  color: rgba(243, 239, 230, 0.9);
+  font-size: 0.74rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--yaprak-turuncusu);
+  padding: 0.45rem 0;
+  border-bottom: 1px solid var(--hardal-sarisi);
 }
 
-.ana-navbar .nav-link {
-  color: var(--komur-metin);
-  font-size: 0.92rem;
-  font-weight: 500;
-  padding: 0.5rem 1rem;
+/* Mimarlık paftası alt cetveli ve teknik ızgara dokulu ana Navbar */
+.mimari-navbar {
   position: relative;
-  transition: color 0.3s ease;
+  background-color: rgba(250, 247, 240, 0.96);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(30, 57, 42, 0.25);
+  padding: 0.85rem 0 1.05rem;
 }
 
-/* ÖZEL EKLENEN CSS: Menü linki altı yaprak turuncusu çizgi geçişi */
-.ana-navbar .nav-link::after {
+/* Navbar'ın en altında ince mimari ölçek cetveli çizgisi */
+.mimari-navbar::after {
   content: "";
   position: absolute;
-  left: 1rem;
-  right: 1rem;
-  bottom: 2px;
-  height: 2px;
-  background-color: var(--yaprak-turuncusu);
-  transform: scaleX(0);
-  transform-origin: left;
-  transition: transform 0.3s ease;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 5px;
+  background-image: repeating-linear-gradient(
+    to right,
+    rgba(30, 57, 42, 0.42) 0px,
+    rgba(30, 57, 42, 0.42) 1px,
+    transparent 1px,
+    transparent 12px
+  );
+  pointer-events: none;
 }
 
-.ana-navbar .nav-link:hover,
-.ana-navbar .nav-link.active {
+/* Sol taraftaki mimari pafta anteti kutusu */
+.mimari-antet-marka {
+  display: inline-flex;
+  flex-direction: column;
+  text-decoration: none;
+  background-color: var(--zemin-bej);
+  border: 1px solid rgba(30, 57, 42, 0.28);
+  border-left: 4px solid var(--yaprak-turuncusu);
+  padding: 0.45rem 0.95rem;
+  transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.mimari-antet-marka:hover {
+  border-color: var(--orman-yesili);
+  box-shadow: 4px 4px 0 rgba(30, 57, 42, 0.12);
+  transform: translateY(-1px);
+}
+
+.antet-kod {
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--yaprak-turuncusu);
+  line-height: 1.1;
+}
+
+.antet-isim {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(1.22rem, 2vw, 1.52rem);
+  font-weight: 700;
+  color: var(--orman-yesili);
+  line-height: 1.15;
+  margin: 0.12rem 0;
+}
+
+.antet-alt {
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ikincil-metin);
+  line-height: 1.1;
+}
+
+/* Sağ taraftaki pafta indeksli menü bağlantıları */
+.mimari-nav-listesi {
+  gap: 0.4rem;
+}
+
+.mimari-nav-listesi .nav-link {
+  position: relative;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0.45rem 0.9rem !important;
+  border: 1px solid transparent;
+  color: var(--komur-metin);
+  transition: all 0.25s ease;
+}
+
+.nav-pafta-no {
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--hardal-sarisi);
+  line-height: 1;
+  margin-bottom: 0.2rem;
+  transition: color 0.25s ease;
+}
+
+.nav-etiket {
+  font-size: 0.87rem;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+/* Köşe gönye çizgileri */
+.mimari-nav-listesi .nav-link::before,
+.mimari-nav-listesi .nav-link::after {
+  content: "";
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  border-color: var(--yaprak-turuncusu);
+  border-style: solid;
+  opacity: 0;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.mimari-nav-listesi .nav-link::before {
+  top: -1px;
+  left: -1px;
+  border-width: 2px 0 0 2px;
+}
+
+.mimari-nav-listesi .nav-link::after {
+  bottom: -1px;
+  right: -1px;
+  border-width: 0 2px 2px 0;
+}
+
+.mimari-nav-listesi .nav-link:hover,
+.mimari-nav-listesi .nav-link.active {
+  background-color: var(--zemin-bej);
+  border-color: rgba(30, 57, 42, 0.2);
+  color: var(--orman-yesili);
+}
+
+.mimari-nav-listesi .nav-link:hover .nav-pafta-no,
+.mimari-nav-listesi .nav-link.active .nav-pafta-no {
   color: var(--yaprak-turuncusu);
 }
 
-.ana-navbar .nav-link:hover::after,
-.ana-navbar .nav-link.active::after {
-  transform: scaleX(1);
+.mimari-nav-listesi .nav-link.active .nav-etiket {
+  font-weight: 700;
+}
+
+.mimari-nav-listesi .nav-link:hover::before,
+.mimari-nav-listesi .nav-link:hover::after,
+.mimari-nav-listesi .nav-link.active::before,
+.mimari-nav-listesi .nav-link.active::after {
+  opacity: 1;
+}
+
+.mimari-toggler {
+  border: 1px solid rgba(30, 57, 42, 0.3);
+  border-radius: 0;
+  padding: 0.4rem 0.6rem;
+}
+
+.mimari-toggler:focus {
+  box-shadow: 0 0 0 2px rgba(198, 88, 48, 0.25);
 }
 
 /* --------------------------------------------------------------------------
-   3. ÖZEL EKLENEN CSS: Ortak Mimari Pafta, Etiket, Rozet ve Buton Sistemi
+3. ÖZEL EKLENEN CSS: Ortak Mimari Pafta, Etiket, Rozet ve Buton Sistemi
    -------------------------------------------------------------------------- */
 .bolum-ust-etiket {
   display: inline-flex;
@@ -244,7 +349,7 @@ h1, h2, h3, h4, .monografi-baslik {
 }
 
 /* --------------------------------------------------------------------------
-   4. ÖZEL EKLENEN İLERİ CSS: Mimari Blueprint Hero & Dönem Atlama Şeridi
+4. ÖZEL EKLENEN İLERİ CSS: Mimari Blueprint Hero & Dönem Atlama Şeridi
    -------------------------------------------------------------------------- */
 .mimari-blueprint-hero {
   position: relative;
@@ -312,7 +417,7 @@ h1, h2, h3, h4, .monografi-baslik {
 }
 
 /* --------------------------------------------------------------------------
-   5. MYRESUME UYARLAMASI + İLERİ CSS: Zaman Çizelgeleri ve Gönye Kartları
+5. MYRESUME UYARLAMASI + İLERİ CSS: Zaman Çizelgeleri ve Gönye Kartları
    -------------------------------------------------------------------------- */
 /* Ana sayfa özet kronoloji çizgisi */
 .kronoloji-hatti {
@@ -524,7 +629,7 @@ h1, h2, h3, h4, .monografi-baslik {
 }
 
 /* --------------------------------------------------------------------------
-   6. PHOTOFOLIO UYARLAMASI: Deri Atölyesi Vitrin Kartları
+6. PHOTOFOLIO UYARLAMASI: Deri Atölyesi Vitrin Kartları
    -------------------------------------------------------------------------- */
 .vitrin-karti {
   position: relative;
@@ -567,7 +672,7 @@ h1, h2, h3, h4, .monografi-baslik {
 }
 
 /* --------------------------------------------------------------------------
-   7. ZENBLOG SINGLE-POST UYARLAMASI: Makale ve Tez 
+7. ZENBLOG SINGLE-POST UYARLAMASI: Makale ve Tez
    -------------------------------------------------------------------------- */
 .makale-okuma-paftasi {
   background-color: var(--kart-bej);
@@ -584,7 +689,7 @@ h1, h2, h3, h4, .monografi-baslik {
 }
 
 /* --------------------------------------------------------------------------
-   8. ORTAK ALT BİLGİ (FOOTER)
+8. ORTAK ALT BİLGİ (FOOTER)
    -------------------------------------------------------------------------- */
 .site-footer {
   background-color: var(--orman-yesili);
@@ -607,126 +712,42 @@ h1, h2, h3, h4, .monografi-baslik {
 }
 
 /* --------------------------------------------------------------------------
-   9. TEK MERKEZLİ ORTAK RESPONSIVE KURALLARI (Tüm Sayfalar İçin Geçerlidir)
+9. TEK MERKEZLİ ORTAK RESPONSIVE KURALLARI (Tüm Sayfalar İçin Geçerlidir)
    -------------------------------------------------------------------------- */
 @media (max-width: 991.98px) {
-  .marka-unvan {
-    font-size: 1.2rem;
+  .mimari-antet-marka {
     max-width: 80%;
   }
 
-  .ana-navbar .nav-link {
-    padding-left: 0;
-  }
-
-  .ana-navbar .nav-link::after {
-    left: 0;
-    right: auto;
-    width: 36px;
-  }
-
-  .donem-atlama-seridi {
-    position: static;
-  }
-
-  /* Çift kanatlı tüneli tablet ve mobilde tek eksene indir */
-  .cift-kanat-tunel::before {
-    left: 14px;
-    transform: none;
-  }
-
-  .tunel-satir {
-    flex-direction: column;
-    padding-left: 2.5rem;
-    margin-bottom: 1.75rem;
-  }
-
-  .tunel-sutun {
+  .mimari-nav-listesi .nav-link {
     width: 100%;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.65rem;
   }
 
-  .tunel-sutun.bos-sutun {
-    display: none;
-  }
-
-  .tunel-merkez-dugum {
-    left: 14px;
-  }
-
-  /* Dokunmatik ekranlarda hover yerine vitrin bilgisini görünür yap */
-  .vitrin-perde {
-    opacity: 1;
-    background: linear-gradient(to top, rgba(30, 57, 42, 0.94) 0%, rgba(30, 57, 42, 0.45) 55%, transparent 100%);
-    padding: 1.15rem;
+  .nav-pafta-no {
+    margin-bottom: 0;
   }
 }
 
 @media (max-width: 575.98px) {
-  .ust-bilgi-seridi {
-    font-size: 0.7rem;
-    text-align: center;
-  }
-
-  .ust-bilgi-seridi .container {
-    justify-content: center !important;
-  }
-
-  .marka-unvan {
-    font-size: 1.05rem;
+  .mimari-antet-marka {
     max-width: 78%;
+    padding: 0.35rem 0.65rem;
   }
 
-  .marka-alt-bilgi {
-    font-size: 0.65rem;
+  .antet-isim {
+    font-size: 1rem;
   }
 
-  .pafta-cerceve {
-    padding: 10px;
-  }
-
-  .pafta-kaydirilmis-arka::before {
-    top: 10px;
-    left: 10px;
-    right: -6px;
-    bottom: -6px;
-  }
-
-  .kronoloji-hatti {
-    padding-left: 1.65rem;
-  }
-
-  .kronoloji-ogesi {
-    padding: 1.15rem;
-  }
-
-  .kronoloji-ogesi:hover {
-    transform: none;
-  }
-
-  .kronoloji-ogesi::before {
-    left: -1.65rem;
-    width: 14px;
-    height: 14px;
-  }
-
-  .mimari-tunel-karti {
-    padding: 1.25rem;
-  }
-
-  .pafta-filigran-no {
-    font-size: 3.2rem;
-  }
-
-  .makale-okuma-paftasi {
-    padding: 1.4rem;
-  }
-
-  .indeks-rakam {
-    font-size: 1.4rem;
+  .antet-alt {
+    font-size: 0.58rem;
   }
 }
+
 /* --------------------------------------------------------------------------
-   10. ÖZEL EKLENEN İLERİ CSS (deri-atolyesi.html): Saf CSS (:checked)
+10. ÖZEL EKLENEN İLERİ CSS (deri-atolyesi.html): Saf CSS (:checked)
        Kategori Filtreleme Sistemi ve Vitrin Alt Künye Bandı
    -------------------------------------------------------------------------- */
 .filtre-radyo {
@@ -779,7 +800,10 @@ h1, h2, h3, h4, .monografi-baslik {
   cursor: pointer;
 }
 
-/* 11. ÖZEL EKLENEN: Mimari Ön Yükleyici, Yukarı Çık Butonu ve Ölçülü Geçiş / Hareket Hassasiyeti Kuralları*/
+/* --------------------------------------------------------------------------
+11. ÖZEL EKLENEN İLERİ CSS: Mimari Çizim Açılış Ekranı, Sayfa Geçişi,
+    Yukarı Çık Butonu ve Kaydırma İlerleme Göstergesi
+   -------------------------------------------------------------------------- */
 @keyframes f5CizgiCiz {
   0% {
     stroke-dashoffset: 700;
@@ -937,21 +961,6 @@ h1, h2, h3, h4, .monografi-baslik {
   display: block;
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .mimari-preloader,
-  .sayfa-gecis-katmani,
-  .mimari-cizim-kutu,
-  .mimari-cizim-kutu * {
-    animation: none !important;
-    transition: none !important;
-  }
-
-  .mimari-preloader,
-  .sayfa-gecis-katmani {
-    display: none;
-  }
-}
-
 /* Yukarı çık butonu: İnce mimari çizgili, zarif ve dengeli duruş */
 .yukari-cik-btn {
   position: fixed;
@@ -989,24 +998,6 @@ h1, h2, h3, h4, .monografi-baslik {
   transform: translateY(-2px);
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .mimari-preloader,
-  .preloader-ic-alan,
-  .preloader-cizgi-dolgu,
-  .sayfa-gecis-izgi,
-  .yukari-cik-btn,
-  body.sayfa-cikis {
-    animation: none !important;
-    transition: none !important;
-  }
-
-  .mimari-preloader {
-    display: none;
-  }
-}
-/* ==========================================================================
-   12. ÖZEL EKLENEN İLERİ CSS: Sayfa Kaydırma İlerleme Göstergesi (Scroll Progress)
-   ========================================================================== */
 /* Sayfa üstünde kaydırma yüzdesini gösteren ince mimari çizgi */
 .mimari-ilerleme-cubugu {
   position: fixed;
@@ -1026,7 +1017,25 @@ h1, h2, h3, h4, .monografi-baslik {
   transition: width 0.08s linear;
 }
 
+/* Erişilebilirlik: Hareket azaltma tercihinde animasyonları sadeleştir */
 @media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .mimari-preloader,
+  .sayfa-gecis-katmani,
+  .mimari-cizim-kutu,
+  .mimari-cizim-kutu *,
+  .mimari-pusula-halka,
+  .tunel-merkez-dugum.aktif-kadro,
+  .yukari-cik-btn {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .mimari-preloader,
+  .sayfa-gecis-katmani,
   .mimari-ilerleme-cubugu {
     display: none;
   }
