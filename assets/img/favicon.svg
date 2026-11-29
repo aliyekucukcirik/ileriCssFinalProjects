@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="mimariZemin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#13261D" />
+      <stop offset="100%" stop-color="#214030" />
+    </linearGradient>
+    <linearGradient id="bakirVurgu" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E87449" />
+      <stop offset="100%" stop-color="#C65830" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#mimariZemin)" stroke="#DFB15B" stroke-width="1.8" />
+
+  
+  <circle cx="32" cy="32" r="23" fill="none" stroke="#DFB15B" stroke-width="0.7" stroke-opacity="0.28" stroke-dasharray="2 2" />
+  <line x1="19" y1="9" x2="19" y2="55" stroke="#FAF7F0" stroke-width="0.6" stroke-opacity="0.16" />
+  <line x1="9" y1="35" x2="55" y2="35" stroke="#FAF7F0" stroke-width="0.6" stroke-opacity="0.16" />
+
+  
+  <path d="M 33.5 12.5 A 16 16 0 0 1 49.5 28.5" fill="none" stroke="url(#bakirVurgu)" stroke-width="2.6" stroke-linecap="round" />
+
+  
+  
+  <path d="M 19 49 L 19 16.5 L 29.5 16.5 A 9.25 9.25 0 0 1 29.5 35 L 19 35" fill="none" stroke="#FAF7F0" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round" />
+
+  
+  <path d="M 29.5 35 L 45 35 M 45 24.5 L 45 49" fill="none" stroke="#FAF7F0" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round" />
+
+  
+  <circle cx="29.5" cy="25.75" r="2.6" fill="#DFB15B" />
+</svg>
