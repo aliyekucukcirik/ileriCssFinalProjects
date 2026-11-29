@@ -141,4 +141,31 @@
       document.documentElement.scrollTo({ top: 0, behavior: "smooth" });
     });
   }
+
+// ÖZEL EKLENEN JS: Sayfa kaydırma ilerleme yüzdesini hesaplama
+  var ilerlemeDolgu = document.getElementById("mimariIlerlemeDolgu");
+  if (ilerlemeDolgu) {
+    function ilerlemeGuncelle() {
+      var dokumanYuksekligi =
+        document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      var mevcutScroll =
+        window.scrollY ||
+        window.pageYOffset ||
+        document.documentElement.scrollTop ||
+        document.body.scrollTop ||
+        0;
+
+      if (dokumanYuksekligi > 0) {
+        var oran = Math.min(100, Math.max(0, (mevcutScroll / dokumanYuksekligi) * 100));
+        ilerlemeDolgu.style.width = oran.toFixed(1) + "%";
+      } else {
+        ilerlemeDolgu.style.width = "0%";
+      }
+    }
+
+    window.addEventListener("scroll", ilerlemeGuncelle, { passive: true });
+    window.addEventListener("resize", ilerlemeGuncelle, { passive: true });
+    ilerlemeGuncelle();
+  }
+
 })();
