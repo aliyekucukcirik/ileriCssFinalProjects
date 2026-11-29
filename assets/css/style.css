@@ -417,8 +417,30 @@ h1, h2, h3, h4, .monografi-baslik {
 }
 
 /* --------------------------------------------------------------------------
-5. MYRESUME UYARLAMASI + İLERİ CSS: Zaman Çizelgeleri ve Gönye Kartları
+5. MYRESUME UYARLAMASI + İLERİ CSS: Zaman Çizelgeleri, Giriş Animasyonu,
+   Işık Süpürmesi, Düğüm Nabzı ve Tarih/Konu Ayrımı
    -------------------------------------------------------------------------- */
+@keyframes kronolojiNabiz {
+  0% {
+    box-shadow: 0 0 0 0 rgba(198, 88, 48, 0.48);
+  }
+  70% {
+    box-shadow: 0 0 0 12px rgba(198, 88, 48, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(198, 88, 48, 0);
+  }
+}
+
+@keyframes isikSupurmesi {
+  0% {
+    transform: translateX(-140%) skewX(-22deg);
+  }
+  100% {
+    transform: translateX(240%) skewX(-22deg);
+  }
+}
+
 /* Ana sayfa özet kronoloji çizgisi */
 .kronoloji-hatti {
   position: relative;
@@ -437,16 +459,28 @@ h1, h2, h3, h4, .monografi-baslik {
 
 .kronoloji-ogesi {
   position: relative;
+  overflow: hidden;
   background-color: var(--kart-bej);
   border: 1px solid var(--pafta-cizgi);
   padding: 1.5rem;
   margin-bottom: 1.5rem;
-  transition: transform 0.3s ease, border-color 0.3s ease;
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.3s ease,
+              border-color 0.3s ease;
+}
+
+.kronoloji-ogesi.kronoloji-gorundu {
+  opacity: 1;
+  transform: translateY(0);
 }
 
 .kronoloji-ogesi:hover {
-  transform: translateX(6px);
+  transform: translateY(-5px);
   border-color: var(--yaprak-turuncusu);
+  box-shadow: 0 14px 28px rgba(30, 57, 42, 0.12);
 }
 
 .kronoloji-ogesi::before {
@@ -460,6 +494,28 @@ h1, h2, h3, h4, .monografi-baslik {
   background-color: var(--yaprak-turuncusu);
   border: 3px solid var(--zemin-bej);
   box-shadow: 0 0 0 1.5px var(--orman-yesili);
+  animation: kronolojiNabiz 2.8s infinite;
+}
+
+.kronoloji-ogesi::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 45%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(212, 160, 36, 0.18),
+    transparent
+  );
+  transform: translateX(-140%) skewX(-22deg);
+  pointer-events: none;
+}
+
+.kronoloji-ogesi:hover::after {
+  animation: isikSupurmesi 0.85s ease forwards;
 }
 
 /* Akademik sayfa çift kanatlı alternatif zaman tüneli */
@@ -496,12 +552,6 @@ h1, h2, h3, h4, .monografi-baslik {
   width: calc(50% - 2.5rem);
 }
 
-@keyframes dugumNabiz {
-  0% { box-shadow: 0 0 0 0 rgba(198, 88, 48, 0.55); }
-  70% { box-shadow: 0 0 0 12px rgba(198, 88, 48, 0); }
-  100% { box-shadow: 0 0 0 0 rgba(198, 88, 48, 0); }
-}
-
 .tunel-merkez-dugum {
   position: absolute;
   left: 50%;
@@ -513,6 +563,7 @@ h1, h2, h3, h4, .monografi-baslik {
   border: 3px solid var(--orman-yesili);
   transform: translateX(-50%);
   z-index: 2;
+  animation: kronolojiNabiz 2.8s infinite;
   transition: transform 0.3s ease, background-color 0.3s ease;
 }
 
@@ -525,23 +576,33 @@ h1, h2, h3, h4, .monografi-baslik {
 .tunel-merkez-dugum.aktif-kadro {
   background-color: var(--yaprak-turuncusu);
   border-color: var(--orman-yesili);
-  animation: dugumNabiz 2.4s infinite;
+  box-shadow: 0 0 0 5px rgba(198, 88, 48, 0.2);
 }
 
-/* Mimari Pafta Kartı + Hover Gönye Köşebentleri + Pafta Filigran Numarası */
+/* Mimari Pafta Kartı + Kaydırma Giriş Animasyonu + Gönye Köşebentleri + Pafta Filigranı */
 .mimari-tunel-karti {
   position: relative;
   background-color: var(--kart-bej);
   border: 1px solid var(--pafta-cizgi);
   padding: 1.75rem;
   overflow: hidden;
-  transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.35s ease,
+              border-color 0.35s ease;
+}
+
+.mimari-tunel-karti.kronoloji-gorundu {
+  opacity: 1;
+  transform: translateY(0);
 }
 
 .mimari-tunel-karti:hover {
   transform: translateY(-6px);
-  border-color: var(--orman-yesili);
-  box-shadow: 0 16px 32px rgba(30, 57, 42, 0.09);
+  border-color: var(--yaprak-turuncusu);
+  box-shadow: 0 16px 32px rgba(30, 57, 42, 0.12);
 }
 
 .mimari-tunel-karti::before,
@@ -591,8 +652,62 @@ h1, h2, h3, h4, .monografi-baslik {
 }
 
 .mimari-tunel-karti:hover .pafta-filigran-no {
-  color: rgba(198, 88, 48, 0.12);
+  color: rgba(198, 88, 48, 0.14);
   transform: translateY(-4px);
+}
+
+/* Kronoloji Tarih ve Konu Satırı Ayrımı */
+.kronoloji-ust-satir {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding-bottom: 0.65rem;
+  margin-bottom: 0.9rem;
+  border-bottom: 1px dashed rgba(30, 57, 42, 0.25);
+}
+
+.kronoloji-tarih-etiketi {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #ffffff;
+  background-color: var(--orman-yesili);
+  padding: 0.28rem 0.7rem;
+  transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+.kronoloji-ogesi:hover .kronoloji-tarih-etiketi,
+.mimari-tunel-karti:hover .kronoloji-tarih-etiketi {
+  background-color: var(--yaprak-turuncusu);
+  transform: translateX(3px);
+}
+
+.kronoloji-konu-etiketi {
+  font-size: 0.73rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--yaprak-turuncusu);
+  background-color: rgba(198, 88, 48, 0.09);
+  border: 1px solid rgba(198, 88, 48, 0.28);
+  padding: 0.24rem 0.6rem;
+}
+
+.kronoloji-kurum-satiri {
+  font-weight: 600;
+  color: var(--orman-yesili);
+  margin-bottom: 0.35rem;
+}
+
+.kronoloji-ozet-not {
+  color: var(--ikincil-metin);
+  margin-bottom: 0;
 }
 
 /* Işık Geçişli Araştırma Alanı Paftası */
@@ -728,6 +843,28 @@ h1, h2, h3, h4, .monografi-baslik {
 
   .nav-pafta-no {
     margin-bottom: 0;
+  }
+
+  .cift-kanat-tunel::before {
+    left: 14px;
+    transform: none;
+  }
+
+  .tunel-satir {
+    flex-direction: column;
+    padding-left: 2.5rem;
+  }
+
+  .tunel-sutun {
+    width: 100%;
+  }
+
+  .tunel-sutun.bos-sutun {
+    display: none;
+  }
+
+  .tunel-merkez-dugum {
+    left: 14px;
   }
 }
 
@@ -1017,6 +1154,134 @@ h1, h2, h3, h4, .monografi-baslik {
   transition: width 0.08s linear;
 }
 
+/* --------------------------------------------------------------------------
+12. MİMARİ TEKNİK İMLEÇ (GERÇEK MOUSE + KAYAN EKSEN & ÖLÇEK ÇERÇEVESİ)
+   -------------------------------------------------------------------------- */
+@media (pointer: fine) {
+  body,
+  a,
+  button,
+  label,
+  .vitrin-karti,
+  .mimari-tunel-karti,
+  .kronoloji-ogesi,
+  .arastirma-pafta-karti {
+    cursor: crosshair;
+  }
+
+  a,
+  button,
+  label,
+  .vitrin-incele-tetik,
+  .donem-hap-link {
+    cursor: pointer;
+  }
+
+  .mimari-imlec-sahne {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 44px;
+    height: 44px;
+    pointer-events: none;
+    z-index: 9998;
+    transform: translate(-50%, -50%);
+    transition: width 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+                height 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+                opacity 0.2s ease;
+  }
+
+  /* Dış teknik pafta çerçevesi */
+  .mimari-imlec-cerceve {
+    position: absolute;
+    inset: 0;
+    border: 1px solid rgba(30, 57, 42, 0.42);
+    transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+                border-color 0.22s ease,
+                background-color 0.22s ease,
+                box-shadow 0.22s ease;
+  }
+
+  /* Köşe mimari gönye çizgileri */
+  .mimari-imlec-cerceve::before,
+  .mimari-imlec-cerceve::after {
+    content: "";
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    border-color: var(--yaprak-turuncusu);
+    border-style: solid;
+    transition: transform 0.25s ease;
+  }
+
+  .mimari-imlec-cerceve::before {
+    top: -1px;
+    left: -1px;
+    border-width: 2px 0 0 2px;
+  }
+
+  .mimari-imlec-cerceve::after {
+    bottom: -1px;
+    right: -1px;
+    border-width: 0 2px 2px 0;
+  }
+
+  /* Yatay ve dikey mimari eksen çizgileri */
+  .mimari-imlec-eksen-x,
+  .mimari-imlec-eksen-y {
+    position: absolute;
+    background-color: rgba(198, 88, 48, 0.38);
+    transition: transform 0.2s ease, background-color 0.2s ease, opacity 0.2s ease;
+  }
+
+  .mimari-imlec-eksen-x {
+    top: 50%;
+    left: -10px;
+    width: calc(100% + 20px);
+    height: 1px;
+    transform: translateY(-50%);
+  }
+
+  .mimari-imlec-eksen-y {
+    left: 50%;
+    top: -10px;
+    width: 1px;
+    height: calc(100% + 20px);
+    transform: translateX(-50%);
+  }
+
+  /* Bağlantı / Kart / Buton üzerine gelindiğinde etkileyici dönüşüm */
+  body.mimari-imlec-etkilesim .mimari-imlec-sahne {
+    width: 58px;
+    height: 58px;
+  }
+
+  body.mimari-imlec-etkilesim .mimari-imlec-cerceve {
+    transform: rotate(45deg) scale(0.92);
+    border-color: var(--yaprak-turuncusu);
+    background-color: rgba(198, 88, 48, 0.06);
+    box-shadow: 0 0 0 4px rgba(212, 160, 36, 0.14);
+  }
+
+  body.mimari-imlec-etkilesim .mimari-imlec-eksen-x,
+  body.mimari-imlec-etkilesim .mimari-imlec-eksen-y {
+    background-color: rgba(30, 57, 42, 0.55);
+  }
+
+  /* Mouse basıldığında anlık teknik darbe */
+  body.mimari-imlec-tiklandi .mimari-imlec-cerceve {
+    transform: rotate(45deg) scale(0.76);
+    border-color: var(--orman-yesili);
+    background-color: rgba(212, 160, 36, 0.18);
+  }
+}
+
+@media (pointer: coarse) {
+  .mimari-imlec-sahne {
+    display: none !important;
+  }
+}
+
 /* Erişilebilirlik: Hareket azaltma tercihinde animasyonları sadeleştir */
 @media (prefers-reduced-motion: reduce) {
   html {
@@ -1028,15 +1293,26 @@ h1, h2, h3, h4, .monografi-baslik {
   .mimari-cizim-kutu,
   .mimari-cizim-kutu *,
   .mimari-pusula-halka,
-  .tunel-merkez-dugum.aktif-kadro,
+  .kronoloji-ogesi,
+  .mimari-tunel-karti,
+  .kronoloji-ogesi::before,
+  .tunel-merkez-dugum,
+  .kronoloji-ogesi:hover::after,
   .yukari-cik-btn {
     animation: none !important;
     transition: none !important;
   }
 
+  .kronoloji-ogesi,
+  .mimari-tunel-karti {
+    opacity: 1;
+    transform: none;
+  }
+
   .mimari-preloader,
   .sayfa-gecis-katmani,
-  .mimari-ilerleme-cubugu {
-    display: none;
+  .mimari-ilerleme-cubugu,
+  .mimari-imlec-sahne {
+    display: none !important;
   }
 }

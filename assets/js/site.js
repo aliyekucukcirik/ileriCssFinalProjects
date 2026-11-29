@@ -142,7 +142,7 @@
     });
   }
 
-// ÖZEL EKLENEN JS: Sayfa kaydırma ilerleme yüzdesini hesaplama
+  // ÖZEL EKLENEN JS: Sayfa kaydırma ilerleme yüzdesini hesaplama
   var ilerlemeDolgu = document.getElementById("mimariIlerlemeDolgu");
   if (ilerlemeDolgu) {
     function ilerlemeGuncelle() {
@@ -167,5 +167,112 @@
     window.addEventListener("resize", ilerlemeGuncelle, { passive: true });
     ilerlemeGuncelle();
   }
+})();
 
+/* ==========================================================================
+   MİMARİ İMLEÇ TAKİBİ VE KRONOLOJİ GİRİŞ ANİMASYONU
+   ========================================================================== */
+(function () {
+  /* 1. Kronolojik Kartların Kaydıkça Canlanması */
+  var kronolojiKartlari = document.querySelectorAll(".kronoloji-ogesi, .mimari-tunel-karti");
+
+  if (kronolojiKartlari.length > 0) {
+    if ("IntersectionObserver" in window) {
+      var gozlemci = new IntersectionObserver(
+        function (girdiler) {
+          girdiler.forEach(function (girdi) {
+            if (girdi.isIntersecting) {
+              var sira = Array.prototype.indexOf.call(kronolojiKartlari, girdi.target);
+              var gecikme = Math.min((sira % 4) * 90, 270);
+              window.setTimeout(function () {
+                girdi.target.classList.add("kronoloji-gorundu");
+              }, gecikme);
+              gozlemci.unobserve(girdi.target);
+            }
+          });
+        },
+        { threshold: 0.12, rootMargin: "0px 0px -30px 0px" }
+      );
+
+      kronolojiKartlari.forEach(function (kart) {
+        gozlemci.observe(kart);
+      });
+    } else {
+      kronolojiKartlari.forEach(function (kart) {
+        kart.classList.add("kronoloji-gorundu");
+      });
+    }
+  }
+
+  /* 2. Masaüstü Mimari İmleç Sahnesi (Gerçek Mouse İmleciyle Birlikte Çalışır) */
+  var inceIsaretci = window.matchMedia && window.matchMedia("(pointer: fine)").matches;
+  if (!inceIsaretci) return;
+
+  var sahne = document.createElement("div");
+  sahne.className = "mimari-imlec-sahne";
+  sahne.setAttribute("aria-hidden", "true");
+  sahne.innerHTML =
+    '<span class="mimari-imlec-eksen-x"></span>' +
+    '<span class="mimari-imlec-eksen-y"></span>' +
+    '<span class="mimari-imlec-cerceve"></span>';
+
+  document.body.appendChild(sahne);
+
+  var hedefX = window.innerWidth / 2;
+  var hedefY = window.innerHeight / 2;
+  var guncelX = hedefX;
+  var guncelY = hedefY;
+  var hareketBasladi = false;
+
+  sahne.style.opacity = "0";
+
+  document.addEventListener("mousemove", function (e) {
+    hedefX = e.clientX;
+    hedefY = e.clientY;
+    if (!hareketBasladi) {
+      guncelX = hedefX;
+      guncelY = hedefY;
+      hareketBasladi = true;
+    }
+    sahne.style.opacity = "1";
+  });
+
+  document.addEventListener("mouseover", function (e) {
+    var hedef = e.target.closest(
+      "a, button, label, .vitrin-karti, .mimari-tunel-karti, .kronoloji-ogesi, .arastirma-pafta-karti"
+    );
+    if (hedef) {
+      document.body.classList.add("mimari-imlec-etkilesim");
+    } else {
+      document.body.classList.remove("mimari-imlec-etkilesim");
+    }
+  });
+
+  document.addEventListener("mousedown", function () {
+    document.body.classList.add("mimari-imlec-tiklandi");
+  });
+
+  document.addEventListener("mouseup", function () {
+    document.body.classList.remove("mimari-imlec-tiklandi");
+  });
+
+  document.addEventListener("mouseleave", function () {
+    sahne.style.opacity = "0";
+  });
+
+  document.addEventListener("mouseenter", function () {
+    if (hareketBasladi) {
+      sahne.style.opacity = "1";
+    }
+  });
+
+  function adimla() {
+    guncelX += (hedefX - guncelX) * 0.16;
+    guncelY += (hedefY - guncelY) * 0.16;
+    sahne.style.left = guncelX.toFixed(1) + "px";
+    sahne.style.top = guncelY.toFixed(1) + "px";
+    window.requestAnimationFrame(adimla);
+  }
+
+  window.requestAnimationFrame(adimla);
 })();
