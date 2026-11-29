@@ -778,3 +778,125 @@ h1, h2, h3, h4, .monografi-baslik {
 .vitrin-incele-tetik {
   cursor: pointer;
 }
+
+/* 11. ÖZEL EKLENEN: Mimari Ön Yükleyici, Yukarı Çık Butonu ve Ölçülü Geçiş / Hareket Hassasiyeti Kuralları*/
+/* Sayfa ön yükleme ekranı: Mimari pafta çizgisi ve ölçek animasyonu */
+.mimari-preloader {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  background-color: var(--zemin-bej);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 0.45s ease, visibility 0.45s ease;
+}
+
+.mimari-preloader.gizlendi {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.preloader-etiket {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--orman-yesili);
+}
+
+.preloader-olcek-ray {
+  width: min(240px, 65vw);
+  height: 2px;
+  background-color: rgba(30, 57, 42, 0.16);
+  position: relative;
+  overflow: hidden;
+}
+
+/* ÖZEL EKLENEN ANİMASYON: Mimari ölçek çizgisi tarama hareketi */
+@keyframes mimariOlcekTara {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(250%);
+  }
+}
+
+.preloader-olcek-ray::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 45%;
+  height: 100%;
+  background-color: var(--yaprak-turuncusu);
+  animation: mimariOlcekTara 1.2s ease-in-out infinite;
+}
+
+/* Yukarı çık butonu: Sağ altta mimari pafta kenarlı sabit kontrol */
+.yukari-cik-btn {
+  position: fixed;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  z-index: 1050;
+  width: 46px;
+  height: 46px;
+  background-color: var(--orman-yesili);
+  color: var(--zemin-bej);
+  border: 1px solid var(--hardal-sarisi);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(12px);
+  transition: opacity 0.3s ease, visibility 0.3s ease, transform 0.3s ease, background-color 0.25s ease;
+}
+
+.yukari-cik-btn.gorunur {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.yukari-cik-btn:hover {
+  background-color: var(--yaprak-turuncusu);
+  color: #ffffff;
+}
+
+/* Erişilebilirlik: Hareket azaltma tercihinde animasyonları sadeleştir */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .preloader-olcek-ray::after,
+  .mimari-pusula-halka,
+  .tunel-merkez-dugum.aktif-kadro {
+    animation: none;
+  }
+
+  .mimari-preloader,
+  .yukari-cik-btn,
+  .mimari-tunel-karti,
+  .vitrin-karti img {
+    transition-duration: 0.01ms;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .yukari-cik-btn {
+    right: 1rem;
+    bottom: 1rem;
+    width: 42px;
+    height: 42px;
+  }
+}
