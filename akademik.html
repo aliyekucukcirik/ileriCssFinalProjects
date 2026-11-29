@@ -142,9 +142,7 @@
     </div>
   </div>
 
-  <!-- ========================================================================
-       ZENBLOG ŞABLONUNDAN UYARLANAN: Üst Kurumsal Bilgi Şeridi
-       ======================================================================== -->
+  <!-- Üst Kurumsal Bilgi Şeridi -->
   <div class="ust-bilgi-seridi">
     <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
       <span>Samsun Üniversitesi &bull; Mimarlık ve Tasarım Fakültesi</span>
@@ -152,9 +150,7 @@
     </div>
   </div>
 
-  <!-- ========================================================================
-       MİMARİ PAFTA ANTETLİ VE ÖLÇEK CETVELLİ YENİ NAVBAR
-       ======================================================================== -->
+  <!-- Mimari Pafta Antetli ve Ölçek Cetvelli Navbar -->
   <header class="sticky-top">
     <nav class="navbar navbar-expand-lg mimari-navbar" aria-label="Ana Gezinme Menüsü">
       <div class="container">
@@ -207,15 +203,13 @@
   </header>
 
   <main>
-    <!-- ======================================================================
-         ÖZEL EKLENEN BÖLÜM: Mimari Teknik Çizim (Blueprint) Sayfa Başlığı
-         ====================================================================== -->
+    <!-- Mimari Teknik Çizim (Blueprint) Sayfa Başlığı + Kademeli Mimari Silüet -->
     <section class="mimari-blueprint-hero py-5">
       <div class="mimari-pusula-halka" aria-hidden="true"></div>
       <div class="container py-lg-3 position-relative">
         <div class="row g-4 align-items-center">
           <div class="col-lg-8">
-            <span class="bolum-ust-etiket">Pafta 02 &bull; Bütünleşik Akademik Kronoloji</span>
+            <span class="bolum-ust-etiket">Pafta 02 &bull; Ölçek 1:100 &bull; Bütünleşik Akademik Kronoloji</span>
             <h1 class="display-4 mb-3">Başlangıçtan Günümüze Eğitim ve Akademik Yolculuk</h1>
             <p class="lead mb-0" style="color: var(--ikincil-metin);">
               2006 yılında Karadeniz Teknik Üniversitesi Mimarlık Bölümü'nde başlayan mimarlık lisans eğitiminden 2026 yılında Samsun Üniversitesi Dr. Öğr. Üyesi kadrosuna uzanan tüm eğitim basamakları ve akademik görevler kesintisiz zaman sırasıyla sunulmaktadır.
@@ -227,19 +221,27 @@
             <div class="yazar-rozet-karti d-flex align-items-center gap-3">
               <img src="assets/img/profil/pelin-hocaoglu.jpg" alt="Dr. Öğr. Üyesi Pelin Durmuş Hocaoğlu" class="yazar-avatar rounded-circle flex-shrink-0">
               <div>
-                <span class="small text-uppercase fw-semibold d-block" style="color: var(--yaprak-turuncusu); letter-spacing: 0.08em;">Güncel Kadro</span>
+                <span class="small text-uppercase fw-semibold d-block" style="color: var(--yaprak-turuncusu); letter-spacing: 0.08em;">Güncel Kadro // Kot +2026</span>
                 <strong class="d-block" style="color: var(--orman-yesili);">Dr. Öğr. Üyesi</strong>
                 <span class="small d-block" style="color: var(--ikincil-metin);">Samsun Üniversitesi, Mimarlık Bölümü</span>
               </div>
             </div>
           </div>
         </div>
+
+        <!-- Alt Teknik Ölçü & Kot Cetveli -->
+        <div class="mimari-kot-cetveli mt-4 pt-3 d-none d-md-flex justify-content-between align-items-center" aria-hidden="true">
+          <span>AKS A // 2006 LİSANS</span>
+          <span>AKS B // 2012 Y. LİSANS</span>
+          <span>AKS C // 2016 ÖĞR. GÖR.</span>
+          <span>AKS D // 2017 DOKTORA</span>
+          <span>AKS E // 2025 ÖĞR. GÖR. DR.</span>
+          <span>AKS F // 2026 DR. ÖĞR. ÜYESİ</span>
+        </div>
       </div>
     </section>
 
-    <!-- ======================================================================
-         ÖZEL EKLENEN BÖLÜM: Yıllara Göre Hızlı Atlama Şeridi
-         ====================================================================== -->
+    <!-- Yıllara Göre Hızlı Atlama Şeridi -->
     <div class="donem-atlama-seridi py-3">
       <div class="container d-flex flex-wrap align-items-center justify-content-between gap-2">
         <span class="small fw-semibold text-uppercase" style="color: var(--orman-yesili); letter-spacing: 0.08em;">
@@ -256,75 +258,106 @@
       </div>
     </div>
 
-    <!-- ======================================================================
-         MYRESUME UYARLAMASI + İLERİ CSS: Çift Kanatlı Kronolojik Zaman Tüneli
-         (Sol Kanat: Eğitim Basamakları | Sağ Kanat: Akademik Unvan ve Görevler)
-         ====================================================================== -->
-    <section class="py-5">
+    <!-- Çift Kanatlı Etkileşimli Mimari Zaman Tüneli -->
+    <section class="py-5 mimari-tunel-bolumu">
       <div class="container">
-        <!-- Masaüstü Kanat Başlık Göstergesi -->
-        <div class="row d-none d-lg-flex mb-3 text-center">
-          <div class="col-5">
-            <span class="tur-rozeti-egitim px-3 py-2">
-              <i class="bi bi-mortarboard-fill me-1"></i>SOL EKSEN: EĞİTİM BASAMAKLARI
+        <!-- Etkileşimli Eksen Filtre Barı -->
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4 pb-3 border-bottom" style="border-color: var(--pafta-cizgi) !important;">
+          <div>
+            <span class="small text-uppercase fw-bold d-block" style="color: var(--yaprak-turuncusu); letter-spacing: 0.12em;">
+              PAFTA KESİTİ &bull; İKİ EKSENLİ KRONOLOJİ
+            </span>
+            <span class="small" style="color: var(--ikincil-metin);">
+              Eğitim basamakları ve akademik unvanları birlikte veya eksen bazlı filtreleyerek inceleyebilirsiniz.
             </span>
           </div>
-          <div class="col-2"></div>
+
+          <div class="tunel-filtre-grubu d-flex flex-wrap gap-2" role="group" aria-label="Kronoloji Ekseni Filtresi">
+            <button type="button" class="tunel-filtre-btn aktif" data-eksen-filtre="tumu">
+              <i class="bi bi-grid-1x2 me-1"></i>Tümü (6 Pafta)
+            </button>
+            <button type="button" class="tunel-filtre-btn" data-eksen-filtre="egitim">
+              <i class="bi bi-mortarboard me-1"></i>Eğitim Basamakları (3)
+            </button>
+            <button type="button" class="tunel-filtre-btn" data-eksen-filtre="gorev">
+              <i class="bi bi-building-check me-1"></i>Akademik Görevler (3)
+            </button>
+          </div>
+        </div>
+
+        <!-- Masaüstü Kanat Başlık Göstergesi -->
+        <div class="row d-none d-lg-flex mb-4 text-center">
+          <div class="col-5">
+            <span class="tur-rozeti-egitim px-3 py-2">
+              <i class="bi bi-mortarboard-fill me-1"></i>SOL EKSEN // EĞİTİM BASAMAKLARI
+            </span>
+          </div>
+          <div class="col-2 d-flex align-items-center justify-content-center">
+            <span class="small fw-bold text-uppercase" style="color: var(--orman-yesili); letter-spacing: 0.1em;">ŞAKÜL AKSI</span>
+          </div>
           <div class="col-5">
             <span class="tur-rozeti-gorev px-3 py-2">
-              <i class="bi bi-building-check me-1"></i>SAĞ EKSEN: AKADEMİK UNVAN &amp; GÖREVLER
+              <i class="bi bi-building-check me-1"></i>SAĞ EKSEN // AKADEMİK UNVAN &amp; GÖREVLER
             </span>
           </div>
         </div>
 
-        <div class="cift-kanat-tunel">
+        <div class="cift-kanat-tunel" id="ciftKanatTunel">
+          <!-- Kaydırdıkça Canlı Çizilen Turuncu Şakül İlerleme Hattı -->
+          <div id="tunelIlerlemeHatti" class="tunel-ilerleme-hatti" aria-hidden="true"></div>
 
           <!-- ADIM 01: 2006 - 2010 | LİSANS (SOL KANAT) -->
-          <div id="donem-2006" class="tunel-satir">
-            <div class="tunel-sutun">
-              <article class="mimari-tunel-karti">
+          <div id="donem-2006" class="tunel-satir" data-eksen="egitim">
+            <div class="tunel-sutun tunel-sol-sutun">
+              <article class="mimari-tunel-karti" data-tilt-kart>
                 <span class="pafta-filigran-no" aria-hidden="true">01</span>
                 <div class="kronoloji-ust-satir">
                   <span class="kronoloji-tarih-etiketi"><i class="bi bi-calendar-event"></i>2006 – 2010</span>
-                  <span class="kronoloji-konu-etiketi">Lisans Eğitimi &bull; Mimarlık</span>
+                  <span class="kronoloji-konu-etiketi">Lisans Eğitimi &bull; Kot +01</span>
                 </div>
                 <h2 class="h3 mb-2">Mimarlık Lisans Derecesi</h2>
                 <p class="kronoloji-kurum-satiri">Karadeniz Teknik Üniversitesi</p>
                 <p class="kronoloji-ozet-not small">Mimarlık Fakültesi, Mimarlık Bölümü, Trabzon / Türkiye</p>
               </article>
             </div>
-            <div class="tunel-merkez-dugum" aria-hidden="true"></div>
+            <div class="tunel-merkez-dugum" aria-hidden="true">
+              <span class="dugum-kod">01</span>
+            </div>
             <div class="tunel-sutun bos-sutun" aria-hidden="true"></div>
           </div>
 
           <!-- ADIM 02: 2012 - 2014 | YÜKSEK LİSANS (SOL KANAT) -->
-          <div id="donem-2012" class="tunel-satir">
-            <div class="tunel-sutun">
-              <article class="mimari-tunel-karti">
+          <div id="donem-2012" class="tunel-satir" data-eksen="egitim">
+            <div class="tunel-sutun tunel-sol-sutun">
+              <article class="mimari-tunel-karti" data-tilt-kart>
                 <span class="pafta-filigran-no" aria-hidden="true">02</span>
                 <div class="kronoloji-ust-satir">
                   <span class="kronoloji-tarih-etiketi"><i class="bi bi-calendar-event"></i>2012 – 2014</span>
-                  <span class="kronoloji-konu-etiketi">Yüksek Lisans &bull; Mimarlık</span>
+                  <span class="kronoloji-konu-etiketi">Yüksek Lisans &bull; Kot +02</span>
                 </div>
                 <h2 class="h3 mb-2">Mimarlık Yüksek Lisans Derecesi</h2>
                 <p class="kronoloji-kurum-satiri">Karadeniz Teknik Üniversitesi</p>
                 <p class="kronoloji-ozet-not small">Mimarlık Fakültesi, Mimarlık Bölümü, Trabzon / Türkiye</p>
               </article>
             </div>
-            <div class="tunel-merkez-dugum" aria-hidden="true"></div>
+            <div class="tunel-merkez-dugum" aria-hidden="true">
+              <span class="dugum-kod">02</span>
+            </div>
             <div class="tunel-sutun bos-sutun" aria-hidden="true"></div>
           </div>
 
           <!-- ADIM 03: 2016 - 2018 | ÖĞRETİM GÖREVLİSİ (SAĞ KANAT) -->
-          <div id="donem-2016" class="tunel-satir">
+          <div id="donem-2016" class="tunel-satir" data-eksen="gorev">
             <div class="tunel-sutun bos-sutun" aria-hidden="true"></div>
-            <div class="tunel-merkez-dugum" aria-hidden="true"></div>
-            <div class="tunel-sutun">
-              <article class="mimari-tunel-karti">
+            <div class="tunel-merkez-dugum" aria-hidden="true">
+              <span class="dugum-kod">03</span>
+            </div>
+            <div class="tunel-sutun tunel-sag-sutun">
+              <article class="mimari-tunel-karti" data-tilt-kart>
                 <span class="pafta-filigran-no" aria-hidden="true">03</span>
                 <div class="kronoloji-ust-satir">
                   <span class="kronoloji-tarih-etiketi"><i class="bi bi-calendar-event"></i>2016 – 2018</span>
-                  <span class="kronoloji-konu-etiketi">Akademik Görev &bull; Mimarlık Eğitimi</span>
+                  <span class="kronoloji-konu-etiketi">Akademik Görev &bull; Kot +03</span>
                 </div>
                 <h2 class="h3 mb-2">Öğretim Görevlisi</h2>
                 <p class="kronoloji-kurum-satiri">Avrasya Üniversitesi</p>
@@ -334,13 +367,13 @@
           </div>
 
           <!-- ADIM 04: 2017 - 2024 | DOKTORA (SOL KANAT) -->
-          <div id="donem-2017" class="tunel-satir">
-            <div class="tunel-sutun">
-              <article class="mimari-tunel-karti">
+          <div id="donem-2017" class="tunel-satir" data-eksen="egitim">
+            <div class="tunel-sutun tunel-sol-sutun">
+              <article class="mimari-tunel-karti" data-tilt-kart>
                 <span class="pafta-filigran-no" aria-hidden="true">04</span>
                 <div class="kronoloji-ust-satir">
                   <span class="kronoloji-tarih-etiketi"><i class="bi bi-calendar-event"></i>2017 – 2024</span>
-                  <span class="kronoloji-konu-etiketi">Doktora &bull; Tasarım Stüdyosu &amp; SCAMPER</span>
+                  <span class="kronoloji-konu-etiketi">Doktora &bull; SCAMPER &bull; Kot +04</span>
                 </div>
                 <h2 class="h3 mb-2">Mimarlık Doktora Derecesi</h2>
                 <p class="kronoloji-kurum-satiri">Karadeniz Teknik Üniversitesi</p>
@@ -350,20 +383,24 @@
                 </p>
               </article>
             </div>
-            <div class="tunel-merkez-dugum" aria-hidden="true"></div>
+            <div class="tunel-merkez-dugum" aria-hidden="true">
+              <span class="dugum-kod">04</span>
+            </div>
             <div class="tunel-sutun bos-sutun" aria-hidden="true"></div>
           </div>
 
           <!-- ADIM 05: 2025 - 2026 | ÖĞRETİM GÖREVLİSİ DR. (SAĞ KANAT) -->
-          <div id="donem-2025" class="tunel-satir">
+          <div id="donem-2025" class="tunel-satir" data-eksen="gorev">
             <div class="tunel-sutun bos-sutun" aria-hidden="true"></div>
-            <div class="tunel-merkez-dugum" aria-hidden="true"></div>
-            <div class="tunel-sutun">
-              <article class="mimari-tunel-karti">
+            <div class="tunel-merkez-dugum" aria-hidden="true">
+              <span class="dugum-kod">05</span>
+            </div>
+            <div class="tunel-sutun tunel-sag-sutun">
+              <article class="mimari-tunel-karti" data-tilt-kart>
                 <span class="pafta-filigran-no" aria-hidden="true">05</span>
                 <div class="kronoloji-ust-satir">
                   <span class="kronoloji-tarih-etiketi"><i class="bi bi-calendar-event"></i>2025 – 2026</span>
-                  <span class="kronoloji-konu-etiketi">Akademik Görev &bull; Mimarlık Bölümü</span>
+                  <span class="kronoloji-konu-etiketi">Akademik Görev &bull; Kot +05</span>
                 </div>
                 <h2 class="h3 mb-2">Öğretim Görevlisi Dr.</h2>
                 <p class="kronoloji-kurum-satiri">Karadeniz Teknik Üniversitesi</p>
@@ -373,15 +410,17 @@
           </div>
 
           <!-- ADIM 06: 2026 - DEVAM EDİYOR | DR. ÖĞR. ÜYESİ (SAĞ KANAT - AKTİF KADRO) -->
-          <div id="donem-2026" class="tunel-satir">
+          <div id="donem-2026" class="tunel-satir" data-eksen="gorev">
             <div class="tunel-sutun bos-sutun" aria-hidden="true"></div>
-            <div class="tunel-merkez-dugum aktif-kadro" aria-hidden="true"></div>
-            <div class="tunel-sutun">
-              <article class="mimari-tunel-karti" style="border-left: 4px solid var(--yaprak-turuncusu);">
+            <div class="tunel-merkez-dugum aktif-kadro" aria-hidden="true">
+              <span class="dugum-kod">06</span>
+            </div>
+            <div class="tunel-sutun tunel-sag-sutun">
+              <article class="mimari-tunel-karti" data-tilt-kart style="border-left: 4px solid var(--yaprak-turuncusu);">
                 <span class="pafta-filigran-no" aria-hidden="true">06</span>
                 <div class="kronoloji-ust-satir">
                   <span class="kronoloji-tarih-etiketi"><i class="bi bi-calendar-check"></i>2026 – Devam Ediyor</span>
-                  <span class="kronoloji-konu-etiketi">Mevcut Kadro &bull; SAMÜ Mimarlık</span>
+                  <span class="kronoloji-konu-etiketi">Mevcut Kadro &bull; Kot +06</span>
                 </div>
                 <h2 class="h3 mb-2">Dr. Öğr. Üyesi</h2>
                 <p class="kronoloji-kurum-satiri">Samsun Üniversitesi</p>
@@ -394,9 +433,7 @@
       </div>
     </section>
 
-    <!-- ======================================================================
-         ÖZEL EKLENEN BÖLÜM: AVESIS Resmi Araştırma Alanları Pafta Matrisi
-         ====================================================================== -->
+    <!-- AVESIS Resmi Araştırma Alanları Pafta Matrisi -->
     <section class="py-5">
       <div class="container">
         <div class="mb-4">
@@ -409,9 +446,9 @@
 
         <div class="row g-4">
           <div class="col-md-6 col-lg-3">
-            <div class="arastirma-pafta-karti">
+            <div class="arastirma-pafta-karti arastirma-animasyonlu">
               <span class="small text-uppercase fw-semibold d-block mb-2" style="color: var(--yaprak-turuncusu); letter-spacing: 0.08em;">
-                AVESIS Temel Alanı
+                01 // AVESIS Temel Alanı
               </span>
               <h3 class="h4 mb-2">Sosyal ve Beşeri Bilimler</h3>
               <p class="small mb-0" style="color: var(--ikincil-metin);">
@@ -421,9 +458,9 @@
           </div>
 
           <div class="col-md-6 col-lg-3">
-            <div class="arastirma-pafta-karti">
+            <div class="arastirma-pafta-karti arastirma-animasyonlu">
               <span class="small text-uppercase fw-semibold d-block mb-2" style="color: var(--yaprak-turuncusu); letter-spacing: 0.08em;">
-                Web of Science (WoS)
+                02 // Web of Science (WoS)
               </span>
               <h3 class="h4 mb-2">Sanat ve Beşeri Bilimler (AHCI)</h3>
               <p class="small mb-0" style="color: var(--ikincil-metin);">
@@ -433,9 +470,9 @@
           </div>
 
           <div class="col-md-6 col-lg-3">
-            <div class="arastirma-pafta-karti">
+            <div class="arastirma-pafta-karti arastirma-animasyonlu">
               <span class="small text-uppercase fw-semibold d-block mb-2" style="color: var(--yaprak-turuncusu); letter-spacing: 0.08em;">
-                Scopus Sınıflandırması
+                03 // Scopus Sınıflandırması
               </span>
               <h3 class="h4 mb-2">Sosyal Bilimler ve Beşeri Bilimler</h3>
               <p class="small mb-0" style="color: var(--ikincil-metin);">
@@ -445,9 +482,9 @@
           </div>
 
           <div class="col-md-6 col-lg-3">
-            <div class="arastirma-pafta-karti">
+            <div class="arastirma-pafta-karti arastirma-animasyonlu">
               <span class="small text-uppercase fw-semibold d-block mb-2" style="color: var(--yaprak-turuncusu); letter-spacing: 0.08em;">
-                Akademik Faaliyet Alanı
+                04 // Akademik Faaliyet Alanı
               </span>
               <h3 class="h4 mb-2">Mimarlık &amp; Mühendislik</h3>
               <p class="small mb-0" style="color: var(--ikincil-metin);">
@@ -470,9 +507,7 @@
     </section>
   </main>
 
-  <!-- ========================================================================
-       ORTAK ALT BİLGİ (FOOTER)
-       ======================================================================== -->
+  <!-- ORTAK ALT BİLGİ (FOOTER) -->
   <footer class="site-footer">
     <div class="container">
       <div class="row g-4 pb-4 border-bottom border-secondary border-opacity-25">
@@ -520,12 +555,12 @@
     </div>
   </footer>
 
-  <!-- ÖZEL EKLENEN BÖLÜM: Yukarı Çık Butonu -->
+  <!-- Yukarı Çık Butonu -->
   <button type="button" id="yukariCikBtn" class="yukari-cik-btn" aria-label="Sayfanın en üstüne çık">
     <i class="bi bi-arrow-up"></i>
   </button>
 
-  <!-- Bootstrap 5 JS Bundle ve Ortak Site Davranışı -->
+  <!-- Ortak Site Davranışı ve Bootstrap 5 JS Bundle -->
   <script src="assets/js/site.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>

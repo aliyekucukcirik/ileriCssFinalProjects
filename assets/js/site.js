@@ -276,3 +276,114 @@
 
   window.requestAnimationFrame(adimla);
 })();
+/* ==========================================================================
+   AKADEMİK SAYFA: CANLI ŞAKÜL HATTI, EKSEN FİLTRESİ VE 3B MAKET EĞİMİ
+   ========================================================================== */
+(function () {
+  var tunel = document.getElementById("ciftKanatTunel");
+  var tunelHatti = document.getElementById("tunelIlerlemeHatti");
+  var satirlar = document.querySelectorAll("#ciftKanatTunel .tunel-satir");
+
+  /* 1. Kaydırdıkça Merkez Şakül Hattını Çizme ve Geçilen Düğümleri Aktifleştirme */
+  function sakulHattiniGuncelle() {
+    if (!tunel || !tunelHatti) return;
+
+    var alan = tunel.getBoundingClientRect();
+    var ekranOrta = window.innerHeight * 0.62;
+    var ilerleme = ekranOrta - alan.top;
+    var oran = Math.max(0, Math.min(100, (ilerleme / alan.height) * 100));
+
+    tunelHatti.style.height = oran.toFixed(1) + "%";
+
+    satirlar.forEach(function (satir) {
+      if (satir.classList.contains("tunel-gizli")) return;
+      var satirUst = satir.getBoundingClientRect().top;
+      if (satirUst <= ekranOrta) {
+        satir.classList.add("dugum-gecildi");
+      } else {
+        satir.classList.remove("dugum-gecildi");
+      }
+    });
+  }
+
+  if (tunel && tunelHatti) {
+    window.addEventListener("scroll", sakulHattiniGuncelle, { passive: true });
+    window.addEventListener("resize", sakulHattiniGuncelle, { passive: true });
+    sakulHattiniGuncelle();
+  }
+
+  /* 2. Eksen Filtresi (Tümü / Eğitim / Akademik Görev) */
+  var filtreButonlari = document.querySelectorAll(".tunel-filtre-btn");
+  if (filtreButonlari.length > 0 && satirlar.length > 0) {
+    filtreButonlari.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var secim = btn.getAttribute("data-eksen-filtre");
+
+        filtreButonlari.forEach(function (b) {
+          b.classList.remove("aktif");
+        });
+        btn.classList.add("aktif");
+
+        satirlar.forEach(function (satir) {
+          var eksen = satir.getAttribute("data-eksen");
+          var kart = satir.querySelector(".mimari-tunel-karti");
+          if (secim === "tumu" || eksen === secim) {
+            satir.classList.remove("tunel-gizli");
+            if (kart) {
+              kart.classList.add("kronoloji-gorundu");
+            }
+          } else {
+            satir.classList.add("tunel-gizli");
+          }
+        });
+
+        sakulHattiniGuncelle();
+      });
+    });
+  }
+
+  /* 3. Masaüstü 3B Mimari Maket Eğimi (Tilt Efekti) */
+  var inceIsaretci = window.matchMedia && window.matchMedia("(pointer: fine)").matches;
+  var hareketAzalt = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  if (inceIsaretci && !hareketAzalt) {
+    var tiltKartlar = document.querySelectorAll("[data-tilt-kart]");
+    tiltKartlar.forEach(function (kart) {
+      kart.addEventListener("mousemove", function (e) {
+        var rect = kart.getBoundingClientRect();
+        var x = (e.clientX - rect.left) / rect.width - 0.5;
+        var y = (e.clientY - rect.top) / rect.height - 0.5;
+        var rotateX = (-y * 6).toFixed(2);
+        var rotateY = (x * 7).toFixed(2);
+        kart.style.transform =
+          "perspective(900px) rotateX(" + rotateX + "deg) rotateY(" + rotateY + "deg) translateY(-5px)";
+      });
+
+      kart.addEventListener("mouseleave", function () {
+        kart.style.transform = "";
+      });
+    });
+  }
+
+  /* 4. AVESIS Araştırma Kartlarının Kaydırma Giriş Animasyonu */
+  var arastirmaKartlari = document.querySelectorAll(".arastirma-animasyonlu");
+  if (arastirmaKartlari.length > 0 && "IntersectionObserver" in window) {
+    var arastirmaGozlemci = new IntersectionObserver(
+      function (girdiler) {
+        girdiler.forEach(function (girdi) {
+          if (girdi.isIntersecting) {
+            var idx = Array.prototype.indexOf.call(arastirmaKartlari, girdi.target);
+            window.setTimeout(function () {
+              girdi.target.classList.add("kronoloji-gorundu");
+            }, idx * 100);
+            arastirmaGozlemci.unobserve(girdi.target);
+          }
+        });
+      },
+      { threshold: 0.12 }
+    );
+    arastirmaKartlari.forEach(function (k) {
+      arastirmaGozlemci.observe(k);
+    });
+  }
+})();

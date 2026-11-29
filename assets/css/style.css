@@ -1316,3 +1316,184 @@ h1, h2, h3, h4, .monografi-baslik {
     display: none !important;
   }
 }
+/* ==========================================================================
+   13. AKADEMİK SAYFA (akademik.html): CANLI ŞAKÜL HATTI, ÖLÇÜ ÇİZGİLERİ,
+       EKSEN FİLTRESİ VE 3B MİMARİ MAKET DERİNLİĞİ
+   ========================================================================== */
+.mimari-kot-cetveli {
+  border-top: 1px dashed rgba(30, 57, 42, 0.28);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--orman-yesili);
+}
+
+.mimari-kot-cetveli span {
+  position: relative;
+  padding-top: 0.45rem;
+}
+
+.mimari-kot-cetveli span::before {
+  content: "";
+  position: absolute;
+  top: -0.75rem;
+  left: 50%;
+  width: 1px;
+  height: 8px;
+  background-color: var(--yaprak-turuncusu);
+}
+
+/* Etkileşimli eksen filtre butonları */
+.tunel-filtre-btn {
+  border: 1px solid rgba(30, 57, 42, 0.25);
+  background-color: var(--kart-bej);
+  color: var(--orman-yesili);
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.48rem 0.95rem;
+  transition: all 0.25s ease;
+}
+
+.tunel-filtre-btn:hover {
+  border-color: var(--yaprak-turuncusu);
+  color: var(--yaprak-turuncusu);
+  transform: translateY(-2px);
+}
+
+.tunel-filtre-btn.aktif {
+  background-color: var(--orman-yesili);
+  border-color: var(--orman-yesili);
+  color: var(--zemin-bej);
+  box-shadow: 3px 3px 0 var(--yaprak-turuncusu);
+}
+
+.tunel-satir.tunel-gizli {
+  display: none !important;
+}
+
+/* Merkez şakül ekseni üzerinde kaydıkça dolan canlı turuncu çizgi */
+.tunel-ilerleme-hatti {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 3px;
+  height: 0%;
+  background: linear-gradient(to bottom, var(--hardal-sarisi), var(--yaprak-turuncusu));
+  transform: translateX(-50%);
+  z-index: 1;
+  transition: height 0.12s linear;
+}
+
+/* Merkez düğüm içi kot numarası ve aktif parıltı */
+.tunel-merkez-dugum {
+  width: 30px;
+  height: 30px;
+  top: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dugum-kod {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--orman-yesili);
+  transition: color 0.25s ease;
+}
+
+.tunel-satir.dugum-gecildi .tunel-merkez-dugum,
+.tunel-satir:hover .tunel-merkez-dugum {
+  background-color: var(--yaprak-turuncusu);
+  border-color: var(--yaprak-turuncusu);
+}
+
+.tunel-satir.dugum-gecildi .dugum-kod,
+.tunel-satir:hover .dugum-kod,
+.tunel-merkez-dugum.aktif-kadro .dugum-kod {
+  color: #ffffff;
+}
+
+/* Masaüstünde sol ve sağ sütundan merkeze uzanan mimari ölçü bağ çizgileri */
+@media (min-width: 992px) {
+  .tunel-sol-sutun {
+    position: relative;
+  }
+
+  .tunel-sol-sutun::after {
+    content: "";
+    position: absolute;
+    top: 2.35rem;
+    right: -2.5rem;
+    width: 2.5rem;
+    height: 1px;
+    border-top: 1.5px dashed rgba(30, 57, 42, 0.35);
+    transition: border-color 0.3s ease;
+  }
+
+  .tunel-sag-sutun {
+    position: relative;
+  }
+
+  .tunel-sag-sutun::before {
+    content: "";
+    position: absolute;
+    top: 2.35rem;
+    left: -2.5rem;
+    width: 2.5rem;
+    height: 1px;
+    border-top: 1.5px dashed rgba(198, 88, 48, 0.45);
+    transition: border-color 0.3s ease;
+  }
+
+  .tunel-satir:hover .tunel-sol-sutun::after,
+  .tunel-satir:hover .tunel-sag-sutun::before {
+    border-top-style: solid;
+    border-top-color: var(--yaprak-turuncusu);
+  }
+
+  /* Sol sütun soldan, sağ sütun sağdan mimari pafta gibi açılır */
+  .tunel-sol-sutun .mimari-tunel-karti {
+    transform: translateX(-34px) translateY(16px);
+  }
+
+  .tunel-sag-sutun .mimari-tunel-karti {
+    transform: translateX(34px) translateY(16px);
+  }
+
+  .tunel-sol-sutun .mimari-tunel-karti.kronoloji-gorundu,
+  .tunel-sag-sutun .mimari-tunel-karti.kronoloji-gorundu {
+    transform: translateX(0) translateY(0);
+  }
+}
+
+/* 3B Perspektif maket eğimi */
+.mimari-tunel-karti[data-tilt-kart] {
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+/* AVESIS Araştırma Paftaları kademeli giriş */
+.arastirma-animasyonlu {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s ease, transform 0.6s ease, border-top-color 0.3s ease;
+}
+
+.arastirma-animasyonlu.kronoloji-gorundu {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 991.98px) {
+  .tunel-ilerleme-hatti {
+    left: 14px;
+    transform: none;
+  }
+
+  .tunel-merkez-dugum {
+    left: 14px;
+    width: 26px;
+    height: 26px;
+  }
+}
