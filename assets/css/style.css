@@ -780,85 +780,200 @@ h1, h2, h3, h4, .monografi-baslik {
 }
 
 /* 11. ÖZEL EKLENEN: Mimari Ön Yükleyici, Yukarı Çık Butonu ve Ölçülü Geçiş / Hareket Hassasiyeti Kuralları*/
-/* Sayfa ön yükleme ekranı: Mimari pafta çizgisi ve ölçek animasyonu */
+@keyframes f5CizgiCiz {
+  0% {
+    stroke-dashoffset: 700;
+    opacity: 0.25;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+}
+
+@keyframes f5DetayCiz {
+  0% {
+    stroke-dashoffset: 240;
+    opacity: 0;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+}
+
+@keyframes f5SahneGel {
+  0% {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
 .mimari-preloader {
   position: fixed;
   inset: 0;
-  z-index: 2000;
+  z-index: 3000;
   background-color: var(--zemin-bej);
+  background-image:
+    linear-gradient(to right, rgba(30, 57, 42, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(30, 57, 42, 0.05) 1px, transparent 1px);
+  background-size: 36px 36px;
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 1rem;
   opacity: 1;
   visibility: visible;
-  transition: opacity 0.45s ease, visibility 0.45s ease;
+  transition: opacity 0.35s ease, visibility 0.35s ease;
 }
 
-.mimari-preloader.gizlendi {
+.mimari-preloader.kapaniyor {
   opacity: 0;
   visibility: hidden;
   pointer-events: none;
 }
 
-.preloader-etiket {
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--orman-yesili);
+.sayfa-gecis-katmani {
+  position: fixed;
+  inset: 0;
+  z-index: 2950;
+  background-color: var(--zemin-bej);
+  background-image:
+    linear-gradient(to right, rgba(30, 57, 42, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(30, 57, 42, 0.06) 1px, transparent 1px);
+  background-size: 36px 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.22s ease, visibility 0.22s ease;
 }
 
-.preloader-olcek-ray {
-  width: min(240px, 65vw);
-  height: 2px;
-  background-color: rgba(30, 57, 42, 0.16);
-  position: relative;
-  overflow: hidden;
+.sayfa-gecis-katmani.aktif {
+  opacity: 1;
+  visibility: visible;
 }
 
-/* ÖZEL EKLENEN ANİMASYON: Mimari ölçek çizgisi tarama hareketi */
-@keyframes mimariOlcekTara {
-  0% {
-    transform: translateX(-100%);
+.mimari-cizim-kutu {
+  width: min(360px, 84vw);
+  animation: f5SahneGel 0.35s ease-out both;
+}
+
+.mimari-cizim-kutu svg {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.mimari-cizim-kutu .cizgi-ana {
+  fill: none;
+  stroke: var(--orman-yesili);
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 700;
+  stroke-dashoffset: 700;
+}
+
+.mimari-cizim-kutu .cizgi-dolgu {
+  fill: rgba(30, 57, 42, 0.06);
+  stroke: var(--orman-yesili);
+  stroke-width: 2;
+  stroke-dasharray: 700;
+  stroke-dashoffset: 700;
+}
+
+.mimari-cizim-kutu .cizgi-vurgu {
+  fill: none;
+  stroke: var(--yaprak-turuncusu);
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 700;
+  stroke-dashoffset: 700;
+}
+
+.mimari-cizim-kutu .cizgi-detay {
+  fill: rgba(212, 168, 79, 0.14);
+  stroke: var(--orman-yesili);
+  stroke-width: 1.6;
+  stroke-dasharray: 240;
+  stroke-dashoffset: 240;
+}
+
+.mimari-cizim-kutu .cizgi-zemin {
+  stroke: var(--orman-yesili);
+  stroke-width: 2;
+  stroke-dasharray: 700;
+  stroke-dashoffset: 700;
+}
+
+.mimari-preloader:not(.kapaniyor) .sayfa-cizim-grup.aktif-cizim .cizgi-ana,
+.mimari-preloader:not(.kapaniyor) .sayfa-cizim-grup.aktif-cizim .cizgi-dolgu,
+.mimari-preloader:not(.kapaniyor) .sayfa-cizim-grup.aktif-cizim .cizgi-vurgu,
+.mimari-preloader:not(.kapaniyor) .sayfa-cizim-grup.aktif-cizim .cizgi-zemin,
+.sayfa-gecis-katmani.aktif .sayfa-cizim-grup.aktif-cizim .cizgi-ana,
+.sayfa-gecis-katmani.aktif .sayfa-cizim-grup.aktif-cizim .cizgi-dolgu,
+.sayfa-gecis-katmani.aktif .sayfa-cizim-grup.aktif-cizim .cizgi-vurgu,
+.sayfa-gecis-katmani.aktif .sayfa-cizim-grup.aktif-cizim .cizgi-zemin {
+  animation: f5CizgiCiz 0.75s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.mimari-preloader:not(.kapaniyor) .sayfa-cizim-grup.aktif-cizim .cizgi-detay,
+.sayfa-gecis-katmani.aktif .sayfa-cizim-grup.aktif-cizim .cizgi-detay {
+  animation: f5DetayCiz 0.55s ease-out 0.15s forwards;
+}
+
+.sayfa-cizim-grup {
+  display: none;
+}
+
+.sayfa-cizim-grup.aktif-cizim {
+  display: block;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mimari-preloader,
+  .sayfa-gecis-katmani,
+  .mimari-cizim-kutu,
+  .mimari-cizim-kutu * {
+    animation: none !important;
+    transition: none !important;
   }
-  100% {
-    transform: translateX(250%);
+
+  .mimari-preloader,
+  .sayfa-gecis-katmani {
+    display: none;
   }
 }
 
-.preloader-olcek-ray::after {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 45%;
-  height: 100%;
-  background-color: var(--yaprak-turuncusu);
-  animation: mimariOlcekTara 1.2s ease-in-out infinite;
-}
-
-/* Yukarı çık butonu: Sağ altta mimari pafta kenarlı sabit kontrol */
+/* Yukarı çık butonu: İnce mimari çizgili, zarif ve dengeli duruş */
 .yukari-cik-btn {
   position: fixed;
   right: 1.5rem;
   bottom: 1.5rem;
-  z-index: 1050;
-  width: 46px;
-  height: 46px;
-  background-color: var(--orman-yesili);
-  color: var(--zemin-bej);
-  border: 1px solid var(--hardal-sarisi);
+  z-index: 1200;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: rgba(250, 247, 240, 0.94);
+  color: var(--orman-yesili);
+  border: 1px solid rgba(30, 57, 42, 0.28);
+  box-shadow: 0 6px 18px rgba(30, 57, 42, 0.12);
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.1rem;
+  font-size: 1rem;
   cursor: pointer;
   opacity: 0;
   visibility: hidden;
-  transform: translateY(12px);
-  transition: opacity 0.3s ease, visibility 0.3s ease, transform 0.3s ease, background-color 0.25s ease;
+  transform: translateY(10px);
+  transition: opacity 0.25s ease, visibility 0.25s ease, transform 0.25s ease, border-color 0.25s ease, color 0.25s ease, background-color 0.25s ease;
 }
 
 .yukari-cik-btn.gorunur {
@@ -868,35 +983,24 @@ h1, h2, h3, h4, .monografi-baslik {
 }
 
 .yukari-cik-btn:hover {
-  background-color: var(--yaprak-turuncusu);
-  color: #ffffff;
+  background-color: var(--orman-yesili);
+  border-color: var(--orman-yesili);
+  color: var(--zemin-bej);
+  transform: translateY(-2px);
 }
 
-/* Erişilebilirlik: Hareket azaltma tercihinde animasyonları sadeleştir */
 @media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-
-  .preloader-olcek-ray::after,
-  .mimari-pusula-halka,
-  .tunel-merkez-dugum.aktif-kadro {
-    animation: none;
-  }
-
   .mimari-preloader,
+  .preloader-ic-alan,
+  .preloader-cizgi-dolgu,
+  .sayfa-gecis-izgi,
   .yukari-cik-btn,
-  .mimari-tunel-karti,
-  .vitrin-karti img {
-    transition-duration: 0.01ms;
+  body.sayfa-cikis {
+    animation: none !important;
+    transition: none !important;
   }
-}
 
-@media (max-width: 575.98px) {
-  .yukari-cik-btn {
-    right: 1rem;
-    bottom: 1rem;
-    width: 42px;
-    height: 42px;
+  .mimari-preloader {
+    display: none;
   }
 }

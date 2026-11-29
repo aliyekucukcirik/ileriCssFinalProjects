@@ -19,6 +19,124 @@
 </head>
 <body>
 
+<!-- ÖZEL EKLENEN BÖLÜM: F5 / Açılışta Sayfaya Özel Mimari Çizim Ekranı -->
+  <div id="mimariPreloader" class="mimari-preloader" data-mevcut-sayfa="yayinlar" aria-hidden="true">
+    <div class="mimari-cizim-kutu">
+      <svg id="acilisSvgSahne" viewBox="0 0 380 220" role="presentation">
+        <!-- Ana Sayfa: Çok katlı yapı ve çatı formu -->
+        <g class="sayfa-cizim-grup" data-sayfa="index">
+          <line class="cizgi-zemin" x1="28" y1="184" x2="352" y2="184" />
+          <polygon class="cizgi-vurgu" points="74,84 128,44 182,84" />
+          <rect class="cizgi-dolgu" x="84" y="84" width="88" height="100" />
+          <rect class="cizgi-detay" x="100" y="102" width="18" height="22" />
+          <rect class="cizgi-detay" x="138" y="102" width="18" height="22" />
+          <rect class="cizgi-detay" x="100" y="138" width="18" height="22" />
+          <rect class="cizgi-detay" x="138" y="138" width="18" height="22" />
+          <rect class="cizgi-ana" x="172" y="114" width="116" height="70" />
+          <rect class="cizgi-detay" x="196" y="132" width="24" height="22" />
+          <rect class="cizgi-detay" x="236" y="132" width="24" height="22" />
+        </g>
+
+        <!-- Kronolojik Geçmiş: Kademeli yükselen binalar -->
+        <g class="sayfa-cizim-grup" data-sayfa="akademik">
+          <line class="cizgi-zemin" x1="32" y1="184" x2="348" y2="184" />
+          <rect class="cizgi-ana" x="62" y="136" width="66" height="48" />
+          <rect class="cizgi-dolgu" x="142" y="104" width="74" height="80" />
+          <rect class="cizgi-ana" x="230" y="68" width="84" height="116" />
+          <line class="cizgi-vurgu" x1="230" y1="68" x2="314" y2="68" />
+          <rect class="cizgi-detay" x="248" y="88" width="18" height="20" />
+          <rect class="cizgi-detay" x="278" y="88" width="18" height="20" />
+          <rect class="cizgi-detay" x="248" y="122" width="18" height="20" />
+          <rect class="cizgi-detay" x="278" y="122" width="18" height="20" />
+        </g>
+
+        <!-- Yayınlar & Makaleler: Açık mimari kitap / pafta yaprağı -->
+        <g class="sayfa-cizim-grup" data-sayfa="yayinlar">
+          <line class="cizgi-zemin" x1="46" y1="176" x2="334" y2="176" />
+          <path class="cizgi-dolgu" d="M190,56 C150,48 106,54 74,66 L74,172 C106,160 150,154 190,162 Z" />
+          <path class="cizgi-ana" d="M190,56 C230,48 274,54 306,66 L306,172 C274,160 230,154 190,162 Z" />
+          <line class="cizgi-vurgu" x1="190" y1="56" x2="190" y2="162" />
+          <line class="cizgi-detay" x1="96" y1="88" x2="166" y2="82" />
+          <line class="cizgi-detay" x1="96" y1="112" x2="166" y2="106" />
+          <line class="cizgi-detay" x1="214" y1="82" x2="284" y2="88" />
+          <line class="cizgi-detay" x1="214" y1="106" x2="284" y2="112" />
+        </g>
+
+        <!-- Deri Atölyesi: El çantası / atölye form silüeti -->
+        <g class="sayfa-cizim-grup" data-sayfa="deri-atolyesi">
+          <line class="cizgi-zemin" x1="48" y1="184" x2="332" y2="184" />
+          <path class="cizgi-vurgu" d="M150,86 L150,62 C150,50 230,50 230,62 L230,86" />
+          <rect class="cizgi-dolgu" x="108" y="86" width="164" height="98" rx="4" />
+          <line class="cizgi-ana" x1="108" y1="118" x2="272" y2="118" />
+          <rect class="cizgi-detay" x="178" y="108" width="24" height="20" />
+        </g>
+
+        <!-- İletişim: Konum pini ve mimari yapı karesi -->
+        <g class="sayfa-cizim-grup" data-sayfa="iletisim">
+          <line class="cizgi-zemin" x1="36" y1="184" x2="344" y2="184" />
+          <rect class="cizgi-ana" x="78" y="122" width="84" height="62" />
+          <rect class="cizgi-ana" x="218" y="110" width="84" height="74" />
+          <path class="cizgi-vurgu" d="M190,156 C190,156 154,116 154,86 C154,66 170,50 190,50 C210,50 226,66 226,86 C226,116 190,156 190,156 Z" />
+          <circle class="cizgi-detay" cx="190" cy="86" r="11" />
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <!-- ÖZEL EKLENEN BÖLÜM: Navbar Linklerine Tıklayınca Çalışan Geçiş Sahnesi -->
+  <div id="sayfaGecisKatmani" class="sayfa-gecis-katmani" aria-hidden="true">
+    <div class="mimari-cizim-kutu">
+      <svg id="gecisSvgSahne" viewBox="0 0 380 220" role="presentation">
+        <g class="sayfa-cizim-grup" data-sayfa="index">
+          <line class="cizgi-zemin" x1="28" y1="184" x2="352" y2="184" />
+          <polygon class="cizgi-vurgu" points="74,84 128,44 182,84" />
+          <rect class="cizgi-dolgu" x="84" y="84" width="88" height="100" />
+          <rect class="cizgi-detay" x="100" y="102" width="18" height="22" />
+          <rect class="cizgi-detay" x="138" y="102" width="18" height="22" />
+          <rect class="cizgi-detay" x="100" y="138" width="18" height="22" />
+          <rect class="cizgi-detay" x="138" y="138" width="18" height="22" />
+          <rect class="cizgi-ana" x="172" y="114" width="116" height="70" />
+          <rect class="cizgi-detay" x="196" y="132" width="24" height="22" />
+          <rect class="cizgi-detay" x="236" y="132" width="24" height="22" />
+        </g>
+        <g class="sayfa-cizim-grup" data-sayfa="akademik">
+          <line class="cizgi-zemin" x1="32" y1="184" x2="348" y2="184" />
+          <rect class="cizgi-ana" x="62" y="136" width="66" height="48" />
+          <rect class="cizgi-dolgu" x="142" y="104" width="74" height="80" />
+          <rect class="cizgi-ana" x="230" y="68" width="84" height="116" />
+          <line class="cizgi-vurgu" x1="230" y1="68" x2="314" y2="68" />
+          <rect class="cizgi-detay" x="248" y="88" width="18" height="20" />
+          <rect class="cizgi-detay" x="278" y="88" width="18" height="20" />
+          <rect class="cizgi-detay" x="248" y="122" width="18" height="20" />
+          <rect class="cizgi-detay" x="278" y="122" width="18" height="20" />
+        </g>
+        <g class="sayfa-cizim-grup" data-sayfa="yayinlar">
+          <line class="cizgi-zemin" x1="46" y1="176" x2="334" y2="176" />
+          <path class="cizgi-dolgu" d="M190,56 C150,48 106,54 74,66 L74,172 C106,160 150,154 190,162 Z" />
+          <path class="cizgi-ana" d="M190,56 C230,48 274,54 306,66 L306,172 C274,160 230,154 190,162 Z" />
+          <line class="cizgi-vurgu" x1="190" y1="56" x2="190" y2="162" />
+          <line class="cizgi-detay" x1="96" y1="88" x2="166" y2="82" />
+          <line class="cizgi-detay" x1="96" y1="112" x2="166" y2="106" />
+          <line class="cizgi-detay" x1="214" y1="82" x2="284" y2="88" />
+          <line class="cizgi-detay" x1="214" y1="106" x2="284" y2="112" />
+        </g>
+        <g class="sayfa-cizim-grup" data-sayfa="deri-atolyesi">
+          <line class="cizgi-zemin" x1="48" y1="184" x2="332" y2="184" />
+          <path class="cizgi-vurgu" d="M150,86 L150,62 C150,50 230,50 230,62 L230,86" />
+          <rect class="cizgi-dolgu" x="108" y="86" width="164" height="98" rx="4" />
+          <line class="cizgi-ana" x1="108" y1="118" x2="272" y2="118" />
+          <rect class="cizgi-detay" x="178" y="108" width="24" height="20" />
+        </g>
+        <g class="sayfa-cizim-grup" data-sayfa="iletisim">
+          <line class="cizgi-zemin" x1="36" y1="184" x2="344" y2="184" />
+          <rect class="cizgi-ana" x="78" y="122" width="84" height="62" />
+          <rect class="cizgi-ana" x="218" y="110" width="84" height="74" />
+          <path class="cizgi-vurgu" d="M190,156 C190,156 154,116 154,86 C154,66 170,50 190,50 C210,50 226,66 226,86 C226,116 190,156 190,156 Z" />
+          <circle class="cizgi-detay" cx="190" cy="86" r="11" />
+        </g>
+      </svg>
+    </div>
+  </div>
   <!-- ========================================================================
        ZENBLOG ŞABLONUNDAN UYARLANAN: Üst Kurumsal Bilgi Şeridi
        ======================================================================== -->
@@ -444,6 +562,14 @@
       </div>
     </div>
   </footer>
+
+ <!-- ÖZEL EKLENEN BÖLÜM: Yukarı Çık Butonu -->
+  <button type="button" id="yukariCikBtn" class="yukari-cik-btn" aria-label="Sayfanın en üstüne çık">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <!-- Bootstrap 5 JS Bundle ve Ortak Site Davranışı -->
+  <script src="assets/js/site.js"></script>
 
   <!-- Bootstrap 5 JS Bundle -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
