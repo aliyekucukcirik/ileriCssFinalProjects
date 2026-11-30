@@ -635,3 +635,33 @@
     });
   }
 })();
+/* ==========================================================================
+   DERİ ATÖLYESİ VİTRİN MODALI: ESER DETAYLARINI OTOMATİK YÜKLEME
+   ========================================================================== */
+(function () {
+  var atolyeModal = document.getElementById("atolyeDetayModal");
+  if (!atolyeModal) return;
+
+  atolyeModal.addEventListener("show.bs.modal", function (olay) {
+    var tetik = olay.relatedTarget;
+    if (!tetik) return;
+
+    var kod = tetik.getAttribute("data-eser-kod") || "";
+    var baslik = tetik.getAttribute("data-eser-baslik") || "";
+    var gorsel = tetik.getAttribute("data-eser-gorsel") || "";
+    var aciklama = tetik.getAttribute("data-eser-aciklama") || "";
+
+    var kodEl = document.getElementById("atolyeModalKod");
+    var baslikEl = document.getElementById("atolyeModalBaslik");
+    var gorselEl = document.getElementById("atolyeModalGorsel");
+    var aciklamaEl = document.getElementById("atolyeModalAciklama");
+
+    if (kodEl) kodEl.textContent = kod;
+    if (baslikEl) baslikEl.textContent = baslik;
+    if (gorselEl) {
+      gorselEl.src = gorsel;
+      gorselEl.alt = baslik;
+    }
+    if (aciklamaEl) aciklamaEl.textContent = aciklama;
+  });
+})();
