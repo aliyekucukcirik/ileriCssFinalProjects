@@ -250,6 +250,7 @@
       return "BAĞLANTIYI AÇ";
     }
 
+    if (hedef.tagName === "SELECT") return "TARİH SIRALA";
     if (hedef.tagName === "BUTTON") return "SEÇ";
     return "İNCELE";
   }
@@ -281,7 +282,7 @@
 
   document.addEventListener("mouseover", function (e) {
     var hedef = e.target.closest(
-      "[data-imlec-etiket], a, button, label, .vitrin-karti, .mimari-tunel-karti, .kronoloji-ogesi, .arastirma-pafta-karti"
+      "[data-imlec-etiket], a, button, select, label, .vitrin-karti, .mimari-tunel-karti, .kronoloji-ogesi, .arastirma-pafta-karti"
     );
     if (hedef) {
       document.body.classList.add("mimari-imlec-etkilesim");
@@ -464,11 +465,13 @@
   });
 })();
 /* ==========================================================================
-   YAYINLAR SAYFASI: TÜR FİLTRESİ, ÖZET ÇEKMECESİ VE APA 7 KAYNAKÇA KOPYALAMA
+   YAYINLAR SAYFASI: TÜR FİLTRESİ, TARİH SIRALAMA, ÖZET ÇEKMECESİ VE KAYNAKÇA KOPYALAMA
    ========================================================================== */
 (function () {
   var yayinFiltreButonlari = document.querySelectorAll(".yayin-filtre-btn");
   var yayinKartlari = document.querySelectorAll(".yayin-pafta-karti");
+  var tarihSecici = document.getElementById("yayinTarihSirala");
+  var listeAlani = document.getElementById("yayinListesiAlani");
 
   if (yayinFiltreButonlari.length > 0 && yayinKartlari.length > 0) {
     yayinFiltreButonlari.forEach(function (btn) {
@@ -488,6 +491,31 @@
             kart.classList.add("yayin-gizli");
           }
         });
+      });
+    });
+  }
+
+  /* Tarihe Göre Sıralama (Yeniden Eskiye / Eskiden Yeniye) */
+  if (tarihSecici && listeAlani) {
+    tarihSecici.addEventListener("change", function () {
+      var kartlar = Array.prototype.slice.call(listeAlani.querySelectorAll(".yayin-pafta-karti"));
+      var yon = this.value;
+
+      kartlar.sort(function (a, b) {
+        var yilA = parseInt(a.getAttribute("data-yayin-yil"), 10) || 0;
+        var yilB = parseInt(b.getAttribute("data-yayin-yil"), 10) || 0;
+        return yon === "eski-yeni" ? yilA - yilB : yilB - yilA;
+      });
+
+      kartlar.forEach(function (kart, index) {
+        var siraNo = (index + 1 < 10 ? "0" : "") + (index + 1);
+        var filigran = kart.querySelector(".pafta-filigran-no");
+        var paftaKod = kart.querySelector(".yayin-pafta-kod");
+
+        if (filigran) filigran.textContent = siraNo;
+        if (paftaKod) paftaKod.textContent = "ESER KODU // YYN-" + siraNo;
+
+        listeAlani.appendChild(kart);
       });
     });
   }
