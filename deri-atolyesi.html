@@ -152,7 +152,7 @@
     </div>
   </div>
 
-  <!-- Mimari Pafta Antetli ve Ölçek Cetvelli Navbar -->
+  <!-- Mimari Pafta Antetli ve Açılır Menülü Navbar -->
   <header class="sticky-top">
     <nav class="navbar navbar-expand-lg mimari-navbar" aria-label="Ana Gezinme Menüsü">
       <div class="container">
@@ -174,33 +174,54 @@
                 <span class="nav-etiket">Ana Sayfa</span>
               </a>
             </li>
-            <li class="nav-item">
-              <a class="nav-link" href="akademik.html">
-                <span class="nav-pafta-no">02 // AKADEMİ İÇİ</span>
-                <span class="nav-etiket">Kronolojik Geçmiş</span>
+
+            <!-- Akademik İçi Açılır Menü -->
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="akademikIciDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <span class="nav-pafta-no">02</span>
+                <span class="nav-etiket">Akademik İçi <i class="bi bi-chevron-down small ms-1" aria-hidden="true"></i></span>
               </a>
+              <ul class="dropdown-menu shadow-sm border-0" aria-labelledby="akademikIciDropdown">
+                <li>
+                  <a class="dropdown-item d-flex align-items-center gap-2" href="akademik.html">
+                    <i class="bi bi-calendar3 small"></i>
+                    <span>Kronolojik Geçmiş</span>
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item d-flex align-items-center gap-2" href="yayinlar.html">
+                    <i class="bi bi-journal-text small"></i>
+                    <span>Yayınlar &amp; Makaleler</span>
+                  </a>
+                </li>
+              </ul>
             </li>
-            <li class="nav-item">
-              <a class="nav-link" href="yayinlar.html">
-                <span class="nav-pafta-no">03 // AKADEMİ İÇİ</span>
-                <span class="nav-etiket">Yayınlar &amp; Makaleler</span>
+
+            <!-- Akademi Dışı Açılır Menü -->
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle active" href="#" id="akademiDisiDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <span class="nav-pafta-no">03</span>
+                <span class="nav-etiket">Akademi Dışı <i class="bi bi-chevron-down small ms-1" aria-hidden="true"></i></span>
               </a>
+              <ul class="dropdown-menu shadow-sm border-0" aria-labelledby="akademiDisiDropdown">
+                <li>
+                  <a class="dropdown-item d-flex align-items-center gap-2 active" aria-current="page" href="deri-atolyesi.html">
+                    <i class="bi bi-scissors small"></i>
+                    <span>Deri Atölyesi</span>
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item d-flex align-items-center gap-2" href="kose-yazilari.html">
+                    <i class="bi bi-newspaper small"></i>
+                    <span>Köşe Yazıları</span>
+                  </a>
+                </li>
+              </ul>
             </li>
-            <li class="nav-item">
-              <a class="nav-link" href="deri-atolyesi.html">
-                <span class="nav-pafta-no">04 // AKADEMİ DIŞI</span>
-                <span class="nav-etiket">Deri Atölyesi</span>
-              </a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="kose-yazilari.html">
-                <span class="nav-pafta-no">05 // AKADEMİ DIŞI</span>
-                <span class="nav-etiket">Köşe Yazıları</span>
-              </a>
-            </li>
+
             <li class="nav-item">
               <a class="nav-link" href="iletisim.html">
-                <span class="nav-pafta-no">06</span>
+                <span class="nav-pafta-no">04</span>
                 <span class="nav-etiket">İletişim</span>
               </a>
             </li>
@@ -217,7 +238,7 @@
       <div class="container py-lg-3 position-relative">
         <div class="row g-4 align-items-center">
           <div class="col-lg-8">
-            <span class="bolum-ust-etiket">Pafta 04 &bull; pelinmim design &bull; %100 Hakiki Deri &amp; El Dikişi</span>
+            <span class="bolum-ust-etiket">Pafta 03 &bull; pelinmim design &bull; %100 Hakiki Deri &amp; El Dikişi</span>
             <h1 class="display-4 mb-3">Mimari Disiplinle Şekillenen El İşçiliği Deri Tasarımları</h1>
             <p class="lead mb-0 yayin-alt-metin">
               Mimarlık pratiğindeki oran, strüktür, kesit ve detay duyarlılığının doğal deri zanaatıyla buluştuğu <strong>pelinmim design</strong> atölye seçkisi; eskiz rulo kalemliklerden vidalı anı defterlerine, el dikişli cüzdanlardan kişisel fotoğraf albümlerine uzanan zamansız üretimleri bir araya getirmektedir.
@@ -243,7 +264,7 @@
         <div class="mimari-kot-cetveli mt-4 pt-3 d-none d-md-flex justify-content-between align-items-center" aria-hidden="true">
           <span>MALZEME // %100 VAKETA &amp; SÜET DERİ</span>
           <span>TEKNİK // SARAÇ EL DİKİŞİ &amp; PİRİNÇ PERÇİN</span>
-          <span>KOLEKSİYON // 12 ÖZGÜN ATÖLYE PARÇASI</span>
+          <span>KOLEKSİYON // 6 ÖZGÜN ATÖLYE PARÇASI</span>
           <span>ÖZEL PROJE // ANILAR KUTUSU &amp; DEFTERİ</span>
         </div>
       </div>
@@ -261,13 +282,13 @@
         <!-- Filtre Kontrol Şeridi -->
         <div class="filtre-cubugu d-flex flex-wrap align-items-center justify-content-between gap-3 mb-4 pb-3 border-bottom yayin-ust-ayirici">
           <div>
-            <span class="small text-uppercase fw-bold d-block yayin-vurgu-renk">ATÖLYE KOLEKSİYONU (12 ESER)</span>
+            <span class="small text-uppercase fw-bold d-block yayin-vurgu-renk">ATÖLYE KOLEKSİYONU (6 ESER)</span>
             <span class="small yayin-alt-metin">Kategori seçerek çizim aksesuarlarını, defter/albüm tasarımlarını veya cüzdan &amp; atölye üretimlerini süzebilirsiniz.</span>
           </div>
 
           <div class="d-flex flex-wrap gap-2">
             <label for="filtre-tumu" class="filtre-etiket" data-imlec-etiket="TÜM VİTRİN">
-              <i class="bi bi-grid-3x3-gap"></i>Tümü (12)
+              <i class="bi bi-grid-3x3-gap"></i>Tümü (6)
             </label>
             <label for="filtre-cizim" class="filtre-etiket" data-imlec-etiket="ÇİZİM & DEFTER">
               <i class="bi bi-journal-richtext"></i>Defter, Albüm &amp; Kalemlik
@@ -281,183 +302,21 @@
           </div>
         </div>
 
-        <!-- 12 PARÇALIK BÜTÜNLEŞİK ATÖLYE VİTRİN IZGARASI (assets/img/deri-atolyesi/) -->
+        <!-- 6 PARÇALIK PELİNMİM DESIGN ATÖLYE VİTRİN IZGARASI -->
         <div class="row g-4 vitrin-izgara-alani">
 
-          <!-- 01: deri-defter-portfolyo.jpg -->
-          <div class="col-md-6 col-lg-4 vitrin-oge" data-kategori="cizim">
-            <article class="vitrin-karti h-100 d-flex flex-column" data-imlec-etiket="ESERİ İNCELE">
-              <div class="position-relative vitrin-gorsel-kapsayici">
-                <img src="assets/img/deri-atolyesi/deri-defter-portfolyo.jpg" alt="El dikişli mimari eskiz defteri ve portfolyo kılıfı">
-                <div class="vitrin-perde">
-                  <span class="small text-uppercase fw-bold mb-1" style="color: var(--hardal-sarisi);">PAFTA // DERİ-01</span>
-                  <h3 class="h4 text-white mb-1">Mimari Eskiz Defteri &amp; Portfolyo</h3>
-                  <p class="small mb-2 opacity-90">A5 sert kapak eskiz defterleri ve sunum paftaları için mumlu ip el dikişli koruyucu deri portfolyo.</p>
-                  <button type="button" class="btn btn-sm btn-light align-self-start rounded-0 vitrin-incele-tetik"
-                          data-bs-toggle="modal" data-bs-target="#atolyeDetayModal"
-                          data-eser-kod="DERİ-01 // ÇİZİM & DEFTER"
-                          data-eser-baslik="Mimari Eskiz Defteri & Portfolyo"
-                          data-eser-gorsel="assets/img/deri-atolyesi/deri-defter-portfolyo.jpg"
-                          data-eser-aciklama="Saha eskizleri ve stüdyo notları için tasarlanan vaketa deri portfolyo kılıf; kalem yuvası ve geleneksel saraç el dikişiyle uzun ömürlü kullanım sunar.">
-                    Detaylı İncele <i class="bi bi-arrows-fullscreen ms-1"></i>
-                  </button>
-                </div>
-              </div>
-              <div class="vitrin-alt-bilgi mt-auto">
-                <span class="small text-uppercase fw-bold d-block yayin-vurgu-renk">01 // Çizim &amp; Defter</span>
-                <h3 class="h5 mb-1">Mimari Eskiz Defteri &amp; Portfolyo</h3>
-                <p class="small mb-0 yayin-alt-metin">Vaketa deri, mumlu keten ip el dikişi</p>
-              </div>
-            </article>
-          </div>
-
-          <!-- 02: deri-mimari-rulo.jpg -->
-          <div class="col-md-6 col-lg-4 vitrin-oge" data-kategori="cizim">
-            <article class="vitrin-karti h-100 d-flex flex-column" data-imlec-etiket="ESERİ İNCELE">
-              <div class="position-relative vitrin-gorsel-kapsayici">
-                <img src="assets/img/deri-atolyesi/deri-mimari-rulo.jpg" alt="Mimari çizim ve proje pafta rulosu">
-                <div class="vitrin-perde">
-                  <span class="small text-uppercase fw-bold mb-1" style="color: var(--hardal-sarisi);">PAFTA // DERİ-02</span>
-                  <h3 class="h4 text-white mb-1">Mimari Pafta &amp; Çizim Rulosu</h3>
-                  <p class="small mb-2 opacity-90">Büyük ölçekli mimari çizim paftalarını ve eskiz rulolarını güvenle taşımak için omuz askılı deri rulo.</p>
-                  <button type="button" class="btn btn-sm btn-light align-self-start rounded-0 vitrin-incele-tetik"
-                          data-bs-toggle="modal" data-bs-target="#atolyeDetayModal"
-                          data-eser-kod="DERİ-02 // ÇİZİM & DEFTER"
-                          data-eser-baslik="Mimari Pafta & Çizim Rulosu"
-                          data-eser-gorsel="assets/img/deri-atolyesi/deri-mimari-rulo.jpg"
-                          data-eser-aciklama="Jüri sunumları ve şantiye ziyaretlerinde mimari proje paftalarını kırışmadan koruyan silindirik formlu hakiki deri çizim rulosu.">
-                    Detaylı İncele <i class="bi bi-arrows-fullscreen ms-1"></i>
-                  </button>
-                </div>
-              </div>
-              <div class="vitrin-alt-bilgi mt-auto">
-                <span class="small text-uppercase fw-bold d-block yayin-vurgu-renk">02 // Çizim &amp; Defter</span>
-                <h3 class="h5 mb-1">Mimari Pafta &amp; Çizim Rulosu</h3>
-                <p class="small mb-0 yayin-alt-metin">Doğal bitkisel tabaklanmış silindirik deri</p>
-              </div>
-            </article>
-          </div>
-
-          <!-- 03: deri-mimari-canta.jpg -->
-          <div class="col-md-6 col-lg-4 vitrin-oge" data-kategori="masa">
-            <article class="vitrin-karti h-100 d-flex flex-column" data-imlec-etiket="ESERİ İNCELE">
-              <div class="position-relative vitrin-gorsel-kapsayici">
-                <img src="assets/img/deri-atolyesi/deri-mimari-canta.jpg" alt="Mimari kesitli el yapımı deri çanta">
-                <div class="vitrin-perde">
-                  <span class="small text-uppercase fw-bold mb-1" style="color: var(--hardal-sarisi);">PAFTA // DERİ-03</span>
-                  <h3 class="h4 text-white mb-1">Mimari Strüktürlü El Çantası</h3>
-                  <p class="small mb-2 opacity-90">Geometrik kesim hatları ve sağlam gövde yapısıyla günlük kullanım ve belge taşıma çantası.</p>
-                  <button type="button" class="btn btn-sm btn-light align-self-start rounded-0 vitrin-incele-tetik"
-                          data-bs-toggle="modal" data-bs-target="#atolyeDetayModal"
-                          data-eser-kod="DERİ-03 // MASA & TAŞIMA"
-                          data-eser-baslik="Mimari Strüktürlü El Çantası"
-                          data-eser-gorsel="assets/img/deri-atolyesi/deri-mimari-canta.jpg"
-                          data-eser-aciklama="Mimari kütle oranlarından esinlenerek tasarlanan, formunu koruyan kalın vaketa deriden el dikişi ve pirinç aksesuarlarla üretilmiş tasarım çanta.">
-                    Detaylı İncele <i class="bi bi-arrows-fullscreen ms-1"></i>
-                  </button>
-                </div>
-              </div>
-              <div class="vitrin-alt-bilgi mt-auto">
-                <span class="small text-uppercase fw-bold d-block yayin-vurgu-renk">03 // Masa &amp; Taşıma</span>
-                <h3 class="h5 mb-1">Mimari Strüktürlü El Çantası</h3>
-                <p class="small mb-0 yayin-alt-metin">Geometrik strüktür, antik pirinç toka</p>
-              </div>
-            </article>
-          </div>
-
-          <!-- 04: deri-kalemlik-ayrac.jpg -->
-          <div class="col-md-6 col-lg-4 vitrin-oge" data-kategori="masa">
-            <article class="vitrin-karti h-100 d-flex flex-column" data-imlec-etiket="ESERİ İNCELE">
-              <div class="position-relative vitrin-gorsel-kapsayici">
-                <img src="assets/img/deri-atolyesi/deri-kalemlik-ayrac.jpg" alt="El yapımı deri kalemlik ve kitap ayracı">
-                <div class="vitrin-perde">
-                  <span class="small text-uppercase fw-bold mb-1" style="color: var(--hardal-sarisi);">PAFTA // DERİ-04</span>
-                  <h3 class="h4 text-white mb-1">Deri Kalemlik &amp; Kitap Ayracı Seti</h3>
-                  <p class="small mb-2 opacity-90">Minimalist dikiş çizgileri ve perdahlanmış kenar bitişleriyle çalışma masası aksesuarları.</p>
-                  <button type="button" class="btn btn-sm btn-light align-self-start rounded-0 vitrin-incele-tetik"
-                          data-bs-toggle="modal" data-bs-target="#atolyeDetayModal"
-                          data-eser-kod="DERİ-04 // MASA OBJELERİ"
-                          data-eser-baslik="Deri Kalemlik & Kitap Ayracı Seti"
-                          data-eser-gorsel="assets/img/deri-atolyesi/deri-kalemlik-ayrac.jpg"
-                          data-eser-aciklama="Kenarları balmumu ile perdahlanmış ince kesitli derilerden üretilen kalem kılıfı ve mimarlık kitapları için köşe ayracı seti.">
-                    Detaylı İncele <i class="bi bi-arrows-fullscreen ms-1"></i>
-                  </button>
-                </div>
-              </div>
-              <div class="vitrin-alt-bilgi mt-auto">
-                <span class="small text-uppercase fw-bold d-block yayin-vurgu-renk">04 // Masa Objeleri</span>
-                <h3 class="h5 mb-1">Deri Kalemlik &amp; Kitap Ayracı Seti</h3>
-                <p class="small mb-0 yayin-alt-metin">Balmumu kenar perdahlı ince vaketa</p>
-              </div>
-            </article>
-          </div>
-
-          <!-- 05: deri-atolye-tezgah.jpg -->
-          <div class="col-md-6 col-lg-4 vitrin-oge" data-kategori="atolye">
-            <article class="vitrin-karti h-100 d-flex flex-column" data-imlec-etiket="ESERİ İNCELE">
-              <div class="position-relative vitrin-gorsel-kapsayici">
-                <img src="assets/img/deri-atolyesi/deri-atolye-tezgah.jpg" alt="Deri atölyesi el aletleri ve kalıp kesimi">
-                <div class="vitrin-perde">
-                  <span class="small text-uppercase fw-bold mb-1" style="color: var(--hardal-sarisi);">PAFTA // DERİ-05</span>
-                  <h3 class="h4 text-white mb-1">Kalıp Çıkarma &amp; Kesim Tezgâhı</h3>
-                  <p class="small mb-2 opacity-90">Mimari çizim ölçeğinde hazırlanan şablonların deri üzerine aktarımı ve kesim süreci.</p>
-                  <button type="button" class="btn btn-sm btn-light align-self-start rounded-0 vitrin-incele-tetik"
-                          data-bs-toggle="modal" data-bs-target="#atolyeDetayModal"
-                          data-eser-kod="DERİ-05 // ATÖLYE SÜRECİ"
-                          data-eser-baslik="Kalıp Çıkarma & Kesim Tezgâhı"
-                          data-eser-gorsel="assets/img/deri-atolyesi/deri-atolye-tezgah.jpg"
-                          data-eser-aciklama="Her ürün tasarımında önce milimetrik şablonlar hazırlanır; deri lif yönü kontrol edilerek falçata, dikiş çatalları ve şimşir perdah aletleriyle elde şekillendirilir.">
-                    Detaylı İncele <i class="bi bi-arrows-fullscreen ms-1"></i>
-                  </button>
-                </div>
-              </div>
-              <div class="vitrin-alt-bilgi mt-auto">
-                <span class="small text-uppercase fw-bold d-block yayin-vurgu-renk">05 // Atölye Süreci</span>
-                <h3 class="h5 mb-1">Kalıp Çıkarma &amp; Kesim Tezgâhı</h3>
-                <p class="small mb-0 yayin-alt-metin">Geleneksel deri el aletleri ve kalıp eskizleri</p>
-              </div>
-            </article>
-          </div>
-
-          <!-- 06: deri-aksesuar-detay.jpg -->
-          <div class="col-md-6 col-lg-4 vitrin-oge" data-kategori="atolye">
-            <article class="vitrin-karti h-100 d-flex flex-column" data-imlec-etiket="ESERİ İNCELE">
-              <div class="position-relative vitrin-gorsel-kapsayici">
-                <img src="assets/img/deri-atolyesi/deri-aksesuar-detay.jpg" alt="Saraç dikişi ve deri yüzey dokusu detayı">
-                <div class="vitrin-perde">
-                  <span class="small text-uppercase fw-bold mb-1" style="color: var(--hardal-sarisi);">PAFTA // DERİ-06</span>
-                  <h3 class="h4 text-white mb-1">Saraç Dikişi &amp; Aksesuar Detayı</h3>
-                  <p class="small mb-2 opacity-90">Çift iğne tekniğiyle atılan kopmaz dikiş sırası ve doğal derinin zamanla kazandığı patina.</p>
-                  <button type="button" class="btn btn-sm btn-light align-self-start rounded-0 vitrin-incele-tetik"
-                          data-bs-toggle="modal" data-bs-target="#atolyeDetayModal"
-                          data-eser-kod="DERİ-06 // ATÖLYE SÜRECİ"
-                          data-eser-baslik="Saraç Dikişi & Aksesuar Detayı"
-                          data-eser-gorsel="assets/img/deri-atolyesi/deri-aksesuar-detay.jpg"
-                          data-eser-aciklama="Makine dikişinden farklı olarak her ilmeğin çift iğne ile ayrı ayrı kilitlendiği saraç dikişi tekniği; derinin doğal dokusunu yapısal bir çizgiye dönüştürür.">
-                    Detaylı İncele <i class="bi bi-arrows-fullscreen ms-1"></i>
-                  </button>
-                </div>
-              </div>
-              <div class="vitrin-alt-bilgi mt-auto">
-                <span class="small text-uppercase fw-bold d-block yayin-vurgu-renk">06 // Atölye Süreci</span>
-                <h3 class="h5 mb-1">Saraç Dikişi &amp; Aksesuar Detayı</h3>
-                <p class="small mb-0 yayin-alt-metin">Çift iğneli saraç dikişi ve doğal patina</p>
-              </div>
-            </article>
-          </div>
-
-          <!-- 07: pelinmim-rulo-kalemlik.jpg -->
+          <!-- 01: pelinmim-rulo-kalemlik.jpg -->
           <div class="col-md-6 col-lg-4 vitrin-oge" data-kategori="cizim">
             <article class="vitrin-karti h-100 d-flex flex-column" data-imlec-etiket="RULO KALEMLİĞİ İNCELE">
               <div class="position-relative vitrin-gorsel-kapsayici">
                 <img src="assets/img/deri-atolyesi/pelinmim-rulo-kalemlik.jpg" alt="pelinmim design el yapımı deri rulo kalemlik">
                 <div class="vitrin-perde">
-                  <span class="small text-uppercase fw-bold mb-1" style="color: var(--hardal-sarisi);">PAFTA // PELİNMİM-07</span>
+                  <span class="small text-uppercase fw-bold mb-1" style="color: var(--hardal-sarisi);">PAFTA // PELİNMİM-01</span>
                   <h3 class="h4 text-white mb-1">Bağcıklı Deri Rulo Kalemlik</h3>
                   <p class="small mb-2 opacity-90">“Rulo kalemlik...” — Kendi deri şeridiyle sarılıp bağlanan, kabartma pelinmim design mühürlü kalemlik.</p>
                   <button type="button" class="btn btn-sm btn-light align-self-start rounded-0 vitrin-incele-tetik"
                           data-bs-toggle="modal" data-bs-target="#atolyeDetayModal"
-                          data-eser-kod="PELİNMİM-07 // ÇİZİM & KALEMLİK"
+                          data-eser-kod="PELİNMİM-01 // ÇİZİM & KALEMLİK"
                           data-eser-baslik="Bağcıklı Deri Rulo Kalemlik (@pelin.mim)"
                           data-eser-gorsel="assets/img/deri-atolyesi/pelinmim-rulo-kalemlik.jpg"
                           data-eser-aciklama="Taba tonlarında yumuşak dokulu hakiki deriden elde kesilen, gövdesinden geçen deri bağcıkla rulo halinde sabitlenen ve üzerinde pelinmim design soğuk damgası bulunan özgün kalemlik.">
@@ -466,25 +325,25 @@
                 </div>
               </div>
               <div class="vitrin-alt-bilgi mt-auto">
-                <span class="small text-uppercase fw-bold d-block yayin-vurgu-renk">07 // @pelin.mim Seçkisi</span>
+                <span class="small text-uppercase fw-bold d-block yayin-vurgu-renk">01 // @pelin.mim Seçkisi</span>
                 <h3 class="h5 mb-1">Bağcıklı Deri Rulo Kalemlik</h3>
                 <p class="small mb-0 yayin-alt-metin">Deri bağcıklı rulo form, pelinmim design mühürlü</p>
               </div>
             </article>
           </div>
 
-          <!-- 08: pelinmim-turuncu-album.jpg -->
+          <!-- 02: pelinmim-turuncu-album.jpg -->
           <div class="col-md-6 col-lg-4 vitrin-oge" data-kategori="cizim">
             <article class="vitrin-karti h-100 d-flex flex-column" data-imlec-etiket="FOTOĞRAF ALBÜMÜNÜ İNCELE">
               <div class="position-relative vitrin-gorsel-kapsayici">
                 <img src="assets/img/deri-atolyesi/pelinmim-turuncu-album.jpg" alt="pelinmim design kiremit turuncu deri fotoğraf albümleri">
                 <div class="vitrin-perde">
-                  <span class="small text-uppercase fw-bold mb-1" style="color: var(--hardal-sarisi);">PAFTA // PELİNMİM-08</span>
+                  <span class="small text-uppercase fw-bold mb-1" style="color: var(--hardal-sarisi);">PAFTA // PELİNMİM-02</span>
                   <h3 class="h4 text-white mb-1">Kemerli Deri Fotoğraf Albümleri</h3>
                   <p class="small mb-2 opacity-90">“Özel anlar, özel albümlerde saklanmalı...” — Perçinli deri kemer kilitli ve damgalı albüm serisi.</p>
                   <button type="button" class="btn btn-sm btn-light align-self-start rounded-0 vitrin-incele-tetik"
                           data-bs-toggle="modal" data-bs-target="#atolyeDetayModal"
-                          data-eser-kod="PELİNMİM-08 // ALBÜM & DEFTER"
+                          data-eser-kod="PELİNMİM-02 // ALBÜM & DEFTER"
                           data-eser-baslik="Kemerli Deri Fotoğraf Albümleri (@pelin.mim)"
                           data-eser-gorsel="assets/img/deri-atolyesi/pelinmim-turuncu-album.jpg"
                           data-eser-aciklama="Sıcak kiremit-turuncu doğal damarlı deriden üretilen, antik perçinlerle sabitlenmiş deri kuşak kapağına ve pelinmim design imzasına sahip kişisel fotoğraf albümleri.">
@@ -493,25 +352,25 @@
                 </div>
               </div>
               <div class="vitrin-alt-bilgi mt-auto">
-                <span class="small text-uppercase fw-bold d-block yayin-vurgu-renk">08 // @pelin.mim Seçkisi</span>
+                <span class="small text-uppercase fw-bold d-block yayin-vurgu-renk">02 // @pelin.mim Seçkisi</span>
                 <h3 class="h5 mb-1">Kemerli Deri Fotoğraf Albümleri</h3>
                 <p class="small mb-0 yayin-alt-metin">Kiremit-turuncu doğal damarlı deri, perçinli kuşak</p>
               </div>
             </article>
           </div>
 
-          <!-- 09: pelinmim-yesil-ani-defteri.jpg -->
+          <!-- 03: pelinmim-yesil-ani-defteri.jpg -->
           <div class="col-md-6 col-lg-4 vitrin-oge" data-kategori="cizim">
             <article class="vitrin-karti h-100 d-flex flex-column" data-imlec-etiket="ANI DEFTERİNİ İNCELE">
               <div class="position-relative vitrin-gorsel-kapsayici">
                 <img src="assets/img/deri-atolyesi/pelinmim-yesil-ani-defteri.jpg" alt="pelinmim design zümrüt yeşili süet deri anı defteri">
                 <div class="vitrin-perde">
-                  <span class="small text-uppercase fw-bold mb-1" style="color: var(--hardal-sarisi);">PAFTA // PELİNMİM-09</span>
+                  <span class="small text-uppercase fw-bold mb-1" style="color: var(--hardal-sarisi);">PAFTA // PELİNMİM-03</span>
                   <h3 class="h4 text-white mb-1">Zümrüt Süet Kemerli Anı Defteri</h3>
                   <p class="small mb-2 opacity-90">“Anılarınız dağınık şekilde orada burada şurada ise, toplayın bu anı defterine...” — Vidalı sırt sistemli tasarım.</p>
                   <button type="button" class="btn btn-sm btn-light align-self-start rounded-0 vitrin-incele-tetik"
                           data-bs-toggle="modal" data-bs-target="#atolyeDetayModal"
-                          data-eser-kod="PELİNMİM-09 // ANI DEFTERİ"
+                          data-eser-kod="PELİNMİM-03 // ANI DEFTERİ"
                           data-eser-baslik="Zümrüt Süet Kemerli Anı Defteri (@pelin.mim)"
                           data-eser-gorsel="assets/img/deri-atolyesi/pelinmim-yesil-ani-defteri.jpg"
                           data-eser-aciklama="Zümrüt yeşili kadifemsi süet deriden üretilen; sırt kısmındaki pirinç vidalar sayesinde iç yaprakları çoğaltılabilen, perçinli deri kemer kilitli kişiye özel anı defteri.">
@@ -520,25 +379,25 @@
                 </div>
               </div>
               <div class="vitrin-alt-bilgi mt-auto">
-                <span class="small text-uppercase fw-bold d-block yayin-vurgu-renk">09 // @pelin.mim Seçkisi</span>
+                <span class="small text-uppercase fw-bold d-block yayin-vurgu-renk">03 // @pelin.mim Seçkisi</span>
                 <h3 class="h5 mb-1">Zümrüt Süet Kemerli Anı Defteri</h3>
                 <p class="small mb-0 yayin-alt-metin">Zümrüt süet deri, vidalı yenilenebilir cilt sistemi</p>
               </div>
             </article>
           </div>
 
-          <!-- 10: pelinmim-el-dikisli-cuzdan.jpg -->
+          <!-- 04: pelinmim-el-dikisli-cuzdan.jpg -->
           <div class="col-md-6 col-lg-4 vitrin-oge" data-kategori="masa">
             <article class="vitrin-karti h-100 d-flex flex-column" data-imlec-etiket="EL DİKİŞLİ CÜZDANI İNCELE">
               <div class="position-relative vitrin-gorsel-kapsayici">
                 <img src="assets/img/deri-atolyesi/pelinmim-el-dikisli-cuzdan.jpg" alt="pelinmim design el dikişli eskitme kahve deri cüzdan">
                 <div class="vitrin-perde">
-                  <span class="small text-uppercase fw-bold mb-1" style="color: var(--hardal-sarisi);">PAFTA // PELİNMİM-10</span>
+                  <span class="small text-uppercase fw-bold mb-1" style="color: var(--hardal-sarisi);">PAFTA // PELİNMİM-04</span>
                   <h3 class="h4 text-white mb-1">Çok Bölmeli El Dikişli Deri Cüzdan</h3>
                   <p class="small mb-2 opacity-90">Banknot ve çoklu kart gözlerine sahip, taban kenarı kalın mumlu ip ile elde dikilmiş eskitme deri cüzdan.</p>
                   <button type="button" class="btn btn-sm btn-light align-self-start rounded-0 vitrin-incele-tetik"
                           data-bs-toggle="modal" data-bs-target="#atolyeDetayModal"
-                          data-eser-kod="PELİNMİM-10 // CÜZDAN & KARTLIK"
+                          data-eser-kod="PELİNMİM-04 // CÜZDAN & KARTLIK"
                           data-eser-baslik="Çok Bölmeli El Dikişli Deri Cüzdan (@pelin.mim)"
                           data-eser-gorsel="assets/img/deri-atolyesi/pelinmim-el-dikisli-cuzdan.jpg"
                           data-eser-aciklama="Kullanıldıkça karakter kazanan eskitme kahve crazy-horse deriden; simetrik kart yuvaları ve el işçiliği saraç dikişleriyle hazırlanan günlük deri cüzdan.">
@@ -547,25 +406,25 @@
                 </div>
               </div>
               <div class="vitrin-alt-bilgi mt-auto">
-                <span class="small text-uppercase fw-bold d-block yayin-vurgu-renk">10 // @pelin.mim Seçkisi</span>
+                <span class="small text-uppercase fw-bold d-block yayin-vurgu-renk">04 // @pelin.mim Seçkisi</span>
                 <h3 class="h5 mb-1">Çok Bölmeli El Dikişli Deri Cüzdan</h3>
                 <p class="small mb-0 yayin-alt-metin">Eskitme crazy deri, el yapımı saraç dikişi</p>
               </div>
             </article>
           </div>
 
-          <!-- 11: pelinmim-zarf-cuzdan.jpg -->
+          <!-- 05: pelinmim-zarf-cuzdan.jpg -->
           <div class="col-md-6 col-lg-4 vitrin-oge" data-kategori="masa">
             <article class="vitrin-karti h-100 d-flex flex-column" data-imlec-etiket="ZARF CÜZDANI İNCELE">
               <div class="position-relative vitrin-gorsel-kapsayici">
                 <img src="assets/img/deri-atolyesi/pelinmim-zarf-cuzdan.jpg" alt="pelinmim design kontrast dikişli kayışlı deri zarf cüzdan">
                 <div class="vitrin-perde">
-                  <span class="small text-uppercase fw-bold mb-1" style="color: var(--hardal-sarisi);">PAFTA // PELİNMİM-11</span>
+                  <span class="small text-uppercase fw-bold mb-1" style="color: var(--hardal-sarisi);">PAFTA // PELİNMİM-05</span>
                   <h3 class="h4 text-white mb-1">Mimari Kesimli Kayışlı Zarf Cüzdan</h3>
                   <p class="small mb-2 opacity-90">“Bir cüzdandan daha fazlası...” — Diyagonal beyaz saraç dikişleri ve ön deri kuşağıyla zarf formunda cüzdan.</p>
                   <button type="button" class="btn btn-sm btn-light align-self-start rounded-0 vitrin-incele-tetik"
                           data-bs-toggle="modal" data-bs-target="#atolyeDetayModal"
-                          data-eser-kod="PELİNMİM-11 // CÜZDAN & KARTLIK"
+                          data-eser-kod="PELİNMİM-05 // CÜZDAN & KARTLIK"
                           data-eser-baslik="Mimari Kesimli Kayışlı Zarf Cüzdan (@pelin.mim)"
                           data-eser-gorsel="assets/img/deri-atolyesi/pelinmim-zarf-cuzdan.jpg"
                           data-eser-aciklama="Koyu kahve vaketa derinin diyagonal kesim hatları boyunca kontrast krem mumlu iplikle elde dikildiği, ön kemer kuşağıyla kapanan zarf formlu portföy cüzdan.">
@@ -574,25 +433,25 @@
                 </div>
               </div>
               <div class="vitrin-alt-bilgi mt-auto">
-                <span class="small text-uppercase fw-bold d-block yayin-vurgu-renk">11 // @pelin.mim Seçkisi</span>
+                <span class="small text-uppercase fw-bold d-block yayin-vurgu-renk">05 // @pelin.mim Seçkisi</span>
                 <h3 class="h5 mb-1">Mimari Kesimli Kayışlı Zarf Cüzdan</h3>
                 <p class="small mb-0 yayin-alt-metin">Diyagonal kontrast el dikişi, ön deri kemer</p>
               </div>
             </article>
           </div>
 
-          <!-- 12: pelinmim-yesil-defter-kutu.jpg -->
+          <!-- 06: pelinmim-yesil-defter-kutu.jpg -->
           <div class="col-md-6 col-lg-4 vitrin-oge" data-kategori="atolye">
             <article class="vitrin-karti h-100 d-flex flex-column" data-imlec-etiket="ÖZEL SUNUM KUTUSUNU İNCELE">
               <div class="position-relative vitrin-gorsel-kapsayici">
                 <img src="assets/img/deri-atolyesi/pelinmim-yesil-defter-kutu.jpg" alt="pelinmim design kişiye özel el emeği deri defter kutu sunumu">
                 <div class="vitrin-perde">
-                  <span class="small text-uppercase fw-bold mb-1" style="color: var(--hardal-sarisi);">PAFTA // PELİNMİM-12</span>
+                  <span class="small text-uppercase fw-bold mb-1" style="color: var(--hardal-sarisi);">PAFTA // PELİNMİM-06</span>
                   <h3 class="h4 text-white mb-1">pelinmim design Özel Kutu &amp; Etiket Sunumu</h3>
                   <p class="small mb-2 opacity-90">“%100 Deri &amp; El Emeği” damgalı atölye kartı, doğal rafya dokusu ve not zarfıyla kişiye özel sunum kutusu.</p>
                   <button type="button" class="btn btn-sm btn-light align-self-start rounded-0 vitrin-incele-tetik"
                           data-bs-toggle="modal" data-bs-target="#atolyeDetayModal"
-                          data-eser-kod="PELİNMİM-12 // ÖZEL ATÖLYE SUNUMU"
+                          data-eser-kod="PELİNMİM-06 // ÖZEL ATÖLYE SUNUMU"
                           data-eser-baslik="pelinmim design Özel Kutu & Etiket Sunumu"
                           data-eser-gorsel="assets/img/deri-atolyesi/pelinmim-yesil-defter-kutu.jpg"
                           data-eser-aciklama="Her pelinmim design ürünü, '%100 Deri El Emeği — Kişiye Özel El Emeği Deri Ürünleri Tasarım Atölyesi' mühürlü özel kartı, doğal rafya yataklaması ve el yazısı not zarfıyla hazırlanmaktadır.">
@@ -601,7 +460,7 @@
                 </div>
               </div>
               <div class="vitrin-alt-bilgi mt-auto">
-                <span class="small text-uppercase fw-bold d-block yayin-vurgu-renk">12 // Atölye Sunumu</span>
+                <span class="small text-uppercase fw-bold d-block yayin-vurgu-renk">06 // Atölye Sunumu</span>
                 <h3 class="h5 mb-1">pelinmim design Özel Kutu Sunumu</h3>
                 <p class="small mb-0 yayin-alt-metin">%100 Deri El Emeği mühürlü atölye paketi</p>
               </div>
@@ -647,9 +506,6 @@
               <div class="d-flex flex-wrap gap-3">
                 <a href="https://www.instagram.com/pelin.mim/" target="_blank" rel="noopener noreferrer" class="btn btn-orman" data-imlec-etiket="INSTAGRAM'DA GÖR">
                   <i class="bi bi-instagram me-2"></i>@pelin.mim Üzerinden İncele
-                </a>
-                <a href="iletisim.html" class="btn btn-mimari-cerceve" data-imlec-etiket="SİPARİŞ & BİLGİ">
-                  Özel Tasarım Talebi İlet <i class="bi bi-arrow-right ms-2"></i>
                 </a>
               </div>
             </div>
