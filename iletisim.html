@@ -151,7 +151,7 @@
     </div>
   </div>
 
-  <!-- Mimari Pafta Antetli ve Ölçek Cetvelli Navbar -->
+  <!-- Mimari Pafta Antetli ve Açılır Menülü Navbar -->
   <header class="sticky-top">
     <nav class="navbar navbar-expand-lg mimari-navbar" aria-label="Ana Gezinme Menüsü">
       <div class="container">
@@ -173,33 +173,54 @@
                 <span class="nav-etiket">Ana Sayfa</span>
               </a>
             </li>
-            <li class="nav-item">
-              <a class="nav-link" href="akademik.html">
-                <span class="nav-pafta-no">02 // AKADEMİ İÇİ</span>
-                <span class="nav-etiket">Kronolojik Geçmiş</span>
+
+            <!-- Akademik İçi Açılır Menü -->
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="akademikIciDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <span class="nav-pafta-no">02</span>
+                <span class="nav-etiket">Akademik İçi <i class="bi bi-chevron-down small ms-1" aria-hidden="true"></i></span>
               </a>
+              <ul class="dropdown-menu shadow-sm border-0" aria-labelledby="akademikIciDropdown">
+                <li>
+                  <a class="dropdown-item d-flex align-items-center gap-2" href="akademik.html">
+                    <i class="bi bi-calendar3 small"></i>
+                    <span>Kronolojik Geçmiş</span>
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item d-flex align-items-center gap-2" href="yayinlar.html">
+                    <i class="bi bi-journal-text small"></i>
+                    <span>Yayınlar &amp; Makaleler</span>
+                  </a>
+                </li>
+              </ul>
             </li>
-            <li class="nav-item">
-              <a class="nav-link" href="yayinlar.html">
-                <span class="nav-pafta-no">03 // AKADEMİ İÇİ</span>
-                <span class="nav-etiket">Yayınlar &amp; Makaleler</span>
+
+            <!-- Akademi Dışı Açılır Menü -->
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="akademiDisiDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <span class="nav-pafta-no">03</span>
+                <span class="nav-etiket">Akademi Dışı <i class="bi bi-chevron-down small ms-1" aria-hidden="true"></i></span>
               </a>
+              <ul class="dropdown-menu shadow-sm border-0" aria-labelledby="akademiDisiDropdown">
+                <li>
+                  <a class="dropdown-item d-flex align-items-center gap-2" href="deri-atolyesi.html">
+                    <i class="bi bi-scissors small"></i>
+                    <span>Deri Atölyesi</span>
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item d-flex align-items-center gap-2" href="kose-yazilari.html">
+                    <i class="bi bi-newspaper small"></i>
+                    <span>Köşe Yazıları</span>
+                  </a>
+                </li>
+              </ul>
             </li>
+
             <li class="nav-item">
-              <a class="nav-link" href="deri-atolyesi.html">
-                <span class="nav-pafta-no">04 // AKADEMİ DIŞI</span>
-                <span class="nav-etiket">Deri Atölyesi</span>
-              </a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="kose-yazilari.html">
-                <span class="nav-pafta-no">05 // AKADEMİ DIŞI</span>
-                <span class="nav-etiket">Köşe Yazıları</span>
-              </a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="iletisim.html">
-                <span class="nav-pafta-no">06</span>
+              <a class="nav-link active" aria-current="page" href="iletisim.html">
+                <span class="nav-pafta-no">04</span>
                 <span class="nav-etiket">İletişim</span>
               </a>
             </li>
@@ -216,7 +237,7 @@
       <div class="container py-lg-3 position-relative">
         <div class="row g-4 align-items-center">
           <div class="col-lg-8">
-            <span class="bolum-ust-etiket">Pafta 05 &bull; Akademik İletişim, Sosyal Ağlar &amp; Kampüs Konumu</span>
+            <span class="bolum-ust-etiket">Pafta 04 &bull; Akademik İletişim, Sosyal Ağlar &amp; Kampüs Konumu</span>
             <h1 class="display-4 mb-3">İletişim, Dijital Kanallar ve Fakülte Konumu</h1>
             <p class="lead mb-0 yayin-alt-metin">
               Mimari tasarım stüdyosu çalışmaları, bilimsel yayın iş birlikleri ve el işçiliği deri atölyesi üretimleri için kurumsal e-posta adresi, kişisel sosyal medya hesapları ve Samsun Üniversitesi Ballıca Kampüsü konum bilgilerine aşağıdan doğrudan ulaşabilirsiniz.
@@ -315,26 +336,24 @@
               </span>
             </a>
           </div>
-         
         </div>
       </div>
     </section>
 
-    <!-- MADDE 9: Kampüs Konum Haritası Paftası + İletişim Formu -->
+    <!-- MADDE 9: Kampüs Konum Haritası Paftası ve Kurumsal Künye -->
     <section class="pb-5">
       <div class="container">
-        <div class="row g-5 align-items-stretch">
-          <!-- Sol Sütun: Mimari Çerçeveli İnteraktif Kampüs Konum Haritası -->
-          <div class="col-lg-7 d-flex flex-column">
-            <div class="mb-3">
-              <span class="bolum-ust-etiket">Pafta Konumu &bull; Samsun Üniversitesi Ballıca Kampüsü</span>
-              <h2 class="h2 mb-2">Fakülte Yerleşkesi ve Harita Konumu</h2>
-              <p class="small mb-0 yayin-alt-metin">
-                Samsun Üniversitesi Mimarlık ve Tasarım Fakültesi, Mimarlık Bölümü ofis ve stüdyo yerleşkesinin harita üzerindeki konumu.
-              </p>
-            </div>
+        <div class="mb-3">
+          <span class="bolum-ust-etiket">Pafta Konumu &bull; Samsun Üniversitesi Ballıca Kampüsü</span>
+          <h2 class="h2 mb-2">Fakülte Yerleşkesi ve Harita Konumu</h2>
+          <p class="small mb-0 yayin-alt-metin">
+            Samsun Üniversitesi Mimarlık ve Tasarım Fakültesi, Mimarlık Bölümü ofis ve stüdyo yerleşkesinin harita üzerindeki konumu.
+          </p>
+        </div>
 
-            <div class="pafta-cerceve pafta-kaydirilmis-arka iletisim-harita-pafta flex-grow-1 d-flex flex-column">
+        <div class="row g-4">
+          <div class="col-12">
+            <div class="pafta-cerceve pafta-kaydirilmis-arka iletisim-harita-pafta d-flex flex-column">
               <!-- Harita Üst Kontrol ve Görünüm Değiştirici -->
               <div class="pafta-ust-kontrol d-flex flex-wrap justify-content-between align-items-center gap-2 pb-2 mb-3">
                 <span class="pafta-seri-no">KONUM KROKİSİ // ÖLÇEK 1:2000</span>
@@ -349,7 +368,7 @@
               </div>
 
               <!-- Etkileşimli Kampüs Haritası -->
-              <div class="harita-cerceve-kutu flex-grow-1">
+              <div class="harita-cerceve-kutu">
                 <iframe
                   id="kampusHaritaFrame"
                   title="Samsun Üniversitesi Mimarlık ve Tasarım Fakültesi Ballıca Kampüsü Harita Konumu"
@@ -372,67 +391,22 @@
             </div>
           </div>
 
-          <!-- Sağ Sütun: Akademik & Atölye Mesaj Formu ve Görüşme Bilgileri -->
-          <div class="col-lg-5 d-flex flex-column">
-            <div class="mb-3">
-              <span class="bolum-ust-etiket">Yazışma Paftası</span>
-              <h2 class="h2 mb-2">Doğrudan Mesaj İletin</h2>
-              <p class="small mb-0 yayin-alt-metin">
-                Akademik çalışmalar, öğrenci danışmanlığı veya deri atölyesi üretimleri hakkında not bırakabilirsiniz.
-              </p>
-            </div>
-
-            <div class="makale-okuma-paftasi iletisim-form-pafta flex-grow-1">
-              <!-- Kurumsal Künye Özeti -->
-              <div class="iletisim-kurum-ozet p-3 mb-4">
-                <div class="small mb-1">
+          <div class="col-12">
+            <div class="iletisim-kurum-ozet p-3">
+              <div class="row g-2 align-items-center small">
+                <div class="col-md-4">
                   <strong class="yayin-ana-renk"><i class="bi bi-building me-1 yayin-vurgu-renk"></i>Kurum:</strong>
                   Samsun Üniversitesi, Mimarlık ve Tasarım Fakültesi
                 </div>
-                <div class="small mb-1">
+                <div class="col-md-3">
                   <strong class="yayin-ana-renk"><i class="bi bi-easel2 me-1 yayin-vurgu-renk"></i>Bölüm:</strong>
                   Mimarlık Bölümü
                 </div>
-                <div class="small mb-0">
+                <div class="col-md-5">
                   <strong class="yayin-ana-renk"><i class="bi bi-clock me-1 yayin-vurgu-renk"></i>Akademik Görüşme:</strong>
                   Ders dönemi öğrenci danışmanlık saatleri (E-posta ile randevu)
                 </div>
               </div>
-
-              <!-- İletişim Formu -->
-              <form id="iletisimPaftaFormu" novalidate>
-                <div class="mb-3">
-                  <label for="gonderenAd" class="form-label small fw-semibold yayin-ana-renk">Adınız ve Soyadınız</label>
-                  <input type="text" class="form-control mimari-input" id="gonderenAd" placeholder="Örn. Aliye Küçükcırık" required>
-                </div>
-
-                <div class="mb-3">
-                  <label for="gonderenMail" class="form-label small fw-semibold yayin-ana-renk">E-Posta Adresiniz</label>
-                  <input type="email" class="form-control mimari-input" id="gonderenMail" placeholder="ornek@eposta.com" required>
-                </div>
-
-                <div class="mb-3">
-                  <label for="mesajKonusu" class="form-label small fw-semibold yayin-ana-renk">İletişim Konusu</label>
-                  <select class="form-select mimari-input" id="mesajKonusu" required>
-                    <option value="Akademik Danışmanlık / Ders">Akademik Danışmanlık / Ders</option>
-                    <option value="Bilimsel Yayın & Araştırma İş Birliği">Bilimsel Yayın &amp; Araştırma İş Birliği</option>
-                    <option value="Deri Atölyesi & Tasarım Siparişi">Deri Atölyesi &amp; Tasarım Siparişi</option>
-                    <option value="Genel İletişim">Genel İletişim</option>
-                  </select>
-                </div>
-
-                <div class="mb-4">
-                  <label for="mesajIcerik" class="form-label small fw-semibold yayin-ana-renk">Mesajınız</label>
-                  <textarea class="form-control mimari-input" id="mesajIcerik" rows="4" placeholder="İletmek istediğiniz notu buraya yazabilirsiniz..." required></textarea>
-                </div>
-
-                <button type="submit" class="btn btn-orman w-100" data-imlec-etiket="MESAJI HAZIRLA VE GÖNDER">
-                  <i class="bi bi-send me-2"></i>Mesajı Gönder
-                </button>
-              </form>
-
-              <!-- Form Gönderim Sonrası Bilgilendirme Kutusu -->
-              <div id="iletisimFormSonuc" class="iletisim-sonuc-kutusu mt-3 d-none" role="status" aria-live="polite"></div>
             </div>
           </div>
         </div>

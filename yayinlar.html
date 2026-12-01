@@ -151,7 +151,7 @@
     </div>
   </div>
 
-  <!-- Mimari Pafta Antetli ve Ölçek Cetvelli Navbar -->
+  <!-- Mimari Pafta Antetli ve Açılır Menülü Navbar -->
   <header class="sticky-top">
     <nav class="navbar navbar-expand-lg mimari-navbar" aria-label="Ana Gezinme Menüsü">
       <div class="container">
@@ -173,33 +173,54 @@
                 <span class="nav-etiket">Ana Sayfa</span>
               </a>
             </li>
-            <li class="nav-item">
-              <a class="nav-link" href="akademik.html">
-                <span class="nav-pafta-no">02 // AKADEMİ İÇİ</span>
-                <span class="nav-etiket">Kronolojik Geçmiş</span>
+
+            <!-- Akademik İçi Açılır Menü -->
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle active" href="#" id="akademikIciDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <span class="nav-pafta-no">02</span>
+                <span class="nav-etiket">Akademik İçi <i class="bi bi-chevron-down small ms-1" aria-hidden="true"></i></span>
               </a>
+              <ul class="dropdown-menu shadow-sm border-0" aria-labelledby="akademikIciDropdown">
+                <li>
+                  <a class="dropdown-item d-flex align-items-center gap-2" href="akademik.html">
+                    <i class="bi bi-calendar3 small"></i>
+                    <span>Kronolojik Geçmiş</span>
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item d-flex align-items-center gap-2 active" aria-current="page" href="yayinlar.html">
+                    <i class="bi bi-journal-text small"></i>
+                    <span>Yayınlar &amp; Makaleler</span>
+                  </a>
+                </li>
+              </ul>
             </li>
-            <li class="nav-item">
-              <a class="nav-link" href="yayinlar.html">
-                <span class="nav-pafta-no">03 // AKADEMİ İÇİ</span>
-                <span class="nav-etiket">Yayınlar &amp; Makaleler</span>
+
+            <!-- Akademi Dışı Açılır Menü -->
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="akademiDisiDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <span class="nav-pafta-no">03</span>
+                <span class="nav-etiket">Akademi Dışı <i class="bi bi-chevron-down small ms-1" aria-hidden="true"></i></span>
               </a>
+              <ul class="dropdown-menu shadow-sm border-0" aria-labelledby="akademiDisiDropdown">
+                <li>
+                  <a class="dropdown-item d-flex align-items-center gap-2" href="deri-atolyesi.html">
+                    <i class="bi bi-scissors small"></i>
+                    <span>Deri Atölyesi</span>
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item d-flex align-items-center gap-2" href="kose-yazilari.html">
+                    <i class="bi bi-newspaper small"></i>
+                    <span>Köşe Yazıları</span>
+                  </a>
+                </li>
+              </ul>
             </li>
-            <li class="nav-item">
-              <a class="nav-link" href="deri-atolyesi.html">
-                <span class="nav-pafta-no">04 // AKADEMİ DIŞI</span>
-                <span class="nav-etiket">Deri Atölyesi</span>
-              </a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="kose-yazilari.html">
-                <span class="nav-pafta-no">05 // AKADEMİ DIŞI</span>
-                <span class="nav-etiket">Köşe Yazıları</span>
-              </a>
-            </li>
+
             <li class="nav-item">
               <a class="nav-link" href="iletisim.html">
-                <span class="nav-pafta-no">06</span>
+                <span class="nav-pafta-no">04</span>
                 <span class="nav-etiket">İletişim</span>
               </a>
             </li>

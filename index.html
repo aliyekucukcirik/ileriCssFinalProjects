@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dr. Öğr. Üyesi Pelin Durmuş Hocaoğlu | Mimarlık &amp; Deri Atölyesi Portfolyosu</title>
+  <title>Dr. Öğr. Üyesi Pelin Durmuş Hocaoğlu | Mimarlık, Deri Atölyesi &amp; Köşe Yazıları</title>
   <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
-  <meta name="description" content="Samsun Üniversitesi Mimarlık ve Tasarım Fakültesi Öğretim Üyesi Dr. Öğr. Üyesi Pelin Durmuş Hocaoğlu'nun kronolojik akademik geçmişi, yayınları ve deri atölyesi vitrini.">
+  <meta name="description" content="Samsun Üniversitesi Mimarlık ve Tasarım Fakültesi Öğretim Üyesi Dr. Öğr. Üyesi Pelin Durmuş Hocaoğlu'nun kronolojik akademik geçmişi, yayınları, deri atölyesi vitrini ve Akçaabat Gazetesi köşe yazıları.">
 
   <!-- Bootstrap 5 CSS -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -76,6 +76,17 @@
           <rect class="cizgi-detay" x="178" y="108" width="24" height="20" />
         </g>
 
+        <!-- Köşe Yazıları: Gazete paftası ve yazı çizgileri -->
+        <g class="sayfa-cizim-grup" data-sayfa="kose-yazilari">
+          <line class="cizgi-zemin" x1="44" y1="184" x2="336" y2="184" />
+          <rect class="cizgi-dolgu" x="88" y="54" width="204" height="130" />
+          <line class="cizgi-vurgu" x1="112" y1="78" x2="268" y2="78" />
+          <rect class="cizgi-detay" x="112" y="96" width="68" height="64" />
+          <line class="cizgi-ana" x1="196" y1="102" x2="268" y2="102" />
+          <line class="cizgi-ana" x1="196" y1="122" x2="268" y2="122" />
+          <line class="cizgi-ana" x1="196" y1="142" x2="252" y2="142" />
+        </g>
+
         <!-- İletişim: Konum pini ve mimari yapı karesi -->
         <g class="sayfa-cizim-grup" data-sayfa="iletisim">
           <line class="cizgi-zemin" x1="36" y1="184" x2="344" y2="184" />
@@ -132,6 +143,15 @@
           <line class="cizgi-ana" x1="108" y1="118" x2="272" y2="118" />
           <rect class="cizgi-detay" x="178" y="108" width="24" height="20" />
         </g>
+        <g class="sayfa-cizim-grup" data-sayfa="kose-yazilari">
+          <line class="cizgi-zemin" x1="44" y1="184" x2="336" y2="184" />
+          <rect class="cizgi-dolgu" x="88" y="54" width="204" height="130" />
+          <line class="cizgi-vurgu" x1="112" y1="78" x2="268" y2="78" />
+          <rect class="cizgi-detay" x="112" y="96" width="68" height="64" />
+          <line class="cizgi-ana" x1="196" y1="102" x2="268" y2="102" />
+          <line class="cizgi-ana" x1="196" y1="122" x2="268" y2="122" />
+          <line class="cizgi-ana" x1="196" y1="142" x2="252" y2="142" />
+        </g>
         <g class="sayfa-cizim-grup" data-sayfa="iletisim">
           <line class="cizgi-zemin" x1="36" y1="184" x2="344" y2="184" />
           <rect class="cizgi-ana" x="78" y="122" width="84" height="62" />
@@ -149,12 +169,12 @@
   <div class="ust-bilgi-seridi">
     <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
       <span>Samsun Üniversitesi &bull; Mimarlık ve Tasarım Fakültesi</span>
-      <span>Akademik Monografi &amp; Deri Atölyesi Vitrini</span>
+      <span>Akademi İçi &amp; Akademi Dışı Monografi Seçkisi</span>
     </div>
   </div>
 
   <!-- ========================================================================
-       MİMARİ PAFTA ANTETLİ VE ÖLÇEK CETVELLİ YENİ NAVBAR
+       MİMARİ PAFTA ANTETLİ VE AÇILIR MENÜLÜ NAVBAR
        ======================================================================== -->
   <header class="sticky-top">
     <nav class="navbar navbar-expand-lg mimari-navbar" aria-label="Ana Gezinme Menüsü">
@@ -162,7 +182,7 @@
         <a class="mimari-antet-marka" href="index.html">
           <span class="antet-kod">PAFTA // SAMÜ-MİM</span>
           <span class="antet-isim">Dr. Öğr. Üyesi Pelin Durmuş Hocaoğlu</span>
-          <span class="antet-alt">Mimarlık Bölümü &bull; Akademi &amp; Zanaat</span>
+          <span class="antet-alt">Mimarlık Bölümü &bull; Akademi İçi &amp; Akademi Dışı</span>
         </a>
 
         <button class="navbar-toggler mimari-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#anaMenu" aria-controls="anaMenu" aria-expanded="false" aria-label="Menüyü Aç">
@@ -172,38 +192,59 @@
         <div class="collapse navbar-collapse justify-content-end" id="anaMenu">
           <ul class="navbar-nav mimari-nav-listesi align-items-lg-center mt-3 mt-lg-0">
             <li class="nav-item">
-              <a class="nav-link" href="index.html">
+              <a class="nav-link active" aria-current="page" href="index.html">
                 <span class="nav-pafta-no">01</span>
                 <span class="nav-etiket">Ana Sayfa</span>
               </a>
             </li>
-            <li class="nav-item">
-              <a class="nav-link" href="akademik.html">
-                <span class="nav-pafta-no">02 // AKADEMİ İÇİ</span>
-                <span class="nav-etiket">Kronolojik Geçmiş</span>
+
+            <!-- Akademik İçi Açılır Menü -->
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="akademikIciDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <span class="nav-pafta-no">02</span>
+                <span class="nav-etiket">Akademik İçi <i class="bi bi-chevron-down small ms-1" aria-hidden="true"></i></span>
               </a>
+              <ul class="dropdown-menu shadow-sm border-0" aria-labelledby="akademikIciDropdown">
+                <li>
+                  <a class="dropdown-item d-flex align-items-center gap-2" href="akademik.html">
+                    <i class="bi bi-calendar3 small"></i>
+                    <span>Kronolojik Geçmiş</span>
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item d-flex align-items-center gap-2" href="yayinlar.html">
+                    <i class="bi bi-journal-text small"></i>
+                    <span>Yayınlar &amp; Makaleler</span>
+                  </a>
+                </li>
+              </ul>
             </li>
-            <li class="nav-item">
-              <a class="nav-link" href="yayinlar.html">
-                <span class="nav-pafta-no">03 // AKADEMİ İÇİ</span>
-                <span class="nav-etiket">Yayınlar &amp; Makaleler</span>
+
+            <!-- Akademi Dışı Açılır Menü -->
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="akademiDisiDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <span class="nav-pafta-no">03</span>
+                <span class="nav-etiket">Akademi Dışı <i class="bi bi-chevron-down small ms-1" aria-hidden="true"></i></span>
               </a>
+              <ul class="dropdown-menu shadow-sm border-0" aria-labelledby="akademiDisiDropdown">
+                <li>
+                  <a class="dropdown-item d-flex align-items-center gap-2" href="deri-atolyesi.html">
+                    <i class="bi bi-scissors small"></i>
+                    <span>Deri Atölyesi</span>
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item d-flex align-items-center gap-2" href="kose-yazilari.html">
+                    <i class="bi bi-newspaper small"></i>
+                    <span>Köşe Yazıları</span>
+                  </a>
+                </li>
+              </ul>
             </li>
-            <li class="nav-item">
-              <a class="nav-link" href="deri-atolyesi.html">
-                <span class="nav-pafta-no">04 // AKADEMİ DIŞI</span>
-                <span class="nav-etiket">Deri Atölyesi</span>
-              </a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="kose-yazilari.html">
-                <span class="nav-pafta-no">05 // AKADEMİ DIŞI</span>
-                <span class="nav-etiket">Köşe Yazıları</span>
-              </a>
-            </li>
+
             <li class="nav-item">
               <a class="nav-link" href="iletisim.html">
-                <span class="nav-pafta-no">06</span>
+                <span class="nav-pafta-no">04</span>
                 <span class="nav-etiket">İletişim</span>
               </a>
             </li>
@@ -236,7 +277,7 @@
           <!-- Sol Editoryal Tanıtım Sütunu -->
           <div class="col-lg-7">
             <div class="hero-giris hero-giris-1">
-              <span class="bolum-ust-etiket">Mimarlık Eğitimi &bull; Stüdyo Pedagojisi &bull; Deri Atölyesi</span>
+              <span class="bolum-ust-etiket">Akademi İçi &amp; Akademi Dışı &bull; Mimarlık, Zanaat &amp; Edebiyat</span>
             </div>
 
             <h1 class="display-4 mb-4 hero-giris hero-giris-2">
@@ -244,7 +285,7 @@
             </h1>
 
             <p class="lead mb-4 hero-aciklama hero-giris hero-giris-3">
-              Karadeniz Teknik Üniversitesi Mimarlık Bölümü'nde tamamlanan lisans, yüksek lisans ve doktora eğitiminin ardından akademik çalışmalarını <strong>Samsun Üniversitesi Mimarlık ve Tasarım Fakültesi</strong> bünyesinde sürdüren Dr. Öğr. Üyesi Pelin Durmuş Hocaoğlu; mimari tasarım stüdyosu eğitimi, yaratıcı düşünme yöntemleri ve doğal deri işçiliği üretimlerini tek bir bütünlükte bir araya getirmektedir.
+              Karadeniz Teknik Üniversitesi Mimarlık Bölümü'nde tamamlanan lisans, yüksek lisans ve doktora eğitiminin ardından akademik çalışmalarını <strong>Samsun Üniversitesi Mimarlık ve Tasarım Fakültesi</strong> bünyesinde sürdüren Dr. Öğr. Üyesi Pelin Durmuş Hocaoğlu; mimari tasarım stüdyosu eğitimi ve bilimsel yayınlarının yanı sıra akademi dışı alanda doğal deri işçiliği ve köşe yazıları üretimlerini bir araya getirmektedir.
             </p>
 
             <!-- AVESIS Kayıtlı Akademik Profil Özeti Rozeti -->
@@ -259,38 +300,49 @@
 
             <!-- Sayfa Yönlendirme Butonları -->
             <div class="d-flex flex-wrap gap-3 mb-5 hero-giris hero-giris-4">
-              <a href="akademik.html" class="btn btn-orman" data-imlec-etiket="KRONOLOJİYİ AÇ">
-                Kronolojik Akademik Geçmiş <i class="bi bi-arrow-right ms-2"></i>
+              <a href="akademik.html" class="btn btn-orman" data-imlec-etiket="AKADEMİ İÇİ // KRONOLOJİ">
+                Akademi İçi Seçki <i class="bi bi-arrow-right ms-2"></i>
               </a>
-              <a href="deri-atolyesi.html" class="btn btn-mimari-cerceve" data-imlec-etiket="ATÖLYEYİ GEZ">
-                Deri Atölyesi Vitrini <i class="bi bi-grid ms-2"></i>
+              <a href="kose-yazilari.html" class="btn btn-mimari-cerceve" data-imlec-etiket="AKADEMİ DIŞI // YAZILAR">
+                Köşe Yazıları <i class="bi bi-newspaper ms-2"></i>
+              </a>
+              <a href="deri-atolyesi.html" class="btn btn-mimari-cerceve" data-imlec-etiket="AKADEMİ DIŞI // ATÖLYE">
+                Deri Atölyesi <i class="bi bi-grid ms-2"></i>
               </a>
             </div>
 
-            <!-- Etkileşimli Mimari Pafta İndeks Özeti -->
-            <div class="row g-3 g-md-4 hero-giris hero-giris-5">
-              <div class="col-12 col-sm-4">
-                <a href="akademik.html" class="indeks-kutu hero-indeks-kart d-block text-decoration-none" data-imlec-etiket="2006–2026 AKIŞI">
-                  <span class="hero-indeks-kod">01 // AKADEMİ</span>
+            <!-- Etkileşimli Mimari Pafta İndeks Özeti (Akademi İçi / Akademi Dışı Dengeli) -->
+            <div class="row g-3 hero-giris hero-giris-5">
+              <div class="col-6 col-sm-3">
+                <a href="akademik.html" class="indeks-kutu hero-indeks-kart d-block text-decoration-none" data-imlec-etiket="AKADEMİ İÇİ">
+                  <span class="hero-indeks-kod">01 // AKADEMİ İÇİ</span>
                   <div class="indeks-rakam">2006–2026</div>
-                  <div class="small fw-semibold mt-1 hero-indeks-baslik">Kesintisiz Kronoloji</div>
-                  <div class="small hero-indeks-alt">Lisans'tan Dr. Öğr. Üyeliğine</div>
+                  <div class="small fw-semibold mt-1 hero-indeks-baslik">Kronoloji</div>
+                  <div class="small hero-indeks-alt">Eğitim &amp; Kadro</div>
                 </a>
               </div>
-              <div class="col-12 col-sm-4">
-                <a href="yayinlar.html" class="indeks-kutu hero-indeks-kart d-block text-decoration-none" data-imlec-etiket="ESERLERİ İNCELE">
-                  <span class="hero-indeks-kod">02 // LİTERATÜR</span>
+              <div class="col-6 col-sm-3">
+                <a href="yayinlar.html" class="indeks-kutu hero-indeks-kart d-block text-decoration-none" data-imlec-etiket="AKADEMİ İÇİ">
+                  <span class="hero-indeks-kod">02 // AKADEMİ İÇİ</span>
                   <div class="indeks-rakam">5 Yayın</div>
-                  <div class="small fw-semibold mt-1 hero-indeks-baslik">Bilimsel Eserler</div>
-                  <div class="small hero-indeks-alt">Hakemli Makale &amp; Bildiriler</div>
+                  <div class="small fw-semibold mt-1 hero-indeks-baslik">Literatür</div>
+                  <div class="small hero-indeks-alt">Makale &amp; Bildiri</div>
                 </a>
               </div>
-              <div class="col-12 col-sm-4">
-                <a href="deri-atolyesi.html" class="indeks-kutu hero-indeks-kart d-block text-decoration-none" data-imlec-etiket="ZANAAT SEÇKİSİ">
-                  <span class="hero-indeks-kod">03 // ZANAAT</span>
+              <div class="col-6 col-sm-3">
+                <a href="deri-atolyesi.html" class="indeks-kutu hero-indeks-kart d-block text-decoration-none" data-imlec-etiket="AKADEMİ DIŞI">
+                  <span class="hero-indeks-kod">03 // AKADEMİ DIŞI</span>
                   <div class="indeks-rakam">Atölye</div>
                   <div class="small fw-semibold mt-1 hero-indeks-baslik">Deri Tasarımı</div>
-                  <div class="small hero-indeks-alt">El İşçiliği &amp; Form Seçkisi</div>
+                  <div class="small hero-indeks-alt">El İşçiliği Seçkisi</div>
+                </a>
+              </div>
+              <div class="col-6 col-sm-3">
+                <a href="kose-yazilari.html" class="indeks-kutu hero-indeks-kart d-block text-decoration-none" data-imlec-etiket="AKADEMİ DIŞI">
+                  <span class="hero-indeks-kod">04 // AKADEMİ DIŞI</span>
+                  <div class="indeks-rakam">5 Yazı</div>
+                  <div class="small fw-semibold mt-1 hero-indeks-baslik">Köşe Yazıları</div>
+                  <div class="small hero-indeks-alt">Akçaabat Gazetesi</div>
                 </a>
               </div>
             </div>
@@ -351,14 +403,14 @@
     </section>
 
     <!-- ======================================================================
-         ÖZEL EKLENEN BÖLÜM: Koyu Orman Yeşili Akademik Vizyon Şeridi
+         ÖZEL EKLENEN BÖLÜM: Koyu Orman Yeşili Akademik & Atölye Vizyon Şeridi
          ====================================================================== -->
     <section class="koyu-manifesto-seridi py-4">
       <div class="container">
         <div class="row align-items-center g-3">
           <div class="col-lg-3">
             <span class="small text-uppercase fw-semibold" style="letter-spacing: 0.12em; color: var(--hardal-sarisi);">
-              Araştırma Eksenleri (AVESIS)
+              Çalışma &amp; Üretim Eksenleri
             </span>
           </div>
           <div class="col-lg-9">
@@ -367,9 +419,9 @@
               <span class="d-none d-sm-inline">&bull;</span>
               <span><i class="bi bi-layers me-1" style="color: var(--hardal-sarisi);"></i>SCAMPER Yaratıcı Öğrenme Modeli</span>
               <span class="d-none d-sm-inline">&bull;</span>
-              <span><i class="bi bi-tree me-1" style="color: var(--hardal-sarisi);"></i>Sürdürülebilir Mimarlık</span>
-              <span class="d-none d-sm-inline">&bull;</span>
               <span><i class="bi bi-scissors me-1" style="color: var(--hardal-sarisi);"></i>Doğal Deri Atölyesi</span>
+              <span class="d-none d-sm-inline">&bull;</span>
+              <span><i class="bi bi-newspaper me-1" style="color: var(--hardal-sarisi);"></i>Akçaabat Gazetesi Köşe Yazıları</span>
             </div>
           </div>
         </div>
@@ -377,13 +429,13 @@
     </section>
 
     <!-- ======================================================================
-         MYRESUME ŞABLONUNDAN UYARLANAN: Kronolojik Akademik Yolculuk Özeti
+         AKADEMİ İÇİ — BÖLÜM 01: Kronolojik Akademik Yolculuk Özeti
          ====================================================================== -->
     <section class="py-5 mt-3">
       <div class="container">
         <div class="row g-5">
           <div class="col-lg-4">
-            <span class="bolum-ust-etiket">Kronolojik Akış</span>
+            <span class="bolum-ust-etiket">Akademi İçi &bull; Kronolojik Akış</span>
             <h2 class="h1 mb-3">Başlangıçtan Günümüze Akademik Yolculuk</h2>
             <p class="mb-4" style="color: var(--ikincil-metin);">
               Eğitim basamakları ve akademik görev süreçleri; 2006 yılında başlayan mimarlık lisans eğitiminden günümüzdeki Dr. Öğr. Üyesi kadrosuna kadar zaman sırasıyla yapılandırılmıştır.
@@ -445,14 +497,14 @@
     </section>
 
     <!-- ======================================================================
-         ZENBLOG SINGLE-POST UYARLAMASI: Öne Çıkan Hakemli Makale & Yayınlar
+         AKADEMİ İÇİ — BÖLÜM 02: Öne Çıkan Hakemli Makale & Yayınlar
          ====================================================================== -->
     <section class="py-5">
       <div class="container">
         <div class="makale-okuma-paftasi">
           <div class="row g-4 align-items-center">
             <div class="col-lg-8">
-              <span class="bolum-ust-etiket">Öne Çıkan Hakemli Makale &bull; 2024</span>
+              <span class="bolum-ust-etiket">Akademi İçi &bull; Öne Çıkan Hakemli Makale &bull; 2024</span>
               <h2 class="h2 mb-3">
                 “SCAMPER” as a Supportive Model for Transferring Design Studio Learning Outcomes
               </h2>
@@ -477,13 +529,13 @@
     </section>
 
     <!-- ======================================================================
-         PHOTOFOLIO ŞABLONUNDAN UYARLANAN: Deri Atölyesi Görsel Vitrini Seçkisi
+         AKADEMİ DIŞI — BÖLÜM 01: Deri Atölyesi Görsel Vitrini Seçkisi
          ====================================================================== -->
-    <section class="py-5">
+    <section class="py-5 border-top yayin-ust-ayirici">
       <div class="container">
         <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
           <div>
-            <span class="bolum-ust-etiket">Zanaat &amp; Form</span>
+            <span class="bolum-ust-etiket">Akademi Dışı &bull; Zanaat &amp; Form</span>
             <h2 class="h1 mb-0">Deri Atölyesi Seçkisi</h2>
           </div>
           <a href="deri-atolyesi.html" class="btn btn-mimari-cerceve">
@@ -536,9 +588,70 @@
         </div>
       </div>
     </section>
+
+    <!-- ======================================================================
+         AKADEMİ DIŞI — BÖLÜM 02: Akçaabat Gazetesi Köşe Yazıları Seçkisi
+         ====================================================================== -->
+    <section class="py-5 border-top yayin-ust-ayirici">
+      <div class="container">
+        <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
+          <div>
+            <span class="bolum-ust-etiket">Akademi Dışı &bull; Edebiyat &amp; Düşünce</span>
+            <h2 class="h1 mb-0">Akçaabat Gazetesi Köşe Yazıları</h2>
+          </div>
+          <a href="kose-yazilari.html" class="btn btn-orman" data-imlec-etiket="TÜM KÖŞE YAZILARINI AÇ">
+            Tüm Köşe Yazılarını İncele (5) <i class="bi bi-arrow-right ms-2"></i>
+          </a>
+        </div>
+
+        <div class="row g-4">
+          <!-- Öne Çıkan Yazı 1 -->
+          <div class="col-md-4">
+            <article class="arastirma-pafta-karti d-flex flex-column">
+              <span class="small text-uppercase fw-bold d-block mb-2 yayin-vurgu-renk">27.06.2025 &bull; Seri Açılışı</span>
+              <h3 class="h4 mb-2">MERHABA, BEN PELİN...</h3>
+              <p class="small mb-3 yayin-alt-metin">
+                Öğrencilikten serbest mimarlığa, deri tasarım atölyesinden akademisyenliğe uzanan yaşam duraklarını tanıtan açılış denemesi.
+              </p>
+              <a href="https://akcaabatgazetesi.com.tr/kose-yazilari/_merhaba_ben_pelin-811" target="_blank" rel="noopener noreferrer" class="small fw-semibold yayin-ana-renk mt-auto">
+                Akçaabat Gazetesi'nde Oku <i class="bi bi-arrow-up-right"></i>
+              </a>
+            </article>
+          </div>
+
+          <!-- Öne Çıkan Yazı 2 -->
+          <div class="col-md-4">
+            <article class="arastirma-pafta-karti d-flex flex-column">
+              <span class="small text-uppercase fw-bold d-block mb-2 yayin-vurgu-renk">11.07.2025 &bull; Üniversite Yılları</span>
+              <h3 class="h4 mb-2">MESLEK EDİNMEK Mİ, KİMLİK KAZANMAK MI?</h3>
+              <p class="small mb-3 yayin-alt-metin">
+                Üniversite yıllarını yalnızca meslek edinmenin ötesinde çok yönlü düşünme ve kendi iç sesini bulma süreci olarak ele alan yazı.
+              </p>
+              <a href="https://akcaabatgazetesi.com.tr/kose-yazilari/meslek_edinmek_mi_kimlik_kazanmak_mi-818" target="_blank" rel="noopener noreferrer" class="small fw-semibold yayin-ana-renk mt-auto">
+                Akçaabat Gazetesi'nde Oku <i class="bi bi-arrow-up-right"></i>
+              </a>
+            </article>
+          </div>
+
+          <!-- Öne Çıkan Yazı 3 -->
+          <div class="col-md-4">
+            <article class="arastirma-pafta-karti d-flex flex-column">
+              <span class="small text-uppercase fw-bold d-block mb-2 yayin-vurgu-renk">24.07.2025 &bull; Seri Kapanışı</span>
+              <h3 class="h4 mb-2">BÜYÜMEK Mİ, BÜYÜTMEK Mİ?</h3>
+              <p class="small mb-3 yayin-alt-metin">
+                Çocuklarını, öğrencilerini ve fikirlerini büyütürken insanın kendi içindeki büyüme yolculuğunu anlatan serinin son yazısı.
+              </p>
+              <a href="https://akcaabatgazetesi.com.tr/kose-yazilari/buyumek_mi_buyutmek_mi-825" target="_blank" rel="noopener noreferrer" class="small fw-semibold yayin-ana-renk mt-auto">
+                Akçaabat Gazetesi'nde Oku <i class="bi bi-arrow-up-right"></i>
+              </a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
-   <!-- ORTAK ALT BİLGİ (FOOTER) -->
+  <!-- ORTAK ALT BİLGİ (FOOTER) -->
   <footer class="site-footer">
     <div class="container">
       <div class="row g-4 pb-4 border-bottom border-secondary border-opacity-25">
@@ -548,7 +661,7 @@
             Samsun Üniversitesi, Mimarlık ve Tasarım Fakültesi, Mimarlık Bölümü
           </p>
           <p class="small mb-3 opacity-75">
-            Mimari tasarım eğitimi, sürdürülebilir mimarlık araştırmaları ve özgün deri atölyesi üretimleri.
+            Mimari tasarım eğitimi, sürdürülebilir mimarlık araştırmaları, deri atölyesi üretimleri ve köşe yazıları.
           </p>
           <!-- Footer Sosyal Medya ve E-Posta Hızlı İkonları -->
           <div class="d-flex flex-wrap gap-2">
@@ -568,15 +681,16 @@
           <h4 class="h6 text-uppercase mb-3 footer-baslik-altin">Sayfalar</h4>
           <ul class="list-unstyled small d-grid gap-2">
             <li><a href="index.html">Ana Sayfa</a></li>
-            <li><a href="akademik.html">Kronolojik Akademik Geçmiş</a></li>
-            <li><a href="yayinlar.html">Yayınlar &amp; Makaleler</a></li>
-            <li><a href="deri-atolyesi.html">Deri Atölyesi Vitrini</a></li>
+            <li><a href="akademik.html">Kronolojik Geçmiş (Akademi İçi)</a></li>
+            <li><a href="yayinlar.html">Yayınlar &amp; Makaleler (Akademi İçi)</a></li>
+            <li><a href="deri-atolyesi.html">Deri Atölyesi (Akademi Dışı)</a></li>
+            <li><a href="kose-yazilari.html">Köşe Yazıları (Akademi Dışı)</a></li>
             <li><a href="iletisim.html">İletişim</a></li>
           </ul>
         </div>
 
         <div class="col-sm-6 col-lg-4">
-          <h4 class="h6 text-uppercase mb-3 footer-baslik-altin">Akademik Kaynaklar</h4>
+          <h4 class="h6 text-uppercase mb-3 footer-baslik-altin">Akademik &amp; Editoryal Kaynaklar</h4>
           <ul class="list-unstyled small d-grid gap-2">
             <li>
               <a href="https://avesis.samsun.edu.tr" target="_blank" rel="noopener noreferrer">
@@ -586,6 +700,11 @@
             <li>
               <a href="https://mimarlik.samsun.edu.tr" target="_blank" rel="noopener noreferrer">
                 <i class="bi bi-building me-1"></i>SAMÜ Mimarlık ve Tasarım Fakültesi
+              </a>
+            </li>
+            <li>
+              <a href="https://akcaabatgazetesi.com.tr/kose-yazilari/_merhaba_ben_pelin-811" target="_blank" rel="noopener noreferrer">
+                <i class="bi bi-newspaper me-1"></i>Akçaabat Gazetesi &bull; Olmak ya da Olmamak
               </a>
             </li>
           </ul>

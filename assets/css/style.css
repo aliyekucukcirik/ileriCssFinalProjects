@@ -2242,3 +2242,37 @@ a.arastirma-pafta-karti:hover .yayin-ana-renk i {
   color: #ffffff !important;
   transform: translateY(-2px);
 }
+
+/* Açılır Menü (Dropdown) Mimari Pafta Uyumu */
+.mimari-navbar .dropdown-menu {
+  background-color: var(--kagit-zemini, #fcfaf5);
+  border: 1px solid var(--ince-cizgi, #ded7c8) !important;
+  border-radius: 0;
+  padding: 0.35rem 0;
+  margin-top: 0.4rem;
+}
+.mimari-navbar .dropdown-item {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--ana-metin, #1e2421);
+  padding: 0.55rem 1.1rem;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+.mimari-navbar .dropdown-item:hover,
+.mimari-navbar .dropdown-item.active {
+  background-color: var(--orman-yesili, #1b4332);
+  color: #ffffff;
+}
+.mimari-preloader[data-mevcut-sayfa="kose-yazilari"] .sayfa-cizim-grup[data-sayfa="kose-yazilari"],
+.sayfa-gecis-katmani[data-hedef-sayfa="kose-yazilari"] .sayfa-cizim-grup[data-sayfa="kose-yazilari"] {
+  display: block;
+}
+
+mimari-navbar .dropdown-menu {
+  display: none;
+  position: absolute;
+  z-index: 1050;
+}
+.mimari-navbar .dropdown-menu.show {
+  display: block;
+}
