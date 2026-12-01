@@ -693,3 +693,31 @@
     if (aciklamaEl) aciklamaEl.textContent = aciklama;
   });
 })();
+/* Köşe Yazıları Sayfası: Seri Akışı / Yeniden Eskiye Sıralama */
+document.addEventListener('DOMContentLoaded', function () {
+  const siralamaButonlari = document.querySelectorAll('[data-yazi-sirala]');
+  const yaziIzgara = document.getElementById('koseYazilariIzgara');
+
+  if (siralamaButonlari.length && yaziIzgara) {
+    siralamaButonlari.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        siralamaButonlari.forEach(function (b) { b.classList.remove('aktif'); });
+        btn.classList.add('aktif');
+
+        const mod = btn.getAttribute('data-yazi-sirala');
+        const ogeler = Array.from(yaziIzgara.querySelectorAll('.kose-yazi-oge'));
+
+        ogeler.sort(function (a, b) {
+          if (mod === 'yeni') {
+            return Number(b.getAttribute('data-tarih')) - Number(a.getAttribute('data-tarih'));
+          }
+          return Number(a.getAttribute('data-seri')) - Number(b.getAttribute('data-seri'));
+        });
+
+        ogeler.forEach(function (oge) {
+          yaziIzgara.appendChild(oge);
+        });
+      });
+    });
+  }
+});

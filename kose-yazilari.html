@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Köşe Yazıları (Akçaabat Gazetesi) | Dr. Öğr. Üyesi Pelin Durmuş Hocaoğlu</title>
+  <meta name="description" content="Dr. Öğr. Üyesi Pelin Durmuş Hocaoğlu'nun Akçaabat Gazetesi 'Olmak ya da Olmamak' köşesinde yayımlanan deneme ve düşünce yazıları seçkisi.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- Editoryal ve Mimari Tipografi (Google Fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- Sayfa Kaydırma İlerleme Çizgisi -->
+  <div class="mimari-ilerleme-cubugu" aria-hidden="true">
+    <div id="mimariIlerlemeDolgu" class="mimari-ilerleme-dolgu"></div>
+  </div>
+
+  <!-- F5 / Açılışta Sayfaya Özel Mimari Çizim Ekranı -->
+  <div id="mimariPreloader" class="mimari-preloader" data-mevcut-sayfa="kose-yazilari" aria-hidden="true">
+    <div class="mimari-cizim-kutu">
+      <svg id="acilisSvgSahne" viewBox="0 0 380 220" role="presentation">
+        <!-- Ana Sayfa -->
+        <g class="sayfa-cizim-grup" data-sayfa="index">
+          <line class="cizgi-zemin" x1="28" y1="184" x2="352" y2="184" />
+          <polygon class="cizgi-vurgu" points="74,84 128,44 182,84" />
+          <rect class="cizgi-dolgu" x="84" y="84" width="88" height="100" />
+          <rect class="cizgi-detay" x="100" y="102" width="18" height="22" />
+          <rect class="cizgi-detay" x="138" y="102" width="18" height="22" />
+          <rect class="cizgi-detay" x="100" y="138" width="18" height="22" />
+          <rect class="cizgi-detay" x="138" y="138" width="18" height="22" />
+          <rect class="cizgi-ana" x="172" y="114" width="116" height="70" />
+          <rect class="cizgi-detay" x="196" y="132" width="24" height="22" />
+          <rect class="cizgi-detay" x="236" y="132" width="24" height="22" />
+        </g>
+
+        <!-- Kronolojik Geçmiş -->
+        <g class="sayfa-cizim-grup" data-sayfa="akademik">
+          <line class="cizgi-zemin" x1="32" y1="184" x2="348" y2="184" />
+          <rect class="cizgi-ana" x="62" y="136" width="66" height="48" />
+          <rect class="cizgi-dolgu" x="142" y="104" width="74" height="80" />
+          <rect class="cizgi-ana" x="230" y="68" width="84" height="116" />
+          <line class="cizgi-vurgu" x1="230" y1="68" x2="314" y2="68" />
+          <rect class="cizgi-detay" x="248" y="88" width="18" height="20" />
+          <rect class="cizgi-detay" x="278" y="88" width="18" height="20" />
+          <rect class="cizgi-detay" x="248" y="122" width="18" height="20" />
+          <rect class="cizgi-detay" x="278" y="122" width="18" height="20" />
+        </g>
+
+        <!-- Yayınlar & Makaleler -->
+        <g class="sayfa-cizim-grup" data-sayfa="yayinlar">
+          <line class="cizgi-zemin" x1="46" y1="176" x2="334" y2="176" />
+          <path class="cizgi-dolgu" d="M190,56 C150,48 106,54 74,66 L74,172 C106,160 150,154 190,162 Z" />
+          <path class="cizgi-ana" d="M190,56 C230,48 274,54 306,66 L306,172 C274,160 230,154 190,162 Z" />
+          <line class="cizgi-vurgu" x1="190" y1="56" x2="190" y2="162" />
+          <line class="cizgi-detay" x1="96" y1="88" x2="166" y2="82" />
+          <line class="cizgi-detay" x1="96" y1="112" x2="166" y2="106" />
+          <line class="cizgi-detay" x1="214" y1="82" x2="284" y2="88" />
+          <line class="cizgi-detay" x1="214" y1="106" x2="284" y2="112" />
+        </g>
+
+        <!-- Deri Atölyesi -->
+        <g class="sayfa-cizim-grup" data-sayfa="deri-atolyesi">
+          <line class="cizgi-zemin" x1="48" y1="184" x2="332" y2="184" />
+          <path class="cizgi-vurgu" d="M150,86 L150,62 C150,50 230,50 230,62 L230,86" />
+          <rect class="cizgi-dolgu" x="108" y="86" width="164" height="98" rx="4" />
+          <line class="cizgi-ana" x1="108" y1="118" x2="272" y2="118" />
+          <rect class="cizgi-detay" x="178" y="108" width="24" height="20" />
+        </g>
+
+        <!-- Köşe Yazıları: Gazete paftası ve yazı çizgileri -->
+        <g class="sayfa-cizim-grup" data-sayfa="kose-yazilari">
+          <line class="cizgi-zemin" x1="44" y1="184" x2="336" y2="184" />
+          <rect class="cizgi-dolgu" x="88" y="54" width="204" height="130" />
+          <line class="cizgi-vurgu" x1="112" y1="78" x2="268" y2="78" />
+          <rect class="cizgi-detay" x="112" y="96" width="68" height="64" />
+          <line class="cizgi-ana" x1="196" y1="102" x2="268" y2="102" />
+          <line class="cizgi-ana" x1="196" y1="122" x2="268" y2="122" />
+          <line class="cizgi-ana" x1="196" y1="142" x2="252" y2="142" />
+        </g>
+
+        <!-- İletişim -->
+        <g class="sayfa-cizim-grup" data-sayfa="iletisim">
+          <line class="cizgi-zemin" x1="36" y1="184" x2="344" y2="184" />
+          <rect class="cizgi-ana" x="78" y="122" width="84" height="62" />
+          <rect class="cizgi-ana" x="218" y="110" width="84" height="74" />
+          <path class="cizgi-vurgu" d="M190,156 C190,156 154,116 154,86 C154,66 170,50 190,50 C210,50 226,66 226,86 C226,116 190,156 190,156 Z" />
+          <circle class="cizgi-detay" cx="190" cy="86" r="11" />
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Navbar Linklerine Tıklayınca Çalışan Geçiş Sahnesi -->
+  <div id="sayfaGecisKatmani" class="sayfa-gecis-katmani" aria-hidden="true">
+    <div class="mimari-cizim-kutu">
+      <svg id="gecisSvgSahne" viewBox="0 0 380 220" role="presentation">
+        <g class="sayfa-cizim-grup" data-sayfa="index">
+          <line class="cizgi-zemin" x1="28" y1="184" x2="352" y2="184" />
+          <polygon class="cizgi-vurgu" points="74,84 128,44 182,84" />
+          <rect class="cizgi-dolgu" x="84" y="84" width="88" height="100" />
+          <rect class="cizgi-detay" x="100" y="102" width="18" height="22" />
+          <rect class="cizgi-detay" x="138" y="102" width="18" height="22" />
+          <rect class="cizgi-detay" x="100" y="138" width="18" height="22" />
+          <rect class="cizgi-detay" x="138" y="138" width="18" height="22" />
+          <rect class="cizgi-ana" x="172" y="114" width="116" height="70" />
+          <rect class="cizgi-detay" x="196" y="132" width="24" height="22" />
+          <rect class="cizgi-detay" x="236" y="132" width="24" height="22" />
+        </g>
+        <g class="sayfa-cizim-grup" data-sayfa="akademik">
+          <line class="cizgi-zemin" x1="32" y1="184" x2="348" y2="184" />
+          <rect class="cizgi-ana" x="62" y="136" width="66" height="48" />
+          <rect class="cizgi-dolgu" x="142" y="104" width="74" height="80" />
+          <rect class="cizgi-ana" x="230" y="68" width="84" height="116" />
+          <line class="cizgi-vurgu" x1="230" y1="68" x2="314" y2="68" />
+          <rect class="cizgi-detay" x="248" y="88" width="18" height="20" />
+          <rect class="cizgi-detay" x="278" y="88" width="18" height="20" />
+          <rect class="cizgi-detay" x="248" y="122" width="18" height="20" />
+          <rect class="cizgi-detay" x="278" y="122" width="18" height="20" />
+        </g>
+        <g class="sayfa-cizim-grup" data-sayfa="yayinlar">
+          <line class="cizgi-zemin" x1="46" y1="176" x2="334" y2="176" />
+          <path class="cizgi-dolgu" d="M190,56 C150,48 106,54 74,66 L74,172 C106,160 150,154 190,162 Z" />
+          <path class="cizgi-ana" d="M190,56 C230,48 274,54 306,66 L306,172 C274,160 230,154 190,162 Z" />
+          <line class="cizgi-vurgu" x1="190" y1="56" x2="190" y2="162" />
+          <line class="cizgi-detay" x1="96" y1="88" x2="166" y2="82" />
+          <line class="cizgi-detay" x1="96" y1="112" x2="166" y2="106" />
+          <line class="cizgi-detay" x1="214" y1="82" x2="284" y2="88" />
+          <line class="cizgi-detay" x1="214" y1="106" x2="284" y2="112" />
+        </g>
+        <g class="sayfa-cizim-grup" data-sayfa="deri-atolyesi">
+          <line class="cizgi-zemin" x1="48" y1="184" x2="332" y2="184" />
+          <path class="cizgi-vurgu" d="M150,86 L150,62 C150,50 230,50 230,62 L230,86" />
+          <rect class="cizgi-dolgu" x="108" y="86" width="164" height="98" rx="4" />
+          <line class="cizgi-ana" x1="108" y1="118" x2="272" y2="118" />
+          <rect class="cizgi-detay" x="178" y="108" width="24" height="20" />
+        </g>
+        <g class="sayfa-cizim-grup" data-sayfa="kose-yazilari">
+          <line class="cizgi-zemin" x1="44" y1="184" x2="336" y2="184" />
+          <rect class="cizgi-dolgu" x="88" y="54" width="204" height="130" />
+          <line class="cizgi-vurgu" x1="112" y1="78" x2="268" y2="78" />
+          <rect class="cizgi-detay" x="112" y="96" width="68" height="64" />
+          <line class="cizgi-ana" x1="196" y1="102" x2="268" y2="102" />
+          <line class="cizgi-ana" x1="196" y1="122" x2="268" y2="122" />
+          <line class="cizgi-ana" x1="196" y1="142" x2="252" y2="142" />
+        </g>
+        <g class="sayfa-cizim-grup" data-sayfa="iletisim">
+          <line class="cizgi-zemin" x1="36" y1="184" x2="344" y2="184" />
+          <rect class="cizgi-ana" x="78" y="122" width="84" height="62" />
+          <rect class="cizgi-ana" x="218" y="110" width="84" height="74" />
+          <path class="cizgi-vurgu" d="M190,156 C190,156 154,116 154,86 C154,66 170,50 190,50 C210,50 226,66 226,86 C226,116 190,156 190,156 Z" />
+          <circle class="cizgi-detay" cx="190" cy="86" r="11" />
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Üst Kurumsal Bilgi Şeridi -->
+  <div class="ust-bilgi-seridi">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <span>Akademi Dışı Seçki &bull; Akçaabat Gazetesi &ldquo;Olmak ya da Olmamak&rdquo; Köşesi</span>
+      <span>Dr. Öğr. Üyesi Pelin Durmuş Hocaoğlu &bull; Deneme &amp; Yaşam Durakları Serisi</span>
+    </div>
+  </div>
+
+  <!-- Mimari Pafta Antetli ve Ölçek Cetvelli Navbar -->
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg mimari-navbar" aria-label="Ana Gezinme Menüsü">
+      <div class="container">
+        <a class="mimari-antet-marka" href="index.html">
+          <span class="antet-kod">PAFTA // SAMÜ-MİM</span>
+          <span class="antet-isim">Dr. Öğr. Üyesi Pelin Durmuş Hocaoğlu</span>
+          <span class="antet-alt">Mimarlık Bölümü &bull; Akademi İçi &amp; Akademi Dışı</span>
+        </a>
+
+        <button class="navbar-toggler mimari-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#anaMenu" aria-controls="anaMenu" aria-expanded="false" aria-label="Menüyü Aç">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="anaMenu">
+          <ul class="navbar-nav mimari-nav-listesi align-items-lg-center mt-3 mt-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">
+                <span class="nav-pafta-no">01</span>
+                <span class="nav-etiket">Ana Sayfa</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="akademik.html">
+                <span class="nav-pafta-no">02 // AKADEMİ İÇİ</span>
+                <span class="nav-etiket">Kronolojik Geçmiş</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="yayinlar.html">
+                <span class="nav-pafta-no">03 // AKADEMİ İÇİ</span>
+                <span class="nav-etiket">Yayınlar &amp; Makaleler</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="deri-atolyesi.html">
+                <span class="nav-pafta-no">04 // AKADEMİ DIŞI</span>
+                <span class="nav-etiket">Deri Atölyesi</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="kose-yazilari.html">
+                <span class="nav-pafta-no">05 // AKADEMİ DIŞI</span>
+                <span class="nav-etiket">Köşe Yazıları</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="iletisim.html">
+                <span class="nav-pafta-no">06</span>
+                <span class="nav-etiket">İletişim</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Mimari Blueprint Köşe Yazıları Başlığı -->
+    <section class="mimari-blueprint-hero py-5">
+      <div class="mimari-pusula-halka" aria-hidden="true"></div>
+      <div class="container py-lg-3 position-relative">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-8">
+            <span class="bolum-ust-etiket">Pafta 05 &bull; Akademi Dışı &bull; Akçaabat Gazetesi Arşivi</span>
+            <h1 class="display-4 mb-3">Olmak ya da Olmamak: Denemeler ve Yaşam Durakları</h1>
+            <p class="lead mb-0 yayin-alt-metin">
+              Akademik yayınların ve stüdyo çizimlerinin ötesinde; öğrencilikten meslek hayatına, gençlik heyecanından annelik ve üretme yolculuğuna uzanan durakların kaleme alındığı <strong>Akçaabat Gazetesi</strong> köşe yazıları seçkisi.
+            </p>
+          </div>
+
+          <!-- Sağ Gazete Künyesi ve Arşiv Kartı -->
+          <div class="col-lg-4">
+            <div class="yazar-rozet-karti">
+              <span class="small text-uppercase fw-bold d-block mb-1 yayin-vurgu-renk">Köşe Başlığı // Akçaabat Gazetesi</span>
+              <strong class="d-block mb-1 yayin-ana-renk">OLMAK YA DA OLMAMAK</strong>
+              <p class="small mb-3 yayin-alt-metin">
+                Haziran – Temmuz 2025 döneminde yayımlanan 5 bölümlük deneme dizisi. Her kart üzerinden gazetedeki orijinal yazıya doğrudan ulaşabilirsiniz.
+              </p>
+              <a href="https://akcaabatgazetesi.com.tr/kose-yazilari/_merhaba_ben_pelin-811" target="_blank" rel="noopener noreferrer" class="btn btn-orman btn-sm w-100" data-imlec-etiket="İLK YAZIYI GAZETEDE AÇ">
+                <i class="bi bi-newspaper me-1"></i>Serinin İlk Yazısını Aç
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Alt Editoryal Ölçek Cetveli -->
+        <div class="mimari-kot-cetveli mt-4 pt-3 d-none d-md-flex justify-content-between align-items-center" aria-hidden="true">
+          <span>MECRA // AKÇAABAT GAZETESİ</span>
+          <span>KÖŞE // OLMAK YA DA OLMAMAK</span>
+          <span>DÖNEM // 27.06.2025 – 24.07.2025</span>
+          <span>SERİ // 5 YAZILIK DÜŞÜNCE DİZİSİ</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editoryal Okuma Akışı ve Sıralama Kontrolü -->
+    <section class="py-5">
+      <div class="container">
+        <!-- Üst Kontrol Şeridi -->
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4 pb-3 border-bottom yayin-ust-ayirici">
+          <div>
+            <span class="small text-uppercase fw-bold d-block yayin-vurgu-renk">YAYIMLANMIŞ KÖŞE YAZILARI (5 ESER)</span>
+            <span class="small yayin-alt-metin">Yazıları okuma serisi sırasıyla (1'den 5'e) veya en yeni tarihten eskiye göre sıralayabilirsiniz.</span>
+          </div>
+
+          <div class="d-flex flex-wrap gap-2" role="group" aria-label="Köşe yazısı sıralama">
+            <button type="button" class="yayin-filtre-btn aktif" data-yazi-sirala="seri" data-imlec-etiket="SERİ AKIŞINA GÖRE">
+              <i class="bi bi-list-ol me-1"></i>Seri Akışı (1 → 5)
+            </button>
+            <button type="button" class="yayin-filtre-btn" data-yazi-sirala="yeni" data-imlec-etiket="EN YENİDEN ESKİYE">
+              <i class="bi bi-sort-down me-1"></i>Yeniden Eskiye
+            </button>
+          </div>
+        </div>
+
+        <!-- Öne Çıkan Başlangıç Yazısı (Pafta Vitrini) -->
+        <article class="makale-okuma-paftasi yayin-tez-vurgu mb-5 position-relative">
+          <span class="pafta-filigran-no" aria-hidden="true">01</span>
+          <div class="row g-4 align-items-center">
+            <div class="col-lg-8">
+              <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+                <span class="yil-rozeti">27.06.2025 &bull; 14:00</span>
+                <span class="yayin-indeks-etiket">SERİ BAŞLANGIÇ YAZISI // BÖLÜM 01</span>
+                <span class="yayin-pafta-kod">AKÇAABAT GAZETESİ</span>
+              </div>
+              <h2 class="h1 mb-2">MERHABA, BEN PELİN...</h2>
+              <p class="small fw-semibold mb-3 yayin-vurgu-renk">
+                Olmak ya da Olmamak &bull; Dr. Mimar Pelin Durmuş Hocaoğlu
+              </p>
+              <p class="mb-0 yayin-alt-metin">
+                KTÜ Mimarlık Bölümü'ndeki öğrencilik yıllarından serbest mimarlık ofisine, Akçaabat-Orta Mahalle'de kurulan deri tasarım atölyesinden akademisyenliğe uzanan yaşam duraklarını tanıtan; öğrenci, genç, kadın ve akademisyen olma hallerini samimi bir dille ele alan serinin açılış yazısı.
+              </p>
+            </div>
+            <div class="col-lg-4 text-lg-end">
+              <a href="https://akcaabatgazetesi.com.tr/kose-yazilari/_merhaba_ben_pelin-811" target="_blank" rel="noopener noreferrer" class="btn btn-orman" data-imlec-etiket="GAZETEDE OKU">
+                Akçaabat Gazetesi'nde Oku <i class="bi bi-box-arrow-up-right ms-2"></i>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5 Yazılık Tam Kronolojik & Editoryal Kart Listesi -->
+        <div id="koseYazilariIzgara" class="row g-4">
+
+          <!-- YAZI 01: 27.06.2025 -->
+          <div class="col-12 col-lg-6 kose-yazi-oge" data-seri="1" data-tarih="20250627">
+            <article class="arastirma-pafta-karti d-flex flex-column position-relative">
+              <span class="pafta-filigran-no" aria-hidden="true">01</span>
+              <div class="kronoloji-ust-satir">
+                <span class="kronoloji-tarih-etiketi"><i class="bi bi-calendar-event"></i>27.06.2025 &bull; 14:00</span>
+                <span class="kronoloji-konu-etiketi">Bölüm 01 // Tanışma</span>
+              </div>
+
+              <h3 class="h3 mb-2">MERHABA, BEN PELİN...</h3>
+              <p class="small fw-semibold mb-2 yayin-vurgu-renk">
+                Akçaabat Gazetesi &bull; Olmak ya da Olmamak
+              </p>
+              <p class="small mb-4 yayin-alt-metin">
+                Geçmiş ile gelecek arasındaki köprüde durarak; üniversitede öğrenci olmayı, sektörde genç olmayı, kadın olmayı ve akademisyenlik yolculuğunu okuyucuyla buluşturan giriş denemesi.
+              </p>
+
+              <div class="mt-auto pt-3 border-top yayin-ust-ayirici d-flex flex-wrap justify-content-between align-items-center gap-2">
+                <span class="yayin-pafta-kod">YAZI NO // 811</span>
+                <a href="https://akcaabatgazetesi.com.tr/kose-yazilari/_merhaba_ben_pelin-811" target="_blank" rel="noopener noreferrer" class="btn btn-orman btn-sm" data-imlec-etiket="YAZIYI AÇ">
+                  Yazıyı Oku <i class="bi bi-arrow-up-right ms-1"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- YAZI 02: 03.07.2025 -->
+          <div class="col-12 col-lg-6 kose-yazi-oge" data-seri="2" data-tarih="20250703">
+            <article class="arastirma-pafta-karti d-flex flex-column position-relative">
+              <span class="pafta-filigran-no" aria-hidden="true">02</span>
+              <div class="kronoloji-ust-satir">
+                <span class="kronoloji-tarih-etiketi"><i class="bi bi-calendar-event"></i>03.07.2025 &bull; 14:27</span>
+                <span class="kronoloji-konu-etiketi">Bölüm 02 // Eğitim &amp; Potansiyel</span>
+              </div>
+
+              <h3 class="h3 mb-2">SINAV BAŞARISI MI, HAYAT BECERİSİ Mİ?</h3>
+              <p class="small fw-semibold mb-2 yayin-vurgu-renk">
+                Akçaabat Gazetesi &bull; Olmak ya da Olmamak
+              </p>
+              <p class="small mb-4 yayin-alt-metin">
+                Lise yıllarından üniversite eşiğine uzanan süreçte sınav odaklı yarış ile bireyin kendi potansiyelini, ilgi alanlarını ve hayat becerilerini keşfetmesi arasındaki dengeyi sorgulayan yazı.
+              </p>
+
+              <div class="mt-auto pt-3 border-top yayin-ust-ayirici d-flex flex-wrap justify-content-between align-items-center gap-2">
+                <span class="yayin-pafta-kod">YAZI NO // 814</span>
+                <a href="https://akcaabatgazetesi.com.tr/kose-yazilari/_sinav_basarisi_mi_hayat_becerisi_mi-814" target="_blank" rel="noopener noreferrer" class="btn btn-orman btn-sm" data-imlec-etiket="YAZIYI AÇ">
+                  Yazıyı Oku <i class="bi bi-arrow-up-right ms-1"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- YAZI 03: 11.07.2025 -->
+          <div class="col-12 col-lg-6 kose-yazi-oge" data-seri="3" data-tarih="20250711">
+            <article class="arastirma-pafta-karti d-flex flex-column position-relative">
+              <span class="pafta-filigran-no" aria-hidden="true">03</span>
+              <div class="kronoloji-ust-satir">
+                <span class="kronoloji-tarih-etiketi"><i class="bi bi-calendar-event"></i>11.07.2025 &bull; 11:42</span>
+                <span class="kronoloji-konu-etiketi">Bölüm 03 // Üniversite Yılları</span>
+              </div>
+
+              <h3 class="h3 mb-2">MESLEK EDİNMEK Mİ, KİMLİK KAZANMAK MI?</h3>
+              <p class="small fw-semibold mb-2 yayin-vurgu-renk">
+                Akçaabat Gazetesi &bull; Olmak ya da Olmamak
+              </p>
+              <p class="small mb-4 yayin-alt-metin">
+                Üniversite eğitimini yalnızca bir diploma ve meslek basamağı olarak değil; çok yönlü düşünme, kendini tanıma ve kişisel kimlik inşa etme alanı olarak ele alan değerlendirme.
+              </p>
+
+              <div class="mt-auto pt-3 border-top yayin-ust-ayirici d-flex flex-wrap justify-content-between align-items-center gap-2">
+                <span class="yayin-pafta-kod">YAZI NO // 818</span>
+                <a href="https://akcaabatgazetesi.com.tr/kose-yazilari/meslek_edinmek_mi_kimlik_kazanmak_mi-818" target="_blank" rel="noopener noreferrer" class="btn btn-orman btn-sm" data-imlec-etiket="YAZIYI AÇ">
+                  Yazıyı Oku <i class="bi bi-arrow-up-right ms-1"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- YAZI 04: 18.07.2025 -->
+          <div class="col-12 col-lg-6 kose-yazi-oge" data-seri="4" data-tarih="20250718">
+            <article class="arastirma-pafta-karti d-flex flex-column position-relative">
+              <span class="pafta-filigran-no" aria-hidden="true">04</span>
+              <div class="kronoloji-ust-satir">
+                <span class="kronoloji-tarih-etiketi"><i class="bi bi-calendar-event"></i>18.07.2025 &bull; 12:55</span>
+                <span class="kronoloji-konu-etiketi">Bölüm 04 // Meslek &amp; Saha</span>
+              </div>
+
+              <h3 class="h3 mb-2">YILLARIN TECRÜBESİ Mİ, GENÇLİĞİN HEYECANI MI?</h3>
+              <p class="small fw-semibold mb-2 yayin-vurgu-renk">
+                Akçaabat Gazetesi &bull; Olmak ya da Olmamak
+              </p>
+              <p class="small mb-4 yayin-alt-metin">
+                Mezuniyet sonrası mimarlık ofisi kurma deneyimi üzerinden; mesleki tecrübe beklentisi karşısında gençliğin enerjisi, dürüstlüğü ve üretme heyecanının dönüştürücü gücünü anlatan yazı.
+              </p>
+
+              <div class="mt-auto pt-3 border-top yayin-ust-ayirici d-flex flex-wrap justify-content-between align-items-center gap-2">
+                <span class="yayin-pafta-kod">YAZI NO // 823</span>
+                <a href="https://akcaabatgazetesi.com.tr/kose-yazilari/yillarin_tecrubesi_mi_gencligin_heyecani_mi-823" target="_blank" rel="noopener noreferrer" class="btn btn-orman btn-sm" data-imlec-etiket="YAZIYI AÇ">
+                  Yazıyı Oku <i class="bi bi-arrow-up-right ms-1"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- YAZI 05: 24.07.2025 -->
+          <div class="col-12 kose-yazi-oge" data-seri="5" data-tarih="20250724">
+            <article class="arastirma-pafta-karti d-flex flex-column position-relative">
+              <span class="pafta-filigran-no" aria-hidden="true">05</span>
+              <div class="kronoloji-ust-satir">
+                <span class="kronoloji-tarih-etiketi"><i class="bi bi-calendar-event"></i>24.07.2025 &bull; 14:15</span>
+                <span class="kronoloji-konu-etiketi">Bölüm 05 // Seri Kapanış Yazısı</span>
+              </div>
+
+              <h3 class="h3 mb-2">BÜYÜMEK Mİ, BÜYÜTMEK Mİ?</h3>
+              <p class="small fw-semibold mb-2 yayin-vurgu-renk">
+                Akçaabat Gazetesi &bull; Olmak ya da Olmamak
+              </p>
+              <p class="small mb-4 yayin-alt-metin">
+                Annelik, atölye üretimi, yarım kalan hayaller ve akademisyenlik yolculuğu ekseninde; çocuklarını, öğrencilerini ve fikirlerini büyütürken insanın kendi içindeki büyüme serüvenini ele alan serinin kapanış yazısı.
+              </p>
+
+              <div class="mt-auto pt-3 border-top yayin-ust-ayirici d-flex flex-wrap justify-content-between align-items-center gap-2">
+                <span class="yayin-pafta-kod">YAZI NO // 825</span>
+                <a href="https://akcaabatgazetesi.com.tr/kose-yazilari/buyumek_mi_buyutmek_mi-825" target="_blank" rel="noopener noreferrer" class="btn btn-orman btn-sm" data-imlec-etiket="YAZIYI AÇ">
+                  Yazıyı Oku <i class="bi bi-arrow-up-right ms-1"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+
+        </div>
+
+        <!-- Akademi Dışı Diğer Paftaya (Deri Atölyesi) Geçiş Çağrısı -->
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mt-5 pt-4 border-top yayin-ust-ayirici">
+          <p class="mb-0 yayin-alt-metin">
+            Akademi dışı üretimlerin zanaat ve tasarım boyutunu incelemek için <strong>Deri Atölyesi</strong> paftasına göz atabilirsiniz.
+          </p>
+          <a href="deri-atolyesi.html" class="btn btn-mimari-cerceve">
+            Deri Atölyesi Vitrini <i class="bi bi-arrow-right ms-2"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ORTAK ALT BİLGİ (FOOTER) -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4 pb-4 border-bottom border-secondary border-opacity-25">
+        <div class="col-lg-5">
+          <h3 class="h4 text-white mb-2">Dr. Öğr. Üyesi Pelin Durmuş Hocaoğlu</h3>
+          <p class="small mb-2 opacity-75">
+            Samsun Üniversitesi, Mimarlık ve Tasarım Fakültesi, Mimarlık Bölümü
+          </p>
+          <p class="small mb-3 opacity-75">
+            Mimari tasarım eğitimi, bilimsel araştırmalar, deri atölyesi üretimleri ve köşe yazıları.
+          </p>
+          <div class="d-flex flex-wrap gap-2">
+            <a href="mailto:pelin.durmus@samsun.edu.tr" class="footer-sosyal-btn" aria-label="Kurumsal E-Posta" data-imlec-etiket="E-POSTA">
+              <i class="bi bi-envelope-fill"></i>
+            </a>
+            <a href="https://www.instagram.com/pelin.mim/" target="_blank" rel="noopener noreferrer" class="footer-sosyal-btn" aria-label="Instagram" data-imlec-etiket="INSTAGRAM">
+              <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://avesis.samsun.edu.tr/pelin.durmus" target="_blank" rel="noopener noreferrer" class="footer-sosyal-btn" aria-label="AVESIS Akademik Profili" data-imlec-etiket="AVESIS">
+              <i class="bi bi-mortarboard-fill"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-3">
+          <h4 class="h6 text-uppercase mb-3 footer-baslik-altin">Sayfalar</h4>
+          <ul class="list-unstyled small d-grid gap-2">
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="akademik.html">Kronolojik Akademik Geçmiş (Akademi İçi)</a></li>
+            <li><a href="yayinlar.html">Yayınlar &amp; Makaleler (Akademi İçi)</a></li>
+            <li><a href="deri-atolyesi.html">Deri Atölyesi (Akademi Dışı)</a></li>
+            <li><a href="kose-yazilari.html">Köşe Yazıları (Akademi Dışı)</a></li>
+            <li><a href="iletisim.html">İletişim</a></li>
+          </ul>
+        </div>
+
+        <div class="col-sm-6 col-lg-4">
+          <h4 class="h6 text-uppercase mb-3 footer-baslik-altin">Akademik &amp; Editoryal Kaynaklar</h4>
+          <ul class="list-unstyled small d-grid gap-2">
+            <li>
+              <a href="https://avesis.samsun.edu.tr" target="_blank" rel="noopener noreferrer">
+                <i class="bi bi-box-arrow-up-right me-1"></i>Samsun Üniversitesi AVESIS Profili
+              </a>
+            </li>
+            <li>
+              <a href="https://akcaabatgazetesi.com.tr/kose-yazilari/_merhaba_ben_pelin-811" target="_blank" rel="noopener noreferrer">
+                <i class="bi bi-newspaper me-1"></i>Akçaabat Gazetesi &bull; Olmak ya da Olmamak
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 pt-3 small opacity-75">
+        <span>&copy; 2026 Dr. Öğr. Üyesi Pelin Durmuş Hocaoğlu &bull; Tüm Hakları Saklıdır.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Yukarı Çık Butonu -->
+  <button type="button" id="yukariCikBtn" class="yukari-cik-btn" aria-label="Sayfanın en üstüne çık">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <!-- Ortak Site Davranışı ve Bootstrap 5 JS Bundle -->
+  <script src="assets/js/site.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
