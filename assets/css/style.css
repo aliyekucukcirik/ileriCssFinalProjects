@@ -1,5 +1,5 @@
 /* --------------------------------------------------------------------------
-1. ÖZEL EKLENEN CSS: Renk Değişkenleri (:root) ve Temel Tipografi
+1. RENK DEĞİŞKENLERİ (:root) VE TEMEL TİPOGRAFİ
    -------------------------------------------------------------------------- */
 :root {
   --zemin-bej: #F3EFE6;
@@ -32,7 +32,7 @@ h1, h2, h3, h4, .monografi-baslik {
 }
 
 /* --------------------------------------------------------------------------
-2. ÖZEL EKLENEN İLERİ CSS: Mimarlık Paftası Antetli & Ölçek Cetvelli Navbar
+2. MİMARLIK PAFTASI ANTETLİ & ÖLÇEK CETVELLİ NAVBAR
    -------------------------------------------------------------------------- */
 .ust-bilgi-seridi {
   background-color: var(--orman-yesili);
@@ -44,7 +44,6 @@ h1, h2, h3, h4, .monografi-baslik {
   border-bottom: 1px solid var(--hardal-sarisi);
 }
 
-/* Mimarlık paftası alt cetveli ve teknik ızgara dokulu ana Navbar */
 .mimari-navbar {
   position: relative;
   background-color: rgba(250, 247, 240, 0.96);
@@ -53,7 +52,6 @@ h1, h2, h3, h4, .monografi-baslik {
   padding: 0.85rem 0 1.05rem;
 }
 
-/* Navbar'ın en altında ince mimari ölçek cetveli çizgisi */
 .mimari-navbar::after {
   content: "";
   position: absolute;
@@ -71,7 +69,6 @@ h1, h2, h3, h4, .monografi-baslik {
   pointer-events: none;
 }
 
-/* Sol taraftaki mimari pafta anteti kutusu */
 .mimari-antet-marka {
   display: inline-flex;
   flex-direction: column;
@@ -116,7 +113,6 @@ h1, h2, h3, h4, .monografi-baslik {
   line-height: 1.1;
 }
 
-/* Sağ taraftaki pafta indeksli menü bağlantıları */
 .mimari-nav-listesi {
   gap: 0.4rem;
 }
@@ -148,7 +144,6 @@ h1, h2, h3, h4, .monografi-baslik {
   line-height: 1.2;
 }
 
-/* Köşe gönye çizgileri */
 .mimari-nav-listesi .nav-link::before,
 .mimari-nav-listesi .nav-link::after {
   content: "";
@@ -206,8 +201,38 @@ h1, h2, h3, h4, .monografi-baslik {
   box-shadow: 0 0 0 2px rgba(198, 88, 48, 0.25);
 }
 
+/* Açılır Menü (Dropdown) Mimari Pafta Uyumu */
+.mimari-navbar .dropdown-menu {
+  display: none;
+  position: absolute;
+  z-index: 1050;
+  background-color: var(--kart-bej);
+  border: 1px solid var(--pafta-cizgi) !important;
+  border-radius: 0;
+  padding: 0.35rem 0;
+  margin-top: 0.4rem;
+}
+
+.mimari-navbar .dropdown-menu.show {
+  display: block;
+}
+
+.mimari-navbar .dropdown-item {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--komur-metin);
+  padding: 0.55rem 1.1rem;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.mimari-navbar .dropdown-item:hover,
+.mimari-navbar .dropdown-item.active {
+  background-color: var(--orman-yesili);
+  color: #ffffff;
+}
+
 /* --------------------------------------------------------------------------
-3. ÖZEL EKLENEN CSS: Ortak Mimari Pafta, Etiket, Rozet ve Buton Sistemi
+3. ORTAK MİMARİ PAFTA, ETİKET, ROZET VE BUTON SİSTEMİ
    -------------------------------------------------------------------------- */
 .bolum-ust-etiket {
   display: inline-flex;
@@ -318,38 +343,8 @@ h1, h2, h3, h4, .monografi-baslik {
   border-bottom: 2px solid var(--hardal-sarisi);
 }
 
-.yil-rozeti {
-  display: inline-block;
-  background-color: var(--orman-yesili);
-  color: var(--zemin-bej);
-  font-size: 0.78rem;
-  font-weight: 600;
-  padding: 0.25rem 0.75rem;
-  letter-spacing: 0.05em;
-}
-
-.tur-rozeti-egitim,
-.tur-rozeti-gorev {
-  display: inline-block;
-  font-size: 0.74rem;
-  font-weight: 600;
-  padding: 0.2rem 0.65rem;
-}
-
-.tur-rozeti-egitim {
-  background-color: rgba(200, 146, 54, 0.18);
-  color: #7D5614;
-  border: 1px solid var(--hardal-sarisi);
-}
-
-.tur-rozeti-gorev {
-  background-color: rgba(198, 88, 48, 0.14);
-  color: var(--yaprak-turuncusu);
-  border: 1px solid var(--yaprak-turuncusu);
-}
-
 /* --------------------------------------------------------------------------
-4. ÖZEL EKLENEN İLERİ CSS: Mimari Blueprint Hero & Dönem Atlama Şeridi
+4. MİMARİ BLUEPRINT HERO & DÖNEM ATLAMA ŞERİDİ
    -------------------------------------------------------------------------- */
 .mimari-blueprint-hero {
   position: relative;
@@ -417,8 +412,7 @@ h1, h2, h3, h4, .monografi-baslik {
 }
 
 /* --------------------------------------------------------------------------
-5. MYRESUME UYARLAMASI + İLERİ CSS: Zaman Çizelgeleri, Giriş Animasyonu,
-   Işık Süpürmesi, Düğüm Nabzı ve Tarih/Konu Ayrımı
+5. ZAMAN ÇİZELGELERİ, GİRİŞ ANİMASYONU, IŞIK SÜPÜRMESİ VE DÜĞÜM NABZI
    -------------------------------------------------------------------------- */
 @keyframes kronolojiNabiz {
   0% {
@@ -441,7 +435,6 @@ h1, h2, h3, h4, .monografi-baslik {
   }
 }
 
-/* Ana sayfa özet kronoloji çizgisi */
 .kronoloji-hatti {
   position: relative;
   padding-left: 2.25rem;
@@ -518,7 +511,6 @@ h1, h2, h3, h4, .monografi-baslik {
   animation: isikSupurmesi 0.85s ease forwards;
 }
 
-/* Akademik sayfa çift kanatlı alternatif zaman tüneli */
 .cift-kanat-tunel {
   position: relative;
   padding: 2rem 0;
@@ -555,16 +547,19 @@ h1, h2, h3, h4, .monografi-baslik {
 .tunel-merkez-dugum {
   position: absolute;
   left: 50%;
-  top: 1.75rem;
-  width: 20px;
-  height: 20px;
+  top: 1.5rem;
+  width: 30px;
+  height: 30px;
   border-radius: 50%;
   background-color: var(--zemin-bej);
   border: 3px solid var(--orman-yesili);
   transform: translateX(-50%);
   z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   animation: kronolojiNabiz 2.8s infinite;
-  transition: transform 0.3s ease, background-color 0.3s ease;
+  transition: transform 0.3s ease, background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
 .tunel-satir:hover .tunel-merkez-dugum {
@@ -579,7 +574,6 @@ h1, h2, h3, h4, .monografi-baslik {
   box-shadow: 0 0 0 5px rgba(198, 88, 48, 0.2);
 }
 
-/* Mimari Pafta Kartı + Kaydırma Giriş Animasyonu + Gönye Köşebentleri + Pafta Filigranı */
 .mimari-tunel-karti {
   position: relative;
   background-color: var(--kart-bej);
@@ -656,7 +650,6 @@ h1, h2, h3, h4, .monografi-baslik {
   transform: translateY(-4px);
 }
 
-/* Kronoloji Tarih ve Konu Satırı Ayrımı */
 .kronoloji-ust-satir {
   display: flex;
   flex-wrap: wrap;
@@ -710,7 +703,6 @@ h1, h2, h3, h4, .monografi-baslik {
   margin-bottom: 0;
 }
 
-/* Işık Geçişli Araştırma Alanı Paftası */
 .arastirma-pafta-karti {
   position: relative;
   overflow: hidden;
@@ -744,7 +736,7 @@ h1, h2, h3, h4, .monografi-baslik {
 }
 
 /* --------------------------------------------------------------------------
-6. PHOTOFOLIO UYARLAMASI: Deri Atölyesi Vitrin Kartları
+6. DERİ ATÖLYESİ VİTRİN KARTLARI
    -------------------------------------------------------------------------- */
 .vitrin-karti {
   position: relative;
@@ -787,7 +779,7 @@ h1, h2, h3, h4, .monografi-baslik {
 }
 
 /* --------------------------------------------------------------------------
-7. ZENBLOG SINGLE-POST UYARLAMASI: Makale ve Tez
+7. MAKALE VE TEZ OKUMA PAFTASI
    -------------------------------------------------------------------------- */
 .makale-okuma-paftasi {
   background-color: var(--kart-bej);
@@ -827,7 +819,7 @@ h1, h2, h3, h4, .monografi-baslik {
 }
 
 /* --------------------------------------------------------------------------
-9. TEK MERKEZLİ ORTAK RESPONSIVE KURALLARI (Tüm Sayfalar İçin Geçerlidir)
+9. TEK MERKEZLİ ORTAK RESPONSIVE KURALLARI
    -------------------------------------------------------------------------- */
 @media (max-width: 991.98px) {
   .mimari-antet-marka {
@@ -865,6 +857,13 @@ h1, h2, h3, h4, .monografi-baslik {
 
   .tunel-merkez-dugum {
     left: 14px;
+    width: 26px;
+    height: 26px;
+  }
+
+  .tunel-ilerleme-hatti {
+    left: 14px;
+    transform: none;
   }
 }
 
@@ -884,8 +883,7 @@ h1, h2, h3, h4, .monografi-baslik {
 }
 
 /* --------------------------------------------------------------------------
-10. ÖZEL EKLENEN İLERİ CSS (deri-atolyesi.html): Saf CSS (:checked)
-       Kategori Filtreleme Sistemi ve Vitrin Alt Künye Bandı
+10. DERİ ATÖLYESİ SAF CSS (:checked) KATEGORİ FİLTRELEME VE VİTRİN BANDI
    -------------------------------------------------------------------------- */
 .filtre-radyo {
   display: none;
@@ -920,7 +918,6 @@ h1, h2, h3, h4, .monografi-baslik {
   color: var(--zemin-bej);
 }
 
-/* Seçili kategoriye uymayan vitrin öğelerini gizle */
 #filtre-cizim:checked ~ .vitrin-izgara-alani .vitrin-oge:not([data-kategori="cizim"]),
 #filtre-masa:checked ~ .vitrin-izgara-alani .vitrin-oge:not([data-kategori="masa"]),
 #filtre-atolye:checked ~ .vitrin-izgara-alani .vitrin-oge:not([data-kategori="atolye"]) {
@@ -938,8 +935,7 @@ h1, h2, h3, h4, .monografi-baslik {
 }
 
 /* --------------------------------------------------------------------------
-11. ÖZEL EKLENEN İLERİ CSS: Mimari Çizim Açılış Ekranı, Sayfa Geçişi,
-    Yukarı Çık Butonu ve Kaydırma İlerleme Göstergesi
+11. MİMARİ ÇİZİM AÇILIŞ EKRANI, SAYFA GEÇİŞİ, YUKARI ÇIK VE İLERLEME ÇİZGİSİ
    -------------------------------------------------------------------------- */
 @keyframes f5CizgiCiz {
   0% {
@@ -1094,11 +1090,12 @@ h1, h2, h3, h4, .monografi-baslik {
   display: none;
 }
 
-.sayfa-cizim-grup.aktif-cizim {
+.sayfa-cizim-grup.aktif-cizim,
+.mimari-preloader[data-mevcut-sayfa="kose-yazilari"] .sayfa-cizim-grup[data-sayfa="kose-yazilari"],
+.sayfa-gecis-katmani[data-hedef-sayfa="kose-yazilari"] .sayfa-cizim-grup[data-sayfa="kose-yazilari"] {
   display: block;
 }
 
-/* Yukarı çık butonu: İnce mimari çizgili, zarif ve dengeli duruş */
 .yukari-cik-btn {
   position: fixed;
   right: 1.5rem;
@@ -1135,7 +1132,6 @@ h1, h2, h3, h4, .monografi-baslik {
   transform: translateY(-2px);
 }
 
-/* Sayfa üstünde kaydırma yüzdesini gösteren ince mimari çizgi */
 .mimari-ilerleme-cubugu {
   position: fixed;
   top: 0;
@@ -1155,7 +1151,7 @@ h1, h2, h3, h4, .monografi-baslik {
 }
 
 /* --------------------------------------------------------------------------
-12. MİMARİ TEKNİK İMLEÇ (GERÇEK MOUSE + KAYAN EKSEN & ÖLÇEK ÇERÇEVESİ)
+12. MİMARİ TEKNİK İMLEÇ VE ETİKETİ
    -------------------------------------------------------------------------- */
 @media (pointer: fine) {
   body,
@@ -1191,7 +1187,6 @@ h1, h2, h3, h4, .monografi-baslik {
                 opacity 0.2s ease;
   }
 
-  /* Dış teknik pafta çerçevesi */
   .mimari-imlec-cerceve {
     position: absolute;
     inset: 0;
@@ -1202,7 +1197,6 @@ h1, h2, h3, h4, .monografi-baslik {
                 box-shadow 0.22s ease;
   }
 
-  /* Köşe mimari gönye çizgileri */
   .mimari-imlec-cerceve::before,
   .mimari-imlec-cerceve::after {
     content: "";
@@ -1226,7 +1220,6 @@ h1, h2, h3, h4, .monografi-baslik {
     border-width: 0 2px 2px 0;
   }
 
-  /* Yatay ve dikey mimari eksen çizgileri */
   .mimari-imlec-eksen-x,
   .mimari-imlec-eksen-y {
     position: absolute;
@@ -1250,7 +1243,6 @@ h1, h2, h3, h4, .monografi-baslik {
     transform: translateX(-50%);
   }
 
-  /* Bağlantı / Kart / Buton üzerine gelindiğinde etkileyici dönüşüm */
   body.mimari-imlec-etkilesim .mimari-imlec-sahne {
     width: 58px;
     height: 58px;
@@ -1268,58 +1260,63 @@ h1, h2, h3, h4, .monografi-baslik {
     background-color: rgba(30, 57, 42, 0.55);
   }
 
-  /* Mouse basıldığında anlık teknik darbe */
   body.mimari-imlec-tiklandi .mimari-imlec-cerceve {
     transform: rotate(45deg) scale(0.76);
     border-color: var(--orman-yesili);
     background-color: rgba(212, 160, 36, 0.18);
   }
+
+  .mimari-imlec-etiket {
+    position: absolute;
+    left: calc(100% + 14px);
+    top: 50%;
+    transform: translate(-6px, -50%);
+    background-color: var(--orman-yesili);
+    color: var(--zemin-bej);
+    border: 1px solid rgba(200, 146, 54, 0.45);
+    border-left: 3px solid var(--yaprak-turuncusu);
+    font-size: 0.64rem;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    line-height: 1;
+    padding: 0.34rem 0.62rem;
+    white-space: nowrap;
+    box-shadow: 0 6px 16px rgba(30, 57, 42, 0.22);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.2s ease, transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.2s ease;
+  }
+
+  body.mimari-imlec-etiket-aktif .mimari-imlec-etiket {
+    opacity: 1;
+    visibility: visible;
+    transform: translate(0, -50%);
+  }
+
+  .mimari-imlec-sahne.mimari-imlec-sola .mimari-imlec-etiket {
+    left: auto;
+    right: calc(100% + 14px);
+    border-left: 1px solid rgba(200, 146, 54, 0.45);
+    border-right: 3px solid var(--yaprak-turuncusu);
+    transform: translate(6px, -50%);
+  }
+
+  body.mimari-imlec-etiket-aktif .mimari-imlec-sahne.mimari-imlec-sola .mimari-imlec-etiket {
+    transform: translate(0, -50%);
+  }
 }
 
 @media (pointer: coarse) {
-  .mimari-imlec-sahne {
+  .mimari-imlec-sahne,
+  .mimari-imlec-etiket {
     display: none !important;
   }
 }
 
-/* Erişilebilirlik: Hareket azaltma tercihinde animasyonları sadeleştir */
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-
-  .mimari-preloader,
-  .sayfa-gecis-katmani,
-  .mimari-cizim-kutu,
-  .mimari-cizim-kutu *,
-  .mimari-pusula-halka,
-  .kronoloji-ogesi,
-  .mimari-tunel-karti,
-  .kronoloji-ogesi::before,
-  .tunel-merkez-dugum,
-  .kronoloji-ogesi:hover::after,
-  .yukari-cik-btn {
-    animation: none !important;
-    transition: none !important;
-  }
-
-  .kronoloji-ogesi,
-  .mimari-tunel-karti {
-    opacity: 1;
-    transform: none;
-  }
-
-  .mimari-preloader,
-  .sayfa-gecis-katmani,
-  .mimari-ilerleme-cubugu,
-  .mimari-imlec-sahne {
-    display: none !important;
-  }
-}
-/* ==========================================================================
-   13. AKADEMİK SAYFA (akademik.html): CANLI ŞAKÜL HATTI, ÖLÇÜ ÇİZGİLERİ,
-       EKSEN FİLTRESİ VE 3B MİMARİ MAKET DERİNLİĞİ
-   ========================================================================== */
+/* --------------------------------------------------------------------------
+13. AKADEMİK SAYFA (akademik.html): ŞAKÜL HATTI, ÖLÇÜ ÇİZGİLERİ VE MAKET EĞİMİ
+   -------------------------------------------------------------------------- */
 .mimari-kot-cetveli {
   border-top: 1px dashed rgba(30, 57, 42, 0.28);
   font-size: 0.68rem;
@@ -1343,7 +1340,6 @@ h1, h2, h3, h4, .monografi-baslik {
   background-color: var(--yaprak-turuncusu);
 }
 
-/* Etkileşimli eksen filtre butonları */
 .tunel-filtre-btn {
   border: 1px solid rgba(30, 57, 42, 0.25);
   background-color: var(--kart-bej);
@@ -1371,7 +1367,6 @@ h1, h2, h3, h4, .monografi-baslik {
   display: none !important;
 }
 
-/* Merkez şakül ekseni üzerinde kaydıkça dolan canlı turuncu çizgi */
 .tunel-ilerleme-hatti {
   position: absolute;
   top: 0;
@@ -1382,16 +1377,6 @@ h1, h2, h3, h4, .monografi-baslik {
   transform: translateX(-50%);
   z-index: 1;
   transition: height 0.12s linear;
-}
-
-/* Merkez düğüm içi kot numarası ve aktif parıltı */
-.tunel-merkez-dugum {
-  width: 30px;
-  height: 30px;
-  top: 1.5rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
 }
 
 .dugum-kod {
@@ -1414,7 +1399,6 @@ h1, h2, h3, h4, .monografi-baslik {
   color: #ffffff;
 }
 
-/* Masaüstünde sol ve sağ sütundan merkeze uzanan mimari ölçü bağ çizgileri */
 @media (min-width: 992px) {
   .tunel-sol-sutun {
     position: relative;
@@ -1452,7 +1436,6 @@ h1, h2, h3, h4, .monografi-baslik {
     border-top-color: var(--yaprak-turuncusu);
   }
 
-  /* Sol sütun soldan, sağ sütun sağdan mimari pafta gibi açılır */
   .tunel-sol-sutun .mimari-tunel-karti {
     transform: translateX(-34px) translateY(16px);
   }
@@ -1467,13 +1450,11 @@ h1, h2, h3, h4, .monografi-baslik {
   }
 }
 
-/* 3B Perspektif maket eğimi */
 .mimari-tunel-karti[data-tilt-kart] {
   transform-style: preserve-3d;
   will-change: transform;
 }
 
-/* AVESIS Araştırma Paftaları kademeli giriş */
 .arastirma-animasyonlu {
   opacity: 0;
   transform: translateY(24px);
@@ -1485,71 +1466,8 @@ h1, h2, h3, h4, .monografi-baslik {
   transform: translateY(0);
 }
 
-@media (max-width: 991.98px) {
-  .tunel-ilerleme-hatti {
-    left: 14px;
-    transform: none;
-  }
-
-  .tunel-merkez-dugum {
-    left: 14px;
-    width: 26px;
-    height: 26px;
-  }
-}
 /* --------------------------------------------------------------------------
-   14.  ÜZERİNE GELİNDİĞİNDE NE OLDUĞUNU SÖYLEYEN MİMARİ İMLEÇ ETİKETİ
-   -------------------------------------------------------------------------- */
-@media (pointer: fine) {
-  .mimari-imlec-etiket {
-    position: absolute;
-    left: calc(100% + 14px);
-    top: 50%;
-    transform: translate(-6px, -50%);
-    background-color: var(--orman-yesili);
-    color: var(--zemin-bej);
-    border: 1px solid rgba(200, 146, 54, 0.45);
-    border-left: 3px solid var(--yaprak-turuncusu);
-    font-size: 0.64rem;
-    font-weight: 700;
-    letter-spacing: 0.13em;
-    text-transform: uppercase;
-    line-height: 1;
-    padding: 0.34rem 0.62rem;
-    white-space: nowrap;
-    box-shadow: 0 6px 16px rgba(30, 57, 42, 0.22);
-    opacity: 0;
-    visibility: hidden;
-    transition: opacity 0.2s ease, transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.2s ease;
-  }
-
-  body.mimari-imlec-etiket-aktif .mimari-imlec-etiket {
-    opacity: 1;
-    visibility: visible;
-    transform: translate(0, -50%);
-  }
-
-  /* Sağ kenara yaklaşınca etiket ekran dışına taşmasın diye sola geçer */
-  .mimari-imlec-sahne.mimari-imlec-sola .mimari-imlec-etiket {
-    left: auto;
-    right: calc(100% + 14px);
-    border-left: 1px solid rgba(200, 146, 54, 0.45);
-    border-right: 3px solid var(--yaprak-turuncusu);
-    transform: translate(6px, -50%);
-  }
-
-  body.mimari-imlec-etiket-aktif .mimari-imlec-sahne.mimari-imlec-sola .mimari-imlec-etiket {
-    transform: translate(0, -50%);
-  }
-}
-
-@media (pointer: coarse) {
-  .mimari-imlec-etiket {
-    display: none !important;
-  }
-}
-/* --------------------------------------------------------------------------
-   15. MADDE 12: MİMARİ MONOGRAFİ & TEKNİK PAFTA HERO ALANI
+14. MİMARİ MONOGRAFİ & TEKNİK PAFTA HERO ALANI
    -------------------------------------------------------------------------- */
 @keyframes heroYukariAcil {
   0% {
@@ -1625,7 +1543,6 @@ h1, h2, h3, h4, .monografi-baslik {
   animation: heroEskizCiz 1.8s cubic-bezier(0.22, 1, 0.36, 1) 0.95s forwards;
 }
 
-/* Kademeli açılış animasyonu (F5 preloader kapanışıyla uyumlu gecikme) */
 .hero-giris {
   opacity: 0;
   animation: heroYukariAcil 0.75s cubic-bezier(0.22, 1, 0.36, 1) forwards;
@@ -1679,7 +1596,6 @@ h1, h2, h3, h4, .monografi-baslik {
   color: var(--yaprak-turuncusu);
 }
 
-/* Etkileşimli indeks kutuları */
 .hero-indeks-kart {
   position: relative;
   background-color: rgba(250, 247, 240, 0.78);
@@ -1714,7 +1630,6 @@ h1, h2, h3, h4, .monografi-baslik {
   color: var(--ikincil-metin);
 }
 
-/* Sağ 3B Pafta Vitrini ve Teknik Aks Katmanı */
 .hero-pafta-kapsayici {
   position: relative;
 }
@@ -1791,7 +1706,6 @@ h1, h2, h3, h4, .monografi-baslik {
   transform: scale(1.025);
 }
 
-/* Teknik Aks Modu Aktif Olduğunda Görsel Üzerindeki CAD Izgarası */
 .pafta-teknik-katman {
   position: absolute;
   inset: 0;
@@ -1898,20 +1812,8 @@ h1, h2, h3, h4, .monografi-baslik {
   color: var(--yaprak-turuncusu);
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .hero-giris,
-  .hero-pusula-sus,
-  .hero-arka-eskiz line,
-  .hero-arka-eskiz rect,
-  .hero-arka-eskiz polygon,
-  .hero-arka-eskiz circle {
-    animation: none !important;
-    opacity: 1 !important;
-    stroke-dashoffset: 0 !important;
-  }
-}
 /* --------------------------------------------------------------------------
-   16. MADDE 13: YAYINLAR & MAKALELER PAFTASI (yayinlar.html)
+15. YAYINLAR & MAKALELER PAFTASI (yayinlar.html)
    -------------------------------------------------------------------------- */
 .yayin-ana-renk {
   color: var(--orman-yesili);
@@ -2009,7 +1911,6 @@ h1, h2, h3, h4, .monografi-baslik {
   color: var(--yaprak-turuncusu);
 }
 
-/* Açılır Özet ve Anahtar Kelimeler Çekmecesi */
 .yayin-ozet-kutusu {
   display: none;
   background-color: var(--zemin-bej);
@@ -2052,14 +1953,6 @@ h1, h2, h3, h4, .monografi-baslik {
   color: var(--zemin-bej);
 }
 
-@media (max-width: 767.98px) {
-  .makale-okuma-paftasi {
-    padding: 1.5rem;
-  }
-}
-/* --------------------------------------------------------------------------
-   17. RESMİ AKADEMİK PROFİL & İNDEKS KARTLARI (yayinlar.html Renk & Hiza Düzeltmesi)
-   -------------------------------------------------------------------------- */
 a.arastirma-pafta-karti {
   display: flex !important;
   flex-direction: column;
@@ -2099,8 +1992,15 @@ a.arastirma-pafta-karti:hover .yayin-ana-renk {
 a.arastirma-pafta-karti:hover .yayin-ana-renk i {
   transform: translate(3px, -3px);
 }
+
+@media (max-width: 767.98px) {
+  .makale-okuma-paftasi {
+    padding: 1.5rem;
+  }
+}
+
 /* --------------------------------------------------------------------------
-   18. MADDE 8 & 9: İLETİŞİM PAFTASI, SOSYAL MEDYA KARTLARI VE KAMPÜS HARİTASI
+16. İLETİŞİM PAFTASI, SOSYAL MEDYA KARTLARI VE KAMPÜS HARİTASI
    -------------------------------------------------------------------------- */
 .iletisim-kanal-karti {
   color: var(--komur-metin);
@@ -2153,7 +2053,6 @@ a.arastirma-pafta-karti:hover .yayin-ana-renk i {
   border-top-color: var(--yaprak-turuncusu);
 }
 
-/* Harita Paftası ve Görünüm Anahtarı */
 .harita-mod-btn {
   border: 0;
   background: transparent;
@@ -2188,42 +2087,12 @@ a.arastirma-pafta-karti:hover .yayin-ana-renk i {
   filter: contrast(1.03) saturate(0.92);
 }
 
-/* İletişim Formu Paftası */
-.iletisim-form-pafta {
-  padding: 1.75rem;
-}
-
 .iletisim-kurum-ozet {
   background-color: var(--zemin-bej);
   border: 1px solid var(--pafta-cizgi);
   border-left: 3px solid var(--hardal-sarisi);
 }
 
-.mimari-input {
-  border-radius: 0;
-  border: 1px solid rgba(30, 57, 42, 0.28);
-  background-color: var(--zemin-bej);
-  color: var(--komur-metin);
-  font-size: 0.9rem;
-  padding: 0.6rem 0.85rem;
-}
-
-.mimari-input:focus {
-  background-color: #ffffff;
-  border-color: var(--yaprak-turuncusu);
-  box-shadow: 0 0 0 3px rgba(198, 88, 48, 0.16);
-}
-
-.iletisim-sonuc-kutusu {
-  background-color: var(--zemin-bej);
-  border: 1px solid var(--orman-yesili);
-  border-left: 4px solid var(--yaprak-turuncusu);
-  padding: 0.9rem 1rem;
-  font-size: 0.86rem;
-  color: var(--orman-yesili);
-}
-
-/* Footer Sosyal Medya ve E-Posta Butonları */
 .footer-sosyal-btn {
   width: 36px;
   height: 36px;
@@ -2243,36 +2112,54 @@ a.arastirma-pafta-karti:hover .yayin-ana-renk i {
   transform: translateY(-2px);
 }
 
-/* Açılır Menü (Dropdown) Mimari Pafta Uyumu */
-.mimari-navbar .dropdown-menu {
-  background-color: var(--kagit-zemini, #fcfaf5);
-  border: 1px solid var(--ince-cizgi, #ded7c8) !important;
-  border-radius: 0;
-  padding: 0.35rem 0;
-  margin-top: 0.4rem;
-}
-.mimari-navbar .dropdown-item {
-  font-size: 0.9rem;
-  font-weight: 500;
-  color: var(--ana-metin, #1e2421);
-  padding: 0.55rem 1.1rem;
-  transition: background-color 0.2s ease, color 0.2s ease;
-}
-.mimari-navbar .dropdown-item:hover,
-.mimari-navbar .dropdown-item.active {
-  background-color: var(--orman-yesili, #1b4332);
-  color: #ffffff;
-}
-.mimari-preloader[data-mevcut-sayfa="kose-yazilari"] .sayfa-cizim-grup[data-sayfa="kose-yazilari"],
-.sayfa-gecis-katmani[data-hedef-sayfa="kose-yazilari"] .sayfa-cizim-grup[data-sayfa="kose-yazilari"] {
-  display: block;
-}
+/* --------------------------------------------------------------------------
+17. ERİŞİLEBİLİRLİK (HAREKET AZALTMA TERCİHİ)
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 
-mimari-navbar .dropdown-menu {
-  display: none;
-  position: absolute;
-  z-index: 1050;
-}
-.mimari-navbar .dropdown-menu.show {
-  display: block;
+  .mimari-preloader,
+  .sayfa-gecis-katmani,
+  .mimari-cizim-kutu,
+  .mimari-cizim-kutu *,
+  .mimari-pusula-halka,
+  .kronoloji-ogesi,
+  .mimari-tunel-karti,
+  .kronoloji-ogesi::before,
+  .tunel-merkez-dugum,
+  .kronoloji-ogesi:hover::after,
+  .yukari-cik-btn,
+  .hero-giris,
+  .hero-pusula-sus,
+  .hero-arka-eskiz line,
+  .hero-arka-eskiz rect,
+  .hero-arka-eskiz polygon,
+  .hero-arka-eskiz circle {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .kronoloji-ogesi,
+  .mimari-tunel-karti {
+    opacity: 1;
+    transform: none;
+  }
+
+  .hero-giris,
+  .hero-arka-eskiz line,
+  .hero-arka-eskiz rect,
+  .hero-arka-eskiz polygon,
+  .hero-arka-eskiz circle {
+    opacity: 1 !important;
+    stroke-dashoffset: 0 !important;
+  }
+
+  .mimari-preloader,
+  .sayfa-gecis-katmani,
+  .mimari-ilerleme-cubugu,
+  .mimari-imlec-sahne {
+    display: none !important;
+  }
 }
