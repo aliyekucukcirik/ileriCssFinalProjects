@@ -678,11 +678,13 @@
     var baslik = tetik.getAttribute("data-eser-baslik") || "";
     var gorsel = tetik.getAttribute("data-eser-gorsel") || "";
     var aciklama = tetik.getAttribute("data-eser-aciklama") || "";
+    var insta = tetik.getAttribute("data-eser-insta") || "https://www.instagram.com/pelin.mim/";
 
     var kodEl = document.getElementById("atolyeModalKod");
     var baslikEl = document.getElementById("atolyeModalBaslik");
     var gorselEl = document.getElementById("atolyeModalGorsel");
     var aciklamaEl = document.getElementById("atolyeModalAciklama");
+    var instaEl = document.getElementById("atolyeModalInstaLink");
 
     if (kodEl) kodEl.textContent = kod;
     if (baslikEl) baslikEl.textContent = baslik;
@@ -691,6 +693,7 @@
       gorselEl.alt = baslik;
     }
     if (aciklamaEl) aciklamaEl.textContent = aciklama;
+    if (instaEl) instaEl.href = insta;
   });
 })();
 /* Köşe Yazıları Sayfası: Seri Akışı / Yeniden Eskiye Sıralama */
